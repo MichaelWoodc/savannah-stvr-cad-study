@@ -10,7 +10,7 @@
       const count=(callsByPin.get(layer.feature.id)||[]).filter(allowed).length;
       const high=average>0&&count/S.exposure_years>=3*average;
       const match=!window.ListingScreen||window.ListingScreen.mapMatches(layer.feature.id);
-      const element=layer.getElement();element?.classList.toggle('licensed-high-calls',high);element?.classList.toggle('licensed-high-calls-unmatched',high&&!match);
+      const element=layer.getElement();const visible=!window.ListingScreen||window.ListingScreen.propertyVisible(layer.feature.id);element?.classList.toggle('selected-permit-pulse',visible&&!!window.ListingScreen?.selectedPermitType(layer.feature.id));element?.classList.toggle('licensed-high-calls',high&&visible);element?.classList.toggle('licensed-high-calls-unmatched',high&&visible&&!match);
     });
     window.STVR_HIGH_CALL_REFERENCE={annualMean:average,multiplier:3};
   }
@@ -21,7 +21,7 @@
     const bounds=map.getBounds().pad(.08);
     for(const [id,center] of centers){
       const residential=features.has(id),f=features.get(id)||excludedFeatures.get(id);
-      if(!bounds.contains(center)||(!residential&&!state.excluded))continue;
+      if(!bounds.contains(center)||(!residential&&!state.excluded)||(window.ListingScreen&&!window.ListingScreen.propertyVisible(id)))continue;
       const calls=((residential?callsByPin:contextCallsByPin).get(id)||[]).filter(c=>(!citizen()||c.initiation==='Cit Initiated')&&(!window.ListingScreen||window.ListingScreen.callAllowed(c)));
       const count=calls.length;if(!count)continue;const key=id+':'+count;
       let marker=cache.get(key);

@@ -5,7 +5,7 @@
   const screen=D.listingScreen;
   const featureInfo=new Map(screen.features.map(f=>[f.id,f]));
   const listByPin=new Map();for(const l of screen.listings){if(!listByPin.has(l.pin))listByPin.set(l.pin,[]);listByPin.get(l.pin).push(l);}
-  const filter={permitTypes:new Set(),maxThreePermits:false,features:new Set(),overCapacity:false,minOverage:0,minCalls:0,minTotalCalls:0,minApproved:0,comparisonMode:'none',minBedrooms:0,minGuests:0,callsBasis:'combined',evidence:'mention',mode:'any',categories:new Set(),rank:'combined',occupancy:100,aboveAverage:false};
+  const filter={hideUncheckedPermitTypes:false,permitTypes:new Set(),maxThreePermits:false,features:new Set(),overCapacity:false,minOverage:0,minCalls:0,minTotalCalls:0,minApproved:0,comparisonMode:'none',minBedrooms:0,minGuests:0,callsBasis:'combined',evidence:'mention',mode:'any',categories:new Set(),rank:'combined',occupancy:100,aboveAverage:false};
   const emoji={
     'Noise / loud parties':'🎉','Domestic disturbances':'🏠','Sexual offenses':'⚠️',
     'Fights / physical disturbances':'🥊','Assaults / stabbings':'⚠️','Disturbance / nuisance':'📢',
@@ -30,6 +30,8 @@
   let cacheCategory=null,residentialAverage=0,props=new Map(),directCategory=new Map(),currentListings=[],selectedPins=new Set(allLicensed),currentControls=draw;
   const listingActive=()=>filter.overCapacity||filter.features.size>0||filter.minBedrooms>0||filter.minGuests>0;
   const active=()=>listingActive()||filter.permitTypes.size>0||filter.maxThreePermits||filter.minTotalCalls>0||filter.minCalls>0||filter.minApproved>0||filter.comparisonMode!=='none';
+  const selectedPermitType=pin=>filter.permitTypes.size>0&&(licensesByPin.get(pin)||[]).some(r=>filter.permitTypes.has((window.STVR_PERMIT_TYPES||{})[r.permit_number]));
+  const hiddenPermitType=pin=>filter.hideUncheckedPermitTypes&&filter.permitTypes.size>0&&features.get(pin)?.properties.licensed&&!selectedPermitType(pin);
   const permitMatches=pin=>{const rows=licensesByPin.get(pin)||[];return (!filter.maxThreePermits||(rows.length>0&&rows.length<=3))&&(!filter.permitTypes.size||rows.some(r=>filter.permitTypes.has((window.STVR_PERMIT_TYPES||{})[r.permit_number])));};
   const callAllowed=c=>filter.categories.has(c.category);
   const approvedCapacity=pin=>{const values=(licensesByPin.get(pin)||[]).map(r=>r.approved_capacity_display).filter(v=>v!==null&&v!==undefined&&String(v).trim()!==''&&Number.isFinite(Number(v))).map(Number);return values.length?Math.max(...values):null;};
@@ -71,6 +73,7 @@
   }
   const propsFor=pin=>{rebuildCounts();return props.get(pin);};
   function propertyVisible(pin){
+    if(hiddenPermitType(pin))return false;
     if(features.get(pin)?.properties.licensed)return true;
     if(!categorySelectionActive())return true;
     const p=propsFor(pin);if(p)return p[(citizen()?'citizen_':'')+'direct_calls']>0;
@@ -150,15 +153,15 @@
       return `<tr><td><label class="category-choice"><input type="checkbox" data-call-category="${esc(name)}" ${filter.categories.has(name)?'checked':''}>${categoryLabel(name)}</label></td><td>${stvrRate===null?' - ':fmt(stvrRate,3)} <small class="category-difference" title="STVR rate compared with the non-STVR residential rate for this category; both rates use calendar years">${percent}</small><small>(${x})</small></td><td class="random-category-column">${b.links?fmt(y/b.links/S.exposure_years,3):' - '} <small>(${y})</small></td><td>${averageRate===null?' - ':fmt(averageRate,3)} <small>(${z})</small></td></tr>`;
     }).join('');
         const mapMatch=pin=>selectedPins.has(pin)&&(!categorySelectionActive()||(propsFor(pin)?.citizen_direct_calls||0)>0);
-    licenseOutlines.setStyle(f=>{const flags=flagReasons(f.id),flagged=flags.overCapacity||flags.amenities.length>0,match=mapMatch(f.id);return {color:match?'#12365f':'#8494a6',weight:match?4.5:2.5,opacity:match?1:.7,fillOpacity:match?0.55:0.15,fillColor:flagged?'url(#licensed-parcel-crosshatch)':'url(#licensed-parcel-hatch)'};});
-    dots.eachLayer(marker=>{const match=mapMatch(marker.studyPin);marker.setStyle({color:match?'#fff':'#e3e7eb',fillColor:match?'#193b63':'#a5b0bd',opacity:1,fillOpacity:match?1:.8});});
+    licenseOutlines.setStyle(f=>{if(hiddenPermitType(f.id))return {opacity:0,fillOpacity:0};const flags=flagReasons(f.id),flagged=flags.overCapacity||flags.amenities.length>0,match=mapMatch(f.id);return {color:match?'#12365f':'#8494a6',weight:match?4.5:2.5,opacity:match?1:.7,fillOpacity:match?0.55:0.15,fillColor:flagged?'url(#licensed-parcel-crosshatch)':'url(#licensed-parcel-hatch)'};});
+    dots.eachLayer(marker=>{if(hiddenPermitType(marker.studyPin)){marker.setStyle({opacity:0,fillOpacity:0});return;}const match=mapMatch(marker.studyPin);marker.setStyle({color:match?'#fff':'#e3e7eb',fillColor:match?'#193b63':'#a5b0bd',opacity:1,fillOpacity:match?1:.8});});
     const controls=new Set(currentControls);controlOutlines.setStyle(f=>({opacity:controls.has(f.id)&&propertyVisible(f.id)?1:0}));
     excludedLayer.setStyle(f=>({opacity:propertyVisible(f.id)?1:0,fillOpacity:propertyVisible(f.id)?0.24:0}));
-    parcelLayer.setStyle(f=>{const base=parcelStyle(f);if(f.properties.licensed&&!mapMatch(f.id))return {...base,color:'#aeb8c2',fillColor:'#dce2e8',opacity:.85,fillOpacity:.55};if(!propertyVisible(f.id))return {...base,opacity:0,fillOpacity:0};return base;});
+    parcelLayer.setStyle(f=>{const base=parcelStyle(f);if(hiddenPermitType(f.id))return {...base,opacity:0,fillOpacity:0};if(f.properties.licensed&&!mapMatch(f.id))return {...base,color:'#aeb8c2',fillColor:'#dce2e8',opacity:.85,fillOpacity:.55};if(!propertyVisible(f.id))return {...base,opacity:0,fillOpacity:0};return base;});
     currentListings.sort((a,b)=>metric(b)-metric(a)||Number(b.capacity_overage||0)-Number(a.capacity_overage||0)||a.folder_name.localeCompare(b.folder_name));
-    const reference=filter.rank==='direct'?b.directRate:filter.rank==='combined'?b.combinedPerParcel:b.rate;
+    const reference=allResidential.directRate;
     const rankedListings=currentListings.filter(l=>(!categorySelectionActive()||(propsFor(l.pin)?.citizen_direct_calls||0)>0)&&(!filter.aboveAverage||(listingRate(l)!==null&&listingRate(l)>reference)));
-    $('above-average-note').textContent=`Ranked list only; statistics unchanged. ${filter.rank==='direct'?'House':filter.rank==='combined'?'House + neighbors':'Neighbors only'} calls per parcel/year, STVR uses calendar-year rates; random reference for selected call types ${fmt(reference,3)}.`;
+    $('above-average-note').textContent=`Ranked list only; statistics unchanged. ${filter.rank==='direct'?'House':filter.rank==='combined'?'House + neighbors':'Neighbors only'} calls per parcel/year, STVR uses calendar-year rates; non-STVR residential direct-call reference for selected call types ${fmt(reference,3)} per parcel/year.`;
     const qualifyingParcels=(filter.comparisonMode!=='none'||filter.minApproved||filter.minTotalCalls||filter.minCalls)?[...selectedPins].filter(pin=>!categorySelectionActive()||(propsFor(pin)?.citizen_direct_calls||0)>0).sort((a,b)=>propsFor(b).citizen_direct_calls-propsFor(a).citizen_direct_calls):[];
     $('direct-call-parcels').innerHTML=(filter.comparisonMode!=='none'||filter.minApproved||filter.minTotalCalls||filter.minCalls)?`<details open><summary>${fmt(qualifyingParcels.length,0)} matching licensed parcels</summary><p class="note">Includes parcels without a matched listing. Counts are for the study period and selected call categories.</p>${qualifyingParcels.map(pin=>`<div class="listing-summary"><button type="button" class="property-link" data-direct-parcel="${esc(pin)}">${esc(features.get(pin).properties.address)}</button>${fmt(propsFor(pin).citizen_direct_calls,0)} direct calls | largest recorded permit: ${approvedCapacity(pin)===null?'unknown':esc(approvedCapacity(pin))+' guests'}</div>`).join('')}</details>`:'';
     $('listing-match-status').textContent=`${rankedListings.length.toLocaleString()} listing rows | ${new Set(rankedListings.map(l=>l.pin)).size.toLocaleString()} parcels | top 40`;
@@ -170,7 +173,7 @@
     refreshClearButton();
     window.dispatchEvent(new Event('stvr-filters-changed'));
   }
-  window.ListingScreen={propertyVisible,mapMatches:pin=>selectedPins.has(pin)&&(!categorySelectionActive()||(propsFor(pin)?.citizen_direct_calls||0)>0),flagReasons,propertyLinksHTML,detectedPermits:(pin,listingId)=>new Set((listByPin.get(pin)||[]).filter(l=>!listingId||String(l.listing_id)===String(listingId)).flatMap(l=>l.permit_numbers.match(/SVR-[0-9]+/g)||[])),propsFor,callAllowed,categoryLabel,parcelHTML,render};
+  window.ListingScreen={propertyVisible,selectedPermitType,mapMatches:pin=>selectedPins.has(pin)&&(!categorySelectionActive()||(propsFor(pin)?.citizen_direct_calls||0)>0),flagReasons,propertyLinksHTML,detectedPermits:(pin,listingId)=>new Set((listByPin.get(pin)||[]).filter(l=>!listingId||String(l.listing_id)===String(listingId)).flatMap(l=>l.permit_numbers.match(/SVR-[0-9]+/g)||[])),propsFor,callAllowed,categoryLabel,parcelHTML,render};
   window.contextPopup=function(f){const p=f.properties,cs=(contextCallsByPin.get(f.id)||[]).filter(c=>(!citizen()||c.initiation==='Cit Initiated')&&callAllowed(c));return `<div class="popup-title">${esc(p.address)}</div><p class="popup-warning">Exploration only. Excluded from both averages: ${esc(p.exclusion.replaceAll('_',' '))}</p><div>PIN ${esc(p.pin)}</div><p><span class="popup-count">${cs.length}</span> retained directly matched calls - ${fmt(cs.length/S.exposure_years)}/year</p><div>${p.permits.map(esc).join(', ')}</div><p class="popup-muted">STVR border neighbors: ${p.neighboring_STVR_PINs.map(esc).join(', ')||'none'}. No commercial or hotel call enters either statistical average.</p><details class="popup-calls"><summary>Explore ${cs.length} calls</summary><table><tbody>${cs.map(c=>`<tr data-call-number="${esc(c.number)}"><td>${esc(c.date)}<br>${esc(c.number)}</td><td>${categoryLabel(c.category)}<br>${esc(c.type)}<br>${esc(c.address)}</td></tr>`).join('')}</tbody></table></details>${parcelHTML(f.id)}`;};
   $('feature-filters').innerHTML=screen.features.map(f=>`<label><input type="checkbox" value="${esc(f.id)}" ${filter.features.has(f.id)?'checked':''}><span>${f.emoji} ${esc(f.label)} <span class="feature-count" data-feature-count="${esc(f.id)}"></span></span></label>`).join('');
   $('listing-coverage').textContent=`${screen.summary.text_covered_residential_licensed_parcels.toLocaleString()} residential licensed parcels have matched numbers in Airbnb listings. Unmatched/out-of-area listings stay in the all-listings audit.`;
@@ -194,6 +197,7 @@
   $('feature-evidence').onchange=e=>{filter.evidence=e.target.value;update();};
   $('feature-mode').onchange=e=>{filter.mode=e.target.value;update();};
   $('max-three-permits').onchange=e=>{filter.maxThreePermits=e.target.checked;update();};
+  $('hide-unchecked-permit-types').onchange=e=>{filter.hideUncheckedPermitTypes=e.target.checked;update();};
   for(const [id,type] of [['permit-owner','owner'],['permit-non-owner','non_owner']])$(id).onchange=e=>{if(e.target.checked)filter.permitTypes.add(type);else filter.permitTypes.delete(type);update();};
   $('feature-filters').onchange=e=>{if(e.target.checked)filter.features.add(e.target.value);else filter.features.delete(e.target.value);update();};
   $('above-average').onchange=e=>{filter.aboveAverage=e.target.checked;render();};
@@ -206,6 +210,7 @@
   $('search').addEventListener('input',refreshClearButton);
   function applyPreferences(saved={}){
     const choice=(v,allowed,fallback)=>allowed.includes(v)?v:fallback;
+    filter.hideUncheckedPermitTypes=saved.hideUncheckedPermitTypes===true;$('hide-unchecked-permit-types').checked=filter.hideUncheckedPermitTypes;
     filter.permitTypes=new Set((Array.isArray(saved.permitTypes)?saved.permitTypes:[]).filter(x=>x==='owner'||x==='non_owner'));
     filter.maxThreePermits=typeof saved.maxThreePermits==='boolean'?saved.maxThreePermits:false;$('max-three-permits').checked=filter.maxThreePermits;
     $('permit-owner').checked=filter.permitTypes.has('owner');$('permit-non-owner').checked=filter.permitTypes.has('non_owner');
