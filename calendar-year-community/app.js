@@ -77,7 +77,7 @@ for(const [pin,rows] of licensesByPin){const r=rows[0];const marker=L.circleMark
 dots.addTo(map);
 let points=L.layerGroup();
 function drawPoints(){points.clearLayers();if(!state.points){map.removeLayer(points);return;}
-  for(const c of D.calls){if(citizen()&&c.initiation!=='Cit Initiated')continue;if(window.ListingScreen&&!window.ListingScreen.callAllowed(c))continue;const lat=Number(c.latitude),lon=Number(c.longitude);if(!Number.isFinite(lat)||!Number.isFinite(lon)||lat<31.5||lat>33||lon<-82||lon>-80.5)continue;
+  for(const c of D.calls){if(citizen()&&c.initiation!=='Cit Initiated')continue;if(window.ListingScreen&&(!window.ListingScreen.callAllowed(c)||!window.ListingScreen.propertyVisible(c.pin)))continue;const lat=Number(c.latitude),lon=Number(c.longitude);if(!Number.isFinite(lat)||!Number.isFinite(lon)||lat<31.5||lat>33||lon<-82||lon>-80.5)continue;
     // Scope is determined by definitive recorded-address parcel, not by potentially offset point coordinates.
     const point=L.latLng(lat,lon);if(!boundary.getBounds().contains(point)||!pointInScope(lon,lat))continue;
     L.circleMarker(point,{radius:2,color:'#bb503b',weight:.5,fillOpacity:.55}).bindPopup(`${esc(c.date)} - ${esc(c.number)}<br>${esc(c.type)}<br>${esc(c.address)}`).addTo(points);}
