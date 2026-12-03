@@ -2,7 +2,7 @@
 import re
 from processing.address_normalization import clean, normalize_address
 
-VERSION = '1.0.0'
+VERSION = '2.0.0'
 
 def normalize_cad_address(address):
     text = clean(address)

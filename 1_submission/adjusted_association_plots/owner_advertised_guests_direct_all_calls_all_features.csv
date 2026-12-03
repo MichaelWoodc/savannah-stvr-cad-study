@@ -1,0 +1,9 @@
+cohort,capacity_control,scope,outcome,feature,label,family,properties,events,present_properties,absent_properties,present_calls,absent_calls,adjusted_rate_ratio,ci_low,ci_high,p_value,q_fdr
+owner,advertised_guests,direct,All calls,mention_bar,Bar mention,amenities,61,93,17,44,26,67,0.9268316556710671,0.5261305216102247,1.6327068715286592,0.7925359072483747,0.905330822882539
+owner,advertised_guests,direct,All calls,mention_wine,Wine / wine accessories,amenities,61,93,46,15,70,23,0.9555157012902051,0.49563217583599434,1.8421125583142715,0.8919233202206676,0.9509309699044776
+owner,advertised_guests,direct,All calls,mention_outdoor,Outdoor space,amenities,61,93,46,15,83,10,2.577331636923677,1.2302594609843533,5.399380031081235,0.012099959421881102,0.1316852726693034
+owner,advertised_guests,direct,All calls,mention_yard,Yard / garden / courtyard,amenities,61,93,42,19,78,15,2.240810138466879,1.0212760152152383,4.9166239115071235,0.04416593330523719,0.2643646579270626
+owner,advertised_guests,direct,All calls,mention_events,Events / gatherings,amenities,61,93,14,47,28,65,1.3151442463926843,0.7357417940050055,2.3508306893981,0.35525782003224515,0.6738725609868652
+owner,advertised_guests,direct,All calls,mention_patio,Patio / deck / balcony / porch,amenities,61,93,43,18,77,16,1.9173450718324534,1.0399661843050818,3.534934289172763,0.037018923463283684,0.24235826454868536
+owner,advertised_guests,direct,All calls,mention_grill,Grill / BBQ,amenities,61,93,19,42,35,58,1.2810413689217583,0.7339103407161702,2.2360592266454966,0.383502921653863,0.6900325177602168
+owner,advertised_guests,direct,All calls,mention_outdoor_dining,Outdoor dining,amenities,61,93,24,37,47,46,1.4655255950529988,0.802495825618099,2.67635693693633,0.21353038018049575,0.5307463972028476

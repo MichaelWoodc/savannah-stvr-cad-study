@@ -7,13 +7,14 @@ import numpy as np
 import pandas as pd
 from processing.citizen_only import select as citizen_only
 from processing.collect_plots import TYPES,SIZES
+from processing.plot_axes import plot_filename
 
 ROOT=Path(__file__).resolve().parents[1]
 
 def build(root=ROOT):
     root=Path(root);out=root/'top_correlations';out.mkdir(exist_ok=True)
     for previous in out.iterdir():
-        if previous.name[:2].isdigit() and previous.name[2:4]=='__' and previous.suffix in ['.png','.svg','.csv']:
+        if previous.name[:2].isdigit() and previous.name[2:3]=='_' and previous.suffix in ['.png','.svg','.csv']:
             assert previous.resolve().is_relative_to(out.resolve())
             previous.unlink()
     source=root/'plots_with_trends_with_averages'
@@ -41,7 +42,7 @@ def build(root=ROOT):
             address=r.address,source=r.source))
     reverse={v:k for k,v in TYPES.items()};factors=[];properties={};audit=[]
     for rank,(_,row) in enumerate(picks.iterrows(),1):
-        parts=row['plot'].split('__');cohort=parts[1];size=parts[2];kind=reverse[row['series']]
+        cohort=row['cohort'];size=row['size_measure'];kind=reverse[row['series']]
         ids=[]
         for p in data['properties']:
             if p['permit_type']!=kind:continue
@@ -68,7 +69,7 @@ def build(root=ROOT):
         for pin in ids:
             actual=sum(c['category']==row['category'] for c in properties[pin]['calls'])
             assert actual==properties[pin]['counts'][row['category']],(pin,row['category'],actual)
-        base=f'{rank:02d}__'+row['plot']
+        base=plot_filename(f'{rank:02d}__'+row['plot'])
         for extension in ['png','svg','csv']:shutil.copy2(source/(row['plot']+'.'+extension),out/(base+'.'+extension))
         factors.append(dict(id=str(rank),rank=rank,plot=row['plot'],size=size,size_label=SIZES[size],
             category=row['category'],permit_type=kind,series=row['series'],cohort=cohort,
@@ -85,7 +86,7 @@ def build(root=ROOT):
         source_call_records_sha256=hashlib.sha256((root/'processed_data/full_period_calls/combined_calls.csv').read_bytes()).hexdigest(),
         source_match_audit_sha256=hashlib.sha256((root/'processed_data/listing_matches/source_match_audit.csv').read_bytes()).hexdigest()))
     (out/'data.js').write_text('window.TOP_CORRELATIONS='+json.dumps(payload,allow_nan=False)+';',encoding='utf-8')
-    (out/'README.md').write_text('# Top 10 upward associations\n\nOpen [the interactive property explorer](index.html). This folder contains exactly ten plots in PNG and SVG, with the corresponding group CSVs. Plots include trends and averages; images are linked rather than embedded in the page.\n\nThe selection follows the existing exploratory ranking, removing duplicate series/data and duplicate plots. It ranks exact-size associations by fitted increase per one SD of size relative to mean rate, with parcel/event/size-level support limits. It is not a ranking by Pearson correlation, a causal effect, or a finding of violations. All ten currently involve non-owner-occupied properties. Some cohorts overlap.\n\nClick a factor to inspect its exact source cohort, including zero-call parcels. Use size/search and calls-only filters to narrow the list. Each property expands to matching category call records and Airbnb evidence. Counts match the ranked plot, count each parcel once, and exclude patrol/proactive records. Rates use the fixed 59% scenario and the stated category period.\n\nRebuild with `python -m processing.top_correlations`.\n\n'+ '\n'.join(f"- {f['rank']}. [{f['size_label']} / {f['category']} / {f['cohort_label']}]({f['png']})" for f in factors)+'\n',encoding='utf-8')
+    (out/'README.md').write_text('# Top correlations\n\n1. Rebuild: `python -m processing.top_correlations`.\n2. Open `index.html`.\n',encoding='utf-8')
     print(f'Packaged 10 plots, {len(properties)} unique properties and {len(audit)} factor/property memberships.')
     return payload
 

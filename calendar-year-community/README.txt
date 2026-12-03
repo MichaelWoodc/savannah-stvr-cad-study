@@ -1,1 +1,4 @@
-Calendar-year community comparison. The historical study license inventory is retained. New normalized inventory certificates are not added unless documentation establishes they were active during the call period; expiration dates alone do not establish issue dates. Default: minimum 6 advertised guests, a listing-text on-site pool candidate, and categories with greater direct citizen-initiated call rates than non-STVR residential parcels, selected from these same data. See category_selection.csv. The selection is exploratory, subject to selection bias, and does not establish causation. Use Show all categories for an all-calls comparison and remove the guest filter to see all licensed parcels. For this default group, selected-category rates are 0.27 versus 0.13 per parcel per calendar year; with all categories they are 0.50 versus 0.62. The 8+ direct-call preset uses all categories. Source data cover 2024-09-21 through 2026-10-16.
+# Calendar-year community comparison
+
+1. Open the comparison outputs in this folder.
+2. Use the filters to change the comparison group.

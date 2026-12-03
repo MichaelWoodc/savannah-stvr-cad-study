@@ -1,6 +1,11 @@
 """Discrete guest/room/count axes; approved capacity uses even-numbered ticks."""
 import math
+import re
 from matplotlib.ticker import MaxNLocator, MultipleLocator, StrMethodFormatter
+
+def plot_filename(name):
+    return re.sub(r'_+', '_', name)
+
 
 def discrete_axis(ax,label='',approved=False):
     text=label.lower()
