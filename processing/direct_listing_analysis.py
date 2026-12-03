@@ -22,7 +22,6 @@ def run(root=ROOT):
     calls,coverage=load_calls(root,study,parcels)
     years=coverage['exposure_years']
     parking_years=coverage['parking_exposure_years']
-    parking_note=f"* Parking uses {coverage['parking_date_start']} to {coverage['parking_date_end']} ({parking_years:.3f} years); later parking coverage is unavailable."
     assert calls.number.is_unique
     listings=pd.read_csv(root/'listing_screen_all.csv',dtype=str).fillna('')
     inventory=pd.read_csv(root/'processed_data/listing_details/current_detail_inventory.csv',dtype=str).fillna('')
@@ -107,10 +106,9 @@ def run(root=ROOT):
                     ax.set(title=cat+('*' if cat=='Parking complaints' else ''),xlabel=label,ylabel='Calls per estimated occupied year',ylim=(0,None));ax.grid(alpha=.2);ax.legend(fontsize=7)
                     if size=='guests':ax.set_xticks(range(2,int(valid[size].max())+1,2))
                 axs.flat[-1].axis('off')
-                axs.flat[-1].text(0,.9,f'{len(valid)} parcels; point labels are parcel counts.\nEach parcel counted once, including zeros.\nAbove-average selection uses overall calls.\n\nCalendar annual rate / 0.59 is a scenario.\nCalls are not assigned to occupied nights.\nNo neighbor calls or building-type filter.',va='top',fontsize=11)
-                fig.suptitle(f'Direct property calls by {size}: {cohort.replace("_"," ")} ({measure})\n'+coverage['date_start']+' to '+coverage['date_end']+'; parking period exception*')
-                fig.text(.04,.015,parking_note,fontsize=9)
-                fig.tight_layout(rect=(0,.05,1,.96))
+                axs.flat[-1].text(0,.9,'59% scenario; parcels counted once.',va='top',fontsize=11)
+                fig.suptitle(f'Direct property calls: {size} ({cohort.replace("_"," ")})')
+                fig.tight_layout()
                 for ext in ['png','svg']:fig.savefig(out/f'{measure}_{size}_{cohort}.{ext}',dpi=150)
                 plt.close(fig)
                 # A dedicated parking graph is always written, including valid zero-call groups.
@@ -119,9 +117,8 @@ def run(root=ROOT):
                 ax.axhline(baselines['Parking complaints'],color='#b45309',linestyle='--',label='Same-period residential average')
                 for x,row in mean.iterrows():
                     ax.annotate(f'n={int(row.parcels)}',(x,row['Parking complaints_adjusted_rate']),xytext=(0,7),textcoords='offset points',ha='center',fontsize=8)
-                ax.set(title='Parking complaints* ('+cohort.replace('_',' ')+')',xlabel=label,ylabel='Calls per estimated occupied year',ylim=(0,None));ax.grid(alpha=.2);ax.legend()
-                fig.text(.06,.025,parking_note+'\n* Cohort: '+cohort.replace('_',' ')+'. Initiation: '+measure+'. No positive-call-only filtering; zero-call parcels included.',fontsize=8)
-                fig.tight_layout(rect=(0,.10,1,1))
+                ax.set(title='Parking complaints ('+cohort.replace('_',' ')+')',xlabel=label,ylabel='Calls per estimated occupied year',ylim=(0,None));ax.grid(alpha=.2);ax.legend()
+                fig.tight_layout()
                 for ext in ['png','svg']:fig.savefig(out/f'{measure}_{size}_{cohort}_parking.{ext}',dpi=150)
                 plt.close(fig)
             cumulative=[]
@@ -139,9 +136,8 @@ def run(root=ROOT):
                 cutoff_label='Minimum advertised guest capacity' if size=='guests' else 'Minimum advertised bedrooms'
                 ax.set(title=cat+('*' if cat=='Parking complaints' else ''),xlabel=cutoff_label,ylabel='Calls per estimated occupied year',ylim=(0,max(cumulative[cat].max(),baselines[cat],.001)*1.15));ax.grid(alpha=.2);ax.legend(fontsize=8)
             axs.flat[-1].axis('off')
-            fig.suptitle('Minimum-size filters, matching the original map: '+size+' ('+measure+')\n'+coverage['date_start']+' to '+coverage['date_end']+'; parking period exception*')
-            fig.text(.04,.015,parking_note,fontsize=9)
-            fig.tight_layout(rect=(0,.05,1,.95))
+            fig.suptitle('Minimum-size calls: '+size+' ('+measure+')')
+            fig.tight_layout()
             for ext in ['png','svg']:fig.savefig(out/f'{measure}_{size}_minimum_threshold.{ext}',dpi=150)
             plt.close(fig)
         for feature in features:

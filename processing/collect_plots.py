@@ -4,7 +4,6 @@ import csv
 import hashlib
 import json
 import re
-import textwrap
 import numpy as np
 import pandas as pd
 import matplotlib
@@ -12,7 +11,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from bs4 import BeautifulSoup
 from processing.citizen_only import select as citizen_only
-from processing.plot_axes import discrete_axis
+from processing.plot_axes import discrete_axis,plot_filename
 
 ROOT=Path(__file__).resolve().parents[1]
 TYPES={'owner':'Owner-occupied','non_owner':'Non-owner-occupied','mixed':'Mixed permit types','unknown':'Unknown'}
@@ -24,6 +23,7 @@ def slug(value):return re.sub(r'[^a-z0-9]+','_',str(value).lower()).strip('_')
 
 def curve(root,name,title,xlabel,series,note,baseline=None):
     global COUNTER
+    name=plot_filename(name)
     out=root/'plots';fig,ax=plt.subplots(figsize=(11,7))
     table=[]
     for label,points,color in series:
@@ -38,25 +38,24 @@ def curve(root,name,title,xlabel,series,note,baseline=None):
     ax.grid(alpha=.2);ax.legend(fontsize=9)
     ax.margins(y=.15)
     discrete_axis(ax,xlabel)
-    fig.text(.08,.02,'\n'.join(textwrap.wrap('Citizen initiated only; patrol and proactive-stop labels excluded. '+note,width=150)),fontsize=8,va='bottom')
-    fig.tight_layout(rect=(0,.13,1,1))
+    fig.tight_layout()
     assert len(fig.axes)==1
     for extension in ['png','svg']:fig.savefig(out/(name+'.'+extension),dpi=140)
     plt.close(fig)
     pd.DataFrame(table,columns=['series','size','rate','parcels']).to_csv(out/(name+'.csv'),index=False)
     COUNTER+=1
-    if COUNTER%20==0:print(f'Exported {COUNTER} individual citizen-only charts',flush=True)
+    if COUNTER%20==0:print(f'Plots exported: {COUNTER}',flush=True)
 
 def current_reports(root):
     report=json.loads((root/'direct_listing_calls/report_data.js').read_text(encoding='utf-8').removeprefix('window.DIRECT_REPORT=').removesuffix(';'))
     data=report['controls'];summary=report['summary']
-    for cohort in ['every_licensed_address','matched_airbnb','at_or_above_approved','above_approved']:
+    for cohort in ['every_licensed_address','matched_airbnb','at_or_above_approved']:
         for size,label in SIZES.items():
             rows=[]
             for p in data['properties']:
                 ls=p['listings']
-                if cohort in ['at_or_above_approved','above_approved']:
-                    ls=[l for l in ls if l['guests'] is not None and l['approved_guests'] is not None and (l['guests']>=l['approved_guests'] if cohort=='at_or_above_approved' else l['guests']>l['approved_guests'])]
+                if cohort=='at_or_above_approved':
+                    ls=[l for l in ls if l['guests'] is not None and l['approved_guests'] is not None and l['guests']>=l['approved_guests']]
                 if cohort!='every_licensed_address' and not ls:continue
                 if size in ['guests','bedrooms','capacity_difference']:
                     values=[l['overage' if size=='capacity_difference' else size] for l in ls]
@@ -77,6 +76,8 @@ def current_reports(root):
                     note=f"Period {summary['date_start']} to {summary['date_end']}. 59% booking-occupancy scenario. Each parcel counted once per group; zeros included. No amenity or above-average filter. Unknown sizes omitted."
                     if parking:note+=' '+summary['category_coverage_note']
                     name=f'current_direct__{cohort}__{size}__{grouping}__{slug(category)}'
+                    if size=='approved_guests' and grouping=='minimum':
+                        name=f'current_direct__{cohort}__minimum_approved_guests__{slug(category)}'
                     title=('All citizen-initiated calls' if category=='All calls' else category)
                     curve(root,name,title+('*' if parking else '')+' | '+cohort.replace('_',' '),('Minimum ' if grouping=='minimum' else '')+label,lines,note,summary['measures']['citizen']['baselines'][category])
 
@@ -158,14 +159,14 @@ def collect(root=ROOT):
     historical_occupancy(root)
     historical_neighbors(root)
     historical_direct(root)
-    update_pages(root)
     files=sorted(p for p in out.iterdir() if p.suffix.lower() in ['.png','.svg'])
     with (out/'manifest.csv').open('w',newline='',encoding='utf-8') as handle:
         writer=csv.DictWriter(handle,fieldnames=['file','series','bytes','sha256']);writer.writeheader()
-        for p in files:writer.writerow(dict(file=p.name,series=p.name.split('__')[0],bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
-    pngs=[p for p in files if p.suffix=='.png']
-    (out/'README.md').write_text('# Individual plot collection\n\nEvery chart is a separate PNG and SVG, with matching data CSVs. There are no subplot sheets. All call charts use citizen initiation only, with patrol, crime-hot-spot, traffic/subject-stop, park/walk/talk and community-engagement dispatch labels excluded. Original raw logs and audit records are preserved outside this collection. `manifest.csv` lists all image files.\n\n`current_direct__` exports the current address and occupancy cohorts across all five size options and exact/minimum-size groups. Owner/non-owner permit types remain separate lines on each chart; initiation is never split. These presets use 59% booking occupancy and no amenity or above-average filter. `original_size__`, `occupancy_plots__`, `occupancy_plots_commercial_excluded__`, `neighborhood__` and `saved_direct__` reproduce the earlier analysis families using citizen-only records and their stated periods/denominators.\n\nCurrent full span: January 1, 2024-October 16, 2026. Parking uses the supported January 1-September 20, 2024 period and is marked with *. Earlier snapshots retain their own labeled periods. A reference parcel map, if present, is not a call-rate chart. Arbitrary browser filter combinations were not recorded as historical artifacts.\n\n## PNG files\n\n'+'\n'.join(f'- [{p.name}]({p.name})' for p in pngs)+'\n',encoding='utf-8')
-    print(f'Complete: {COUNTER} individual citizen-only charts, PNG and SVG plus data CSVs.',flush=True)
+        for p in files:
+            series=next((prefix for prefix in ['occupancy_plots_commercial_excluded','current_direct','saved_direct','original_size','occupancy_plots','neighborhood'] if p.name.startswith(prefix+'_')),'other')
+            writer.writerow(dict(file=p.name,series=series,bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
+    (out/'README.md').write_text('# Plot collection\n\n1. Rebuild: `python -m processing.collect_plots`.\n2. Open the plots in this folder.\n',encoding='utf-8')
+    print(f'Plot collection rebuilt: {COUNTER} charts.',flush=True)
     return COUNTER
 
 if __name__=='__main__':collect()

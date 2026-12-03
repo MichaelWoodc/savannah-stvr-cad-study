@@ -6,6 +6,7 @@ import shutil
 from pathlib import Path
 from urllib.parse import unquote
 from bs4 import BeautifulSoup
+from processing.plot_axes import plot_filename
 
 def archive(root, group=None):
     root=Path(root).resolve();dest=root/'plots';dest.mkdir(exist_ok=True)
@@ -16,13 +17,13 @@ def archive(root, group=None):
             if source.suffix.lower() not in ('.svg','.png'):continue
             source=source.resolve()
             assert source.is_relative_to(root)
-            name=(directory.name+'__' if directory!=root else '')+source.name
+            name=plot_filename((directory.name+'__' if directory!=root else '')+source.name)
             target=(dest/name).resolve();assert target.is_relative_to(dest)
             if target.exists():
                 if target.read_bytes()==source.read_bytes():source.unlink()
                 else:
                     suffix=hashlib.sha256(source.read_bytes()).hexdigest()[:10]
-                    previous=dest/(target.stem+'__previous_'+hashlib.sha256(target.read_bytes()).hexdigest()[:10]+target.suffix)
+                    previous=dest/(plot_filename(target.stem+'__previous_'+hashlib.sha256(target.read_bytes()).hexdigest()[:10])+target.suffix)
                     if not previous.exists():shutil.copy2(target,previous)
                     shutil.move(str(source),str(target))
             else:shutil.move(str(source),str(target))

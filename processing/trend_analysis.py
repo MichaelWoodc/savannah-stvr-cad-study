@@ -3,7 +3,6 @@ from pathlib import Path
 import hashlib
 import json
 import shutil
-import textwrap
 import warnings
 import numpy as np
 import pandas as pd
@@ -11,7 +10,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import statsmodels.api as sm
-from processing.plot_axes import discrete_axis
+from processing.plot_axes import discrete_axis,plot_filename
 from processing.collect_plots import SIZES,slug,TYPES,COLORS
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -51,29 +50,40 @@ class Analysis:
         self.before={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in self.source.iterdir() if p.is_file()}
 
     def metadata(self,name):
-        parts=name.split('__');kind=parts[0];minimum='minimum' in name
         categories={slug(c):c for c in self.data['categories']}
-        category=categories.get(parts[-1],parts[-1].replace('_',' '))
-        key=parts[2] if kind=='current_direct' else ('guests' if 'guests' in name else 'bedrooms' if 'bedrooms' in name else 'approved_guests')
-        xlabel=SIZES[key];baseline=None
-        note='Citizen-initiated only; proactive patrol/stop labels excluded. A fitted association is not a causal effect.'
-        if kind in ['current_direct','saved_direct']:
-            note+=f" Available span {self.summary['date_start']} to {self.summary['date_end']}; annual rates / 0.59."
-            if category in self.summary['measures']['citizen']['baselines']:baseline=self.summary['measures']['citizen']['baselines'][category]
-            if category=='Parking complaints':note+=' '+self.summary['category_coverage_note']
-        elif kind=='original_size':
-            note+=' Original published span 2024-09-21 to 2026-10-16; calendar-year rates without booking adjustment. Neighbor totals are per focal property, not per neighbor.'
+        category_key=next((key for key in sorted(categories,key=len,reverse=True) if name.endswith('_'+key)),name.rsplit('_',1)[-1])
+        category=categories.get(category_key,category_key.replace('_',' '))
+        if '__' in name:
+            parts=name.split('__');kind=parts[0];cohort=parts[1] if kind=='current_direct' else None
+            minimum='minimum' in name
+            key=parts[2] if kind=='current_direct' else ('guests' if 'guests' in name else 'bedrooms' if 'bedrooms' in name else 'approved_guests')
+            title_parts=parts[1:-1]
         else:
-            note+=' Historical 2024-01-01 to 2024-09-20 snapshot; no annual or booking adjustment. Keep its own denominator and category rules.'
-        if minimum:note+=' Cutoff groups overlap; their fits are descriptive and are excluded from the primary ranking.'
-        title=category.title()+' | '+(' / '.join(parts[1:-1]).replace('_',' ') if len(parts)>2 else name.replace('_',' '))
-        return dict(kind=kind,key=key,category=category,minimum=minimum,xlabel=('Minimum ' if minimum else '')+xlabel,title=title,note=note,baseline=baseline)
+            kind=next((prefix for prefix in ['occupancy_plots_commercial_excluded','current_direct','saved_direct','original_size','occupancy_plots','neighborhood','amenities','review_priorities'] if name.startswith(prefix+'_')),name.split('_',1)[0])
+            minimum='_minimum_' in f'_{name}_' or name.endswith('_minimum')
+            cohort=None;key='guests' if 'guests' in name else 'bedrooms' if 'bedrooms' in name else 'approved_guests'
+            title_parts=[]
+            if kind=='current_direct':
+                cohorts=['every_licensed_address','matched_airbnb','at_or_above_approved']
+                cohort=next((value for value in cohorts if name.startswith(f'current_direct_{value}_')),None)
+                if cohort:
+                    remainder=name[len(f'current_direct_{cohort}_'):]
+                    key='approved_guests' if remainder.startswith('minimum_approved_guests_') else next((value for value in sorted(SIZES,key=len,reverse=True) if remainder.startswith(value+'_')),key)
+                    title_parts=[cohort,key]
+            elif kind=='original_size':
+                key=name.rsplit('_',1)[-1]
+                title_parts=[key]
+        xlabel=SIZES[key];baseline=None
+        if kind in ['current_direct','saved_direct']:
+            if category in self.summary['measures']['citizen']['baselines']:baseline=self.summary['measures']['citizen']['baselines'][category]
+        title=category.title()+' | '+(' / '.join(title_parts).replace('_',' ') if title_parts else name.replace('_',' '))
+        return dict(kind=kind,key=key,cohort=cohort,category=category,minimum=minimum,xlabel=('Minimum ' if minimum else '')+xlabel,title=title,baseline=baseline)
 
-    def save_variants(self,fig,ax,name,note,averages=(),baseline=None,horizontal=False):
+    def save_variants(self,fig,ax,name,averages=(),baseline=None,horizontal=False):
+        name=plot_filename(name)
         assert len(fig.axes)==1
         ax.grid(alpha=.18);ax.legend(fontsize=8)
-        fig.text(.07,.02,'\n'.join(textwrap.wrap(note,width=145)),fontsize=8,va='bottom')
-        fig.tight_layout(rect=(0,.15,1,1))
+        fig.tight_layout()
         for ext in ['png','svg']:fig.savefig(self.out/(name+'.'+ext),dpi=140)
         if baseline is not None:
             if horizontal:ax.axvline(baseline,color='#6b7280',linestyle='--',label=f'Residential reference {baseline:.3f}')
@@ -89,7 +99,7 @@ class Analysis:
                 lo,hi=ax.get_xlim();ax.set_xlim(min(0,lo),max(hi,max(references)*1.15))
             else:
                 lo,hi=ax.get_ylim();ax.set_ylim(min(0,lo),max(hi,max(references)*1.15))
-        ax.legend(fontsize=8);fig.tight_layout(rect=(0,.15,1,1))
+        ax.legend(fontsize=8);fig.tight_layout()
         for ext in ['png','svg']:fig.savefig(self.avg/(name+'.'+ext),dpi=140)
         plt.close(fig);self.plot_count+=1
         if self.plot_count%20==0:print(f'Exported {self.plot_count} individual trend plots into both folders',flush=True)
@@ -105,19 +115,19 @@ class Analysis:
                 ax.plot(part['size'],part.rate,'o-',color=color,label=label,markersize=4,alpha=.7)
                 fit=fit_trend(part,meta['minimum'])
                 if fit:
-                    xx=np.array([fit['x_min'],fit['x_max']]);ax.plot(xx,fit['intercept']+fit['slope']*xx,color=color,linestyle='--',linewidth=2,label=f"{label} trend: slope {fit['slope']:.3f}; group R² {fit['r2_group_means']:.2f}")
+                    xx=np.array([fit['x_min'],fit['x_max']]);ax.plot(xx,fit['intercept']+fit['slope']*xx,color=color,linestyle='--',linewidth=2,label=f'{label} trend')
                     events=np.nan
                     if meta['kind']=='current_direct' and not meta['minimum']:
                         exposure=self.summary['call_coverage']['parking_exposure_years'] if meta['category']=='Parking complaints' else self.summary['exposure_years']
                         events=float((part.rate*part.parcels).sum()*.59*exposure)
-                    primary=meta['kind']=='current_direct' and source.stem.split('__')[1] in ['every_licensed_address','matched_airbnb'] and not meta['minimum'] and meta['key']!='capacity_difference'
+                    primary=meta['kind']=='current_direct' and meta['cohort'] in ['every_licensed_address','matched_airbnb'] and not meta['minimum'] and meta['key']!='capacity_difference'
                     supported=primary and fit['slope']>1e-10 and fit['parcels']>=30 and fit['groups']>=4 and fit['r2_group_means']>=.2 and events>=10 and fit['x_q75']>fit['x_q25']
                     signature=hashlib.sha256(part[['size','rate','parcels']].to_csv(index=False).encode()).hexdigest()
-                    self.fits.append(dict(plot=source.stem,series=label,data_signature=signature,category=meta['category'],size_measure=meta['key'],grouping='minimum' if meta['minimum'] else 'exact',category_events=events,primary_candidate=primary,supported_increase=supported,**fit))
+                    self.fits.append(dict(plot=source.stem,series=label,data_signature=signature,category=meta['category'],cohort=meta['cohort'],size_measure=meta['key'],grouping='minimum' if meta['minimum'] else 'exact',category_events=events,primary_candidate=primary,supported_increase=supported,**fit))
                     averages.append((label,fit['mean_rate'],color))
                 elif len(part):averages.append((label,float(part.iloc[0].rate),color))
             ax.set(title=meta['title'],xlabel=meta['xlabel'],ylabel='Citizen-initiated call rate (source denominator)',ylim=(0,None));discrete_axis(ax,meta['xlabel'])
-            self.save_variants(fig,ax,source.stem,meta['note']+' R² describes group means, not individual-property variance. Mean lines in the averages folder use unique-parcel weights for exact groups, or the first cutoff for overlapping minimum groups.',averages,meta['baseline'])
+            self.save_variants(fig,ax,source.stem,averages,meta['baseline'])
             for folder in [self.out,self.avg]:frame.to_csv(folder/source.name,index=False)
 
     def property_data(self):
@@ -161,10 +171,8 @@ class Analysis:
                     averages.append((title,float(data[category+'_rate'].mean()),COLORS[kind]))
                     points.extend(dict(permit_type=kind,count=int(r['size']),parcels=int(r.parcels),rate=r.rate) for _,r in part.iterrows())
                 ax.set(title=category+' versus '+label.lower(),xlabel='Distinct '+label.lower()+' in one listing (maximum per parcel)',ylabel='Citizen calls per estimated occupied year',ylim=(0,None));discrete_axis(ax,count)
-                note='59% scenario; matched rental parcels including zeros. The physical score uses '+', '.join(PHYSICAL)+'. Count is the maximum in one listing, not a union across units. Event/group language is separate, not a physical amenity. Recorded evidence absence is not verified absence. Descriptive association; size/location can confound.'
-                if category=='Parking complaints':note+=' '+self.summary['category_coverage_note']
                 baseline=self.baseline(category)
-                name=f'amenities__{count}__{slug(category)}';self.save_variants(fig,ax,name,note,averages,baseline)
+                name=plot_filename(f'amenities__{count}__{slug(category)}');self.save_variants(fig,ax,name,averages,baseline)
                 for folder in [self.out,self.avg]:pd.DataFrame(points).to_csv(folder/(name+'.csv'),index=False)
         # Adjusted associations, one feature per model; every model includes the same size/type controls.
         for category in categories:
@@ -196,9 +204,9 @@ class Analysis:
             from matplotlib.ticker import MaxNLocator,StrMethodFormatter
             ax.set_xscale('linear');ax.set_xlim(0,max(2,float(part.ci_high.max())*1.05));ax.xaxis.set_major_locator(MaxNLocator(nbins=8,integer=True));ax.xaxis.set_major_formatter(StrMethodFormatter('{x:.0f}'));ax.set_xlabel('Adjusted call-rate ratio')
             for folder in [self.out,self.avg]:
-                for ext in ['png','svg']:fig.savefig(folder/('amenities__adjusted_associations__'+slug(category)+'__linear.'+ext),dpi=140)
+                for ext in ['png','svg']:fig.savefig(folder/(plot_filename('amenities__adjusted_associations__'+slug(category)+'__linear')+'.'+ext),dpi=140)
             ax.set_xscale('log');ax.set_xlim(max(.001,float(part.ci_low.min())*.9),float(part.ci_high.max())*1.1);ax.set_xlabel('Adjusted call-rate ratio')
-            self.save_variants(fig,ax,'amenities__adjusted_associations__'+slug(category),'Exploratory Poisson models with robust covariance. Each feature is fitted separately, controlling log advertised guests, owner-occupied type and log license count. Counts/periods are matched. Multiple comparisons are uncorrected; location and other confounding remain. Intervals are not causal effects; low-support models are omitted.')
+            self.save_variants(fig,ax,'amenities__adjusted_associations__'+slug(category))
         self.review(frame)
         return model_table
 
@@ -210,15 +218,13 @@ class Analysis:
         for column,tag in [('All calls','all_calls'),('Noise-party-disturbance','noise_party_disturbance'),('Parking complaints','parking')]:
             ranked=frame.sort_values([column+'_count','address'],ascending=[False,True]).copy()
             ranked.insert(0,'review_rank',np.arange(1,len(ranked)+1))
-            for folder in [self.out,self.avg]:ranked.to_csv(folder/f'highest_call_properties__{tag}.csv',index=False)
+            for folder in [self.out,self.avg]:ranked.to_csv(folder/(plot_filename(f'highest_call_properties__{tag}')+'.csv'),index=False)
             top=ranked.head(15).iloc[::-1];fig,ax=plt.subplots(figsize=(12,9))
             ax.barh(top.address,top[column+'_rate'],color=[COLORS.get(t,'#64748b') for t in top.permit_type],label='Recorded-address rate; color denotes permit type')
             ax.set(title='Highest recorded '+column.lower()+' rates | review priorities',xlabel='Citizen calls per estimated occupied year')
             for i,(_,r) in enumerate(top.iterrows()):ax.annotate(f"{r[column+'_count']} calls",(r[column+'_rate'],i),xytext=(4,0),textcoords='offset points',va='center',fontsize=8)
             ax.margins(x=.35)
-            note='59% occupancy scenario. One row per parcel; URLs and all listing evidence are in the paired review CSV. Calls are not confirmed violations or proof of rental-guest involvement. Review ranking uses counts, not amenity score, with address used to break count ties.'
-            if column=='Parking complaints':note+=' '+self.summary['category_coverage_note']
-            self.save_variants(fig,ax,'review_priorities__'+tag,note,[('Matched rental cohort',frame[column+'_rate'].mean(),'#15803d')],self.baseline(column),horizontal=True)
+            self.save_variants(fig,ax,'review_priorities__'+tag,[('Matched rental cohort',frame[column+'_rate'].mean(),'#15803d')],self.baseline(column),horizontal=True)
 
     def finish(self,models):
         trends=pd.DataFrame(self.fits);ranked=trends[trends.supported_increase].sort_values(['standardized_rise_fraction','r2_group_means'],ascending=False)
@@ -232,28 +238,9 @@ class Analysis:
                     previous.unlink()
             for index,(_,r) in enumerate(picks.iterrows(),1):
                 for ext in ['png','svg']:
-                    shutil.copy2(folder/(r['plot']+'.'+ext),pickdir/(f'{index:02d}__'+r['plot']+'.'+ext))
-            lines=['# Individual citizen-only plots with trends'+(' and averages' if folder==self.avg else ''),'',
-                f'{self.plot_count} individual charts, each as PNG and SVG. Original plots/ is unchanged. Only citizen-initiated records are included; patrol/proactive-stop labels are excluded. No subplot sheets. Guest/bedroom/amenity-count axes use integer ticks; approved-capacity ticks are even numbers.','',
-                '## Strongest supported upward associations','',
-                'Ranking is exploratory: positive parcel-weighted slope in exact-size current full/matched cohorts, at least 30 parcels, 4 size levels, 10 category calls and group-mean R² >= 0.20. The middle-half size range must be nonzero. Rank uses fitted rise per one SD of size, divided by cohort mean rate, so bedrooms and guests are comparable. It does not establish causality or statistical significance. Overlapping minimum-cutoff curves and capacity-selected cohorts are plotted but excluded from this primary ranking. R² describes group means, not individual-property variance. Multiple comparisons are not corrected.','',
-                '| Plot | Series | Parcels | Calls | Group R² | Fitted middle-half rise |','|---|---|---:|---:|---:|---:|']
-            for _,r in picks.iterrows():lines.append(f"| [{r['plot']}]({r['plot']}.png) | {r['series']} | {r.parcels} | {r.category_events:.0f} | {r.r2_group_means:.2f} | {r.fitted_iqr_rise:.3f} |")
-            lines+=['','Copies of these plots are in strongest_increases/. Full results are in increasing_plot_rankings.csv and all_trend_fits.csv.','',
-                '## Amenities and review priorities','',
-                'Physical evidence count uses hot tub, pool, grill, fire pit, sound system, bar, outdoor dining, patio and yard. It is a broad screening score, not proof of party use. The count is the largest single-listing score on each parcel, not an inflated union across listings. General mentions and event/group language are separate. No captured evidence is not proof of absence.','',
-                'Adjusted feature associations use exploratory Poisson models with robust covariance, controlling advertised guest capacity, owner-occupied type and license count. Each feature is fitted separately. Models require minimum support; sparse outcomes are flagged rather than forced. This is not a causal amenity effect and does not control all location confounding.','',
-                '- [Expanded adjusted associations, log and linear scales](../adjusted_association_plots/index.html)',
-                
-                '- [Highest noise/party/disturbance review priorities](review_priorities__noise_party_disturbance.png)',
-                '- [Highest overall-call review priorities](review_priorities__all_calls.png)',
-                '- [Property evidence, counts and listing URLs](property_amenity_call_audit.csv)',
-                '- [Size-adjusted amenity associations and support flags](size_adjusted_amenity_associations.csv)','',
-                'Highest-call lists are review priorities, not findings of violations or guest involvement. The primary nuisance ranking combines noise, loud-party and disturbance categories over the full available span. Parking stays separate because its covered period is only January 1-September 20, 2024. Main span: January 1, 2024-October 16, 2026. 59% is a scenario, not observed property occupancy.','',
-                '## Average lines','',
-                'In the _with_averages folder, dotted colored lines show each selected series/cohort average. Exact-group averages weight each parcel once. For overlapping minimum-cutoff groups the first cutoff gives the cohort mean; overlapping groups are not averaged together. Where categories and denominators align, a separate dashed gray residential calendar-year reference is included. Legacy denominators are kept separate. Adjusted-rate-ratio forest plots use ratio 1 as the comparison reference, not a misleading raw-rate mean.','',
-                'Rebuild: python -m processing.trend_analysis. All chart data, support limits and source hashes are included.']
-            (folder/'README.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+                    shutil.copy2(folder/(r['plot']+'.'+ext),pickdir/(plot_filename(f'{index:02d}__'+r['plot'])+'.'+ext))
+            title='Trend plots with averages' if folder==self.avg else 'Trend plots'
+            (folder/'README.md').write_text(f'# {title}\n\n1. Rebuild: `python -m processing.trend_analysis`.\n2. Open the plots in this folder.\n',encoding='utf-8')
             images=sorted(folder.glob('*.png'))
             pd.DataFrame([dict(file=p.name,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in images]).to_csv(folder/'manifest.csv',index=False)
         after={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in self.source.iterdir() if p.is_file()}
