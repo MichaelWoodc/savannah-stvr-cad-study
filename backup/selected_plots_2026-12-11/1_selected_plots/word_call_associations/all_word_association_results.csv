@@ -1,0 +1,163 @@
+scope,cohort,feature,label,properties,present_properties,absent_properties,present_call_memberships,absent_call_memberships,adjusted_rate_ratio,ci_low,ci_high,p_value,status,q_fdr_within_plot
+direct,all,mention_bar,Bar mention,472,107,365,12,25,1.5240347013702098,0.6774120908079198,3.4287574764283058,0.30842235340007973,estimated,0.4486143322182978
+direct,all,mention_wine,Wine / wine accessories,472,318,154,23,14,0.7143694321817148,0.28176467566218755,1.8111698509981475,0.4785557533065946,estimated,0.6099849270456403
+direct,all,mention_outdoor,Outdoor space,472,286,186,29,8,1.8677254641381351,0.6987706058623429,4.992193976283575,0.21297215301204842,estimated,0.34075544481927744
+direct,all,mention_yard,Yard / garden / courtyard,472,310,162,32,5,2.7070266158695127,0.7251089683886506,10.106057735446765,0.13841050070089386,estimated,0.2572496289097479
+direct,all,mention_pool,Swimming pool,472,100,372,13,24,2.0786110097886383,0.8479042311032886,5.095650630723436,0.10973922217946376,estimated,0.2508325078387743
+direct,all,mention_hot_tub,Hot tub / Jacuzzi,472,35,437,8,29,2.7395726818397717,1.1228213503521987,6.684285506976298,0.026790379533649846,estimated,0.14288202417946586
+direct,all,mention_sound_system,Sound system / speakers,472,34,438,3,34,0.9914083865839375,0.21884752770882301,4.491211754956189,0.9910681550051693,estimated,0.9910681550051693
+direct,all,mention_bachelorette,Bachelorette mention,472,12,460,2,35,,,,,insufficient support,
+direct,all,mention_wedding,Wedding / bridal mention,472,38,434,3,34,0.6437952889269104,0.18139749294982283,2.2848847980447724,0.49561275322458276,estimated,0.6099849270456403
+direct,all,mention_events,Events / gatherings,472,151,321,13,24,0.7879140573564862,0.33602020919555553,1.84753340659539,0.583544820498959,estimated,0.6669083662845245
+direct,all,mention_rooftop,Rooftop / roof deck,472,23,449,4,33,2.0972841818322947,0.7751739047038638,5.67434083200251,0.1447029162617332,estimated,0.2572496289097479
+direct,all,mention_patio,Patio / deck / balcony / porch,472,300,172,32,5,3.2528541210476525,1.1731759009203897,9.019158955204889,0.023392847185421894,estimated,0.14288202417946586
+direct,all,mention_grill,Grill / BBQ,472,108,364,16,21,2.2102419917757663,1.006048893539668,4.8557974603212335,0.04826612256516569,estimated,0.1544515922085302
+direct,all,mention_fire_pit,Fire pit,472,25,447,7,30,3.5891769922997336,1.3704450949883316,9.400005537736224,0.009280648697317333,estimated,0.14288202417946586
+direct,all,mention_beer,Beer / beer pong,472,21,451,1,36,,,,,insufficient support,
+direct,all,mention_cocktails,Cocktails / spirits,472,75,397,13,24,2.529221729492826,1.0501793075855805,6.09130508545788,0.038529245617791516,estimated,0.15411698247116606
+direct,all,mention_music,Music / DJ,472,53,419,2,35,,,,,insufficient support,
+direct,all,mention_late_night,Nightlife / late night,472,55,417,5,32,1.0832680338370033,0.374091406233624,3.136852687816738,0.8827833849017003,estimated,0.9416356105618137
+direct,all,mention_outdoor_dining,Outdoor dining,472,121,351,17,20,2.044430349345645,0.8650515815962877,4.831729739876002,0.10317658405790459,estimated,0.2508325078387743
+direct,all,mention_pool_table,Pool table / billiards,472,0,472,0,37,,,,,insufficient support,
+direct,all,mention_bachelor,Bachelor mention,472,4,468,1,36,,,,,insufficient support,
+direct,all,mention_karaoke,Karaoke,472,1,471,0,37,,,,,insufficient support,
+direct,all,mention_dancing,Dancing / dance floor,472,0,472,0,37,,,,,insufficient support,
+direct,all,mention_games,Game room / arcade,472,8,464,1,36,,,,,insufficient support,
+direct,all,mention_table_tennis,Ping-pong / table tennis,472,0,472,0,37,,,,,insufficient support,
+direct,all,mention_cornhole,Cornhole,472,2,470,0,37,,,,,insufficient support,
+direct,all,keyword_engagement,Engagement events,472,0,472,0,37,,,,,insufficient support,
+direct,owner,mention_bar,Bar mention,61,17,44,2,2,,,,,insufficient support,
+direct,owner,mention_wine,Wine / wine accessories,61,46,15,2,2,,,,,insufficient support,
+direct,owner,mention_outdoor,Outdoor space,61,46,15,3,1,,,,,insufficient support,
+direct,owner,mention_yard,Yard / garden / courtyard,61,42,19,4,0,,,,,insufficient support,
+direct,owner,mention_pool,Swimming pool,61,9,52,1,3,,,,,insufficient support,
+direct,owner,mention_hot_tub,Hot tub / Jacuzzi,61,3,58,0,4,,,,,insufficient support,
+direct,owner,mention_sound_system,Sound system / speakers,61,1,60,0,4,,,,,insufficient support,
+direct,owner,mention_bachelorette,Bachelorette mention,61,2,59,0,4,,,,,insufficient support,
+direct,owner,mention_wedding,Wedding / bridal mention,61,2,59,0,4,,,,,insufficient support,
+direct,owner,mention_events,Events / gatherings,61,14,47,1,3,,,,,insufficient support,
+direct,owner,mention_rooftop,Rooftop / roof deck,61,3,58,1,3,,,,,insufficient support,
+direct,owner,mention_patio,Patio / deck / balcony / porch,61,43,18,3,1,,,,,insufficient support,
+direct,owner,mention_grill,Grill / BBQ,61,19,42,1,3,,,,,insufficient support,
+direct,owner,mention_fire_pit,Fire pit,61,4,57,1,3,,,,,insufficient support,
+direct,owner,mention_beer,Beer / beer pong,61,2,59,1,3,,,,,insufficient support,
+direct,owner,mention_cocktails,Cocktails / spirits,61,8,53,1,3,,,,,insufficient support,
+direct,owner,mention_music,Music / DJ,61,1,60,0,4,,,,,insufficient support,
+direct,owner,mention_late_night,Nightlife / late night,61,6,55,1,3,,,,,insufficient support,
+direct,owner,mention_outdoor_dining,Outdoor dining,61,24,37,1,3,,,,,insufficient support,
+direct,owner,mention_pool_table,Pool table / billiards,61,0,61,0,4,,,,,insufficient support,
+direct,owner,mention_bachelor,Bachelor mention,61,0,61,0,4,,,,,insufficient support,
+direct,owner,mention_karaoke,Karaoke,61,0,61,0,4,,,,,insufficient support,
+direct,owner,mention_dancing,Dancing / dance floor,61,0,61,0,4,,,,,insufficient support,
+direct,owner,mention_games,Game room / arcade,61,0,61,0,4,,,,,insufficient support,
+direct,owner,mention_table_tennis,Ping-pong / table tennis,61,0,61,0,4,,,,,insufficient support,
+direct,owner,mention_cornhole,Cornhole,61,0,61,0,4,,,,,insufficient support,
+direct,owner,keyword_engagement,Engagement events,61,0,61,0,4,,,,,insufficient support,
+direct,non_owner,mention_bar,Bar mention,411,90,321,10,23,1.426704206110173,0.5845290009652485,3.482265017426352,0.4350525733557835,estimated,0.5754814972124331
+direct,non_owner,mention_wine,Wine / wine accessories,411,272,139,21,12,0.7787736624901154,0.2856395336545254,2.1232649753650774,0.6251196648425436,estimated,0.7144224741057641
+direct,non_owner,mention_outdoor,Outdoor space,411,240,171,26,7,1.9066514745529437,0.6687927767424179,5.435644599993997,0.22728724157515257,estimated,0.40406620724471565
+direct,non_owner,mention_yard,Yard / garden / courtyard,411,268,143,28,5,2.2601876168053003,0.6125392435228657,8.339789029320091,0.22088419979773777,estimated,0.40406620724471565
+direct,non_owner,mention_pool,Swimming pool,411,91,320,12,21,2.0419619110755205,0.8018216175902613,5.200169657204107,0.13442116427999154,estimated,0.3072483754971235
+direct,non_owner,mention_hot_tub,Hot tub / Jacuzzi,411,32,379,8,25,2.907840795147475,1.188172366761781,7.116423783670748,0.019408818950708347,estimated,0.10867755403383329
+direct,non_owner,mention_sound_system,Sound system / speakers,411,33,378,3,30,1.0184311246882025,0.21753918642144549,4.767885606247847,0.9814991676830693,estimated,0.9814991676830693
+direct,non_owner,mention_bachelorette,Bachelorette mention,411,10,401,2,31,,,,,insufficient support,
+direct,non_owner,mention_wedding,Wedding / bridal mention,411,36,375,3,30,0.6222786508541843,0.17729910524874565,2.1840534319991636,0.4589844592062481,estimated,0.5754814972124331
+direct,non_owner,mention_events,Events / gatherings,411,137,274,12,21,0.7152611903182742,0.2895935044841299,1.7666092728386822,0.46757871648510196,estimated,0.5754814972124331
+direct,non_owner,mention_rooftop,Rooftop / roof deck,411,20,391,3,30,1.5783487766079867,0.5103278682125181,4.881537959793553,0.42822071693411556,estimated,0.5754814972124331
+direct,non_owner,mention_patio,Patio / deck / balcony / porch,411,257,154,29,4,3.7503108217934242,1.2395142885378503,11.347050526260537,0.0192769715246507,estimated,0.10867755403383329
+direct,non_owner,mention_grill,Grill / BBQ,411,89,322,15,18,2.381248993976075,1.0135288050623648,5.594657737392239,0.04649905144469585,estimated,0.13691489446871347
+direct,non_owner,mention_fire_pit,Fire pit,411,21,390,6,27,3.4144109195592347,1.2095564208152827,9.63841101330958,0.020377041381343743,estimated,0.10867755403383329
+direct,non_owner,mention_beer,Beer / beer pong,411,19,392,0,33,,,,,insufficient support,
+direct,non_owner,mention_cocktails,Cocktails / spirits,411,67,344,12,21,2.5747768187318747,0.9944827462626772,6.666255087072129,0.05134308542576755,estimated,0.13691489446871347
+direct,non_owner,mention_music,Music / DJ,411,52,359,2,31,,,,,insufficient support,
+direct,non_owner,mention_late_night,Nightlife / late night,411,49,362,4,29,0.9619982948969578,0.28693815197937567,3.225227154356149,0.9499498250367288,estimated,0.9814991676830693
+direct,non_owner,mention_outdoor_dining,Outdoor dining,411,97,314,16,17,2.405914065542458,1.0193242922948595,5.678685904505672,0.04510405603478613,estimated,0.13691489446871347
+direct,non_owner,mention_pool_table,Pool table / billiards,411,0,411,0,33,,,,,insufficient support,
+direct,non_owner,mention_bachelor,Bachelor mention,411,4,407,1,32,,,,,insufficient support,
+direct,non_owner,mention_karaoke,Karaoke,411,1,410,0,33,,,,,insufficient support,
+direct,non_owner,mention_dancing,Dancing / dance floor,411,0,411,0,33,,,,,insufficient support,
+direct,non_owner,mention_games,Game room / arcade,411,8,403,1,32,,,,,insufficient support,
+direct,non_owner,mention_table_tennis,Ping-pong / table tennis,411,0,411,0,33,,,,,insufficient support,
+direct,non_owner,mention_cornhole,Cornhole,411,2,409,0,33,,,,,insufficient support,
+direct,non_owner,keyword_engagement,Engagement events,411,0,411,0,33,,,,,insufficient support,
+combined,all,mention_bar,Bar mention,472,107,365,20,63,1.086215376611051,0.5624608254414157,2.0976818135917954,0.8054584432461009,estimated,0.9564819013547449
+combined,all,mention_wine,Wine / wine accessories,472,318,154,61,22,1.2725119123209425,0.5025131120059381,3.2223767466182403,0.6111893806805522,estimated,0.8088998345789847
+combined,all,mention_outdoor,Outdoor space,472,286,186,68,15,2.5924160278099895,1.2932673642876886,5.196621400051903,0.007256773307207145,estimated,0.0646090735893492
+combined,all,mention_yard,Yard / garden / courtyard,472,310,162,68,15,2.0514775808735655,0.8491073019713082,4.956452800554371,0.11036263427198212,estimated,0.2995557215953801
+combined,all,mention_pool,Swimming pool,472,100,372,35,48,2.8912900660251792,1.5431279135357574,5.417281466149939,0.0009191618821002703,estimated,0.017464075759905134
+combined,all,mention_hot_tub,Hot tub / Jacuzzi,472,35,437,16,67,2.534508383998126,1.1121204485901066,5.776112431617001,0.026907499449153934,estimated,0.10224849790678496
+combined,all,mention_sound_system,Sound system / speakers,472,34,438,7,76,1.056308625989964,0.3367224444642154,3.3136725266895124,0.925177541880517,estimated,0.9765762942072125
+combined,all,mention_bachelorette,Bachelorette mention,472,12,460,3,80,0.6628044416839228,0.17585329149720913,2.498160393676274,0.5434939411522902,estimated,0.8088998345789847
+combined,all,mention_wedding,Wedding / bridal mention,472,38,434,12,71,1.6361591983455188,0.6013584483522794,4.451616053063976,0.3349826453234215,estimated,0.7071855845716676
+combined,all,mention_events,Events / gatherings,472,151,321,30,53,0.9383082534493578,0.4354990946201694,2.0216399743817264,0.8708364759368323,estimated,0.9732878260470479
+combined,all,mention_rooftop,Rooftop / roof deck,472,23,449,9,74,2.301067126798677,1.0549194016248096,5.019255417881389,0.03622773616776122,estimated,0.11472116453124387
+combined,all,mention_patio,Patio / deck / balcony / porch,472,300,172,70,13,2.617013892631281,1.1915737588128563,5.747660741579631,0.016545689867513987,estimated,0.07859202687069144
+combined,all,mention_grill,Grill / BBQ,472,108,364,28,55,1.535083155956293,0.7107508707749857,3.3154799981198515,0.2753093180170647,estimated,0.6538596302905287
+combined,all,mention_fire_pit,Fire pit,472,25,447,8,75,1.4751660534409168,0.5884375743851789,3.6981236072460777,0.40704671274433957,estimated,0.7733887542142452
+combined,all,mention_beer,Beer / beer pong,472,21,451,4,79,1.3172984427023937,0.4204490809846483,4.127194625047858,0.6362321454911377,estimated,0.8088998345789847
+combined,all,mention_cocktails,Cocktails / spirits,472,75,397,28,55,2.4223096538794837,1.2333204625273984,4.7575502373920875,0.010201432672002504,estimated,0.0646090735893492
+combined,all,mention_music,Music / DJ,472,53,419,9,74,1.000793367168362,0.35842355762266626,2.794423922387988,0.9987921912099735,estimated,0.9987921912099735
+combined,all,mention_late_night,Nightlife / late night,472,55,417,8,75,0.7655898258123117,0.3461752497763823,1.6931533428976937,0.50950435737026,estimated,0.8088998345789847
+combined,all,mention_outdoor_dining,Outdoor dining,472,121,351,28,55,1.1955986891373425,0.5672787611412711,2.519847953748704,0.6386051325623564,estimated,0.8088998345789847
+combined,all,mention_pool_table,Pool table / billiards,472,0,472,0,83,,,,,insufficient support,
+combined,all,mention_bachelor,Bachelor mention,472,4,468,1,82,,,,,insufficient support,
+combined,all,mention_karaoke,Karaoke,472,1,471,0,83,,,,,insufficient support,
+combined,all,mention_dancing,Dancing / dance floor,472,0,472,0,83,,,,,insufficient support,
+combined,all,mention_games,Game room / arcade,472,8,464,1,82,,,,,insufficient support,
+combined,all,mention_table_tennis,Ping-pong / table tennis,472,0,472,0,83,,,,,insufficient support,
+combined,all,mention_cornhole,Cornhole,472,2,470,0,83,,,,,insufficient support,
+combined,all,keyword_engagement,Engagement events,472,0,472,0,83,,,,,insufficient support,
+combined,owner,mention_bar,Bar mention,61,17,44,3,12,,,,,insufficient support,
+combined,owner,mention_wine,Wine / wine accessories,61,46,15,12,3,,,,,insufficient support,
+combined,owner,mention_outdoor,Outdoor space,61,46,15,13,2,,,,,insufficient support,
+combined,owner,mention_yard,Yard / garden / courtyard,61,42,19,10,5,,,,,insufficient support,
+combined,owner,mention_pool,Swimming pool,61,9,52,4,11,,,,,insufficient support,
+combined,owner,mention_hot_tub,Hot tub / Jacuzzi,61,3,58,0,15,,,,,insufficient support,
+combined,owner,mention_sound_system,Sound system / speakers,61,1,60,0,15,,,,,insufficient support,
+combined,owner,mention_bachelorette,Bachelorette mention,61,2,59,0,15,,,,,insufficient support,
+combined,owner,mention_wedding,Wedding / bridal mention,61,2,59,0,15,,,,,insufficient support,
+combined,owner,mention_events,Events / gatherings,61,14,47,3,12,,,,,insufficient support,
+combined,owner,mention_rooftop,Rooftop / roof deck,61,3,58,3,12,,,,,insufficient support,
+combined,owner,mention_patio,Patio / deck / balcony / porch,61,43,18,13,2,,,,,insufficient support,
+combined,owner,mention_grill,Grill / BBQ,61,19,42,4,11,,,,,insufficient support,
+combined,owner,mention_fire_pit,Fire pit,61,4,57,1,14,,,,,insufficient support,
+combined,owner,mention_beer,Beer / beer pong,61,2,59,2,13,,,,,insufficient support,
+combined,owner,mention_cocktails,Cocktails / spirits,61,8,53,3,12,,,,,insufficient support,
+combined,owner,mention_music,Music / DJ,61,1,60,0,15,,,,,insufficient support,
+combined,owner,mention_late_night,Nightlife / late night,61,6,55,1,14,,,,,insufficient support,
+combined,owner,mention_outdoor_dining,Outdoor dining,61,24,37,2,13,,,,,insufficient support,
+combined,owner,mention_pool_table,Pool table / billiards,61,0,61,0,15,,,,,insufficient support,
+combined,owner,mention_bachelor,Bachelor mention,61,0,61,0,15,,,,,insufficient support,
+combined,owner,mention_karaoke,Karaoke,61,0,61,0,15,,,,,insufficient support,
+combined,owner,mention_dancing,Dancing / dance floor,61,0,61,0,15,,,,,insufficient support,
+combined,owner,mention_games,Game room / arcade,61,0,61,0,15,,,,,insufficient support,
+combined,owner,mention_table_tennis,Ping-pong / table tennis,61,0,61,0,15,,,,,insufficient support,
+combined,owner,mention_cornhole,Cornhole,61,0,61,0,15,,,,,insufficient support,
+combined,owner,keyword_engagement,Engagement events,61,0,61,0,15,,,,,insufficient support,
+combined,non_owner,mention_bar,Bar mention,411,90,321,17,51,1.2639964656091296,0.6389433765529967,2.500514323650482,0.5008976953940518,estimated,0.7513465430910777
+combined,non_owner,mention_wine,Wine / wine accessories,411,272,139,49,19,1.251704522445594,0.4149309634693951,3.775963592618982,0.6902424962740294,estimated,0.8554086560650386
+combined,non_owner,mention_outdoor,Outdoor space,411,240,171,55,13,2.441319556802016,1.1884591665869162,5.014931388463579,0.01509506736028389,estimated,0.06792780312127751
+combined,non_owner,mention_yard,Yard / garden / courtyard,411,268,143,58,10,2.5376382400195583,1.1168794699750497,5.765714215656069,0.026149088796680917,estimated,0.07844726639004275
+combined,non_owner,mention_pool,Swimming pool,411,91,320,31,37,2.9780149875610635,1.5249321333078136,5.815716694815142,0.0013952162519221259,estimated,0.025113892534598267
+combined,non_owner,mention_hot_tub,Hot tub / Jacuzzi,411,32,379,16,52,3.0363626682042493,1.427592424735427,6.458074512809957,0.00391959893000035,estimated,0.03527639037000315
+combined,non_owner,mention_sound_system,Sound system / speakers,411,33,378,7,61,1.1879351372470472,0.40525044247686337,3.482266130743901,0.7536283495167821,estimated,0.8554086560650386
+combined,non_owner,mention_bachelorette,Bachelorette mention,411,10,401,3,65,0.8926273096403581,0.2795118396015504,2.8506252724450394,0.8479493751039405,estimated,0.8978287501100547
+combined,non_owner,mention_wedding,Wedding / bridal mention,411,36,375,12,56,1.5243571239493388,0.5571848245142654,4.17036598827111,0.4116447201352328,estimated,0.6736004511303809
+combined,non_owner,mention_events,Events / gatherings,411,137,274,27,41,0.8822425716377156,0.39439231676613035,1.9735474605391021,0.7603632498355898,estimated,0.8554086560650386
+combined,non_owner,mention_rooftop,Rooftop / roof deck,411,20,391,6,62,1.6682196235597697,0.576662540287025,4.8259710281245685,0.34503740542014805,estimated,0.6210673297562664
+combined,non_owner,mention_patio,Patio / deck / balcony / porch,411,257,154,57,11,2.6109871033972194,1.2275192401241035,5.553683747895773,0.012689687796573635,estimated,0.06792780312127751
+combined,non_owner,mention_grill,Grill / BBQ,411,89,322,24,44,1.5846210258917555,0.7065997193844208,3.5536722232012856,0.2639164630851658,estimated,0.5278329261703316
+combined,non_owner,mention_fire_pit,Fire pit,411,21,390,7,61,1.7589552599079612,0.7333990611231446,4.218608627095562,0.20576979678037277,estimated,0.46298204275583876
+combined,non_owner,mention_beer,Beer / beer pong,411,19,392,2,66,,,,,insufficient support,
+combined,non_owner,mention_cocktails,Cocktails / spirits,411,67,344,25,43,2.5775673340970404,1.155938185537707,5.747585333651389,0.020657905283504245,estimated,0.07436845902061529
+combined,non_owner,mention_music,Music / DJ,411,52,359,9,59,0.9727762296666799,0.3442328567331335,2.748992649874023,0.9584681761003371,estimated,0.9584681761003371
+combined,non_owner,mention_late_night,Nightlife / late night,411,49,362,7,61,0.8102215587830212,0.3624559833188796,1.8111412268762375,0.6081099734359329,estimated,0.8419984247574456
+combined,non_owner,mention_outdoor_dining,Outdoor dining,411,97,314,26,42,1.6946187538290276,0.7681390210510561,3.738558570946717,0.19135717115888784,estimated,0.46298204275583876
+combined,non_owner,mention_pool_table,Pool table / billiards,411,0,411,0,68,,,,,insufficient support,
+combined,non_owner,mention_bachelor,Bachelor mention,411,4,407,1,67,,,,,insufficient support,
+combined,non_owner,mention_karaoke,Karaoke,411,1,410,0,68,,,,,insufficient support,
+combined,non_owner,mention_dancing,Dancing / dance floor,411,0,411,0,68,,,,,insufficient support,
+combined,non_owner,mention_games,Game room / arcade,411,8,403,1,67,,,,,insufficient support,
+combined,non_owner,mention_table_tennis,Ping-pong / table tennis,411,0,411,0,68,,,,,insufficient support,
+combined,non_owner,mention_cornhole,Cornhole,411,2,409,0,68,,,,,insufficient support,
+combined,non_owner,keyword_engagement,Engagement events,411,0,411,0,68,,,,,insufficient support,
