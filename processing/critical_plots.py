@@ -13,16 +13,19 @@ PLOTS = [
      'Noise and loud-party calls only, by advertised guests. The same two properties drive the jump at 13 to 14.'),
     ('4_amenity_words_and_calls', S + 'word_call_associations/direct_all.png',
      'Listing words and noise calls at the property, adjusted for guest capacity, license count and permit type. Only outdoor space (2.4 times) stays clear after correcting for testing many words.'),
-    ('5_party_and_event_language', S + 'party_language/party_language_adjusted_direct.png',
+    ('5_amenity_words_houses_and_duplexes', S + 'word_calls_by_building_type/houses_and_duplexes.png',
+     'The same comparison for free-standing houses and duplexes only. Outdoor space and pools lean toward more noise calls (2.4 times each), but with 194 homes no single word is clear. Townhouses and condos have their own charts in the source folder.'),
+    ('6_party_and_event_language', S + 'party_language/party_language_adjusted_direct.png',
      'Listings that market events, ban parties or say neither. Event listings do not show more calls; they show fewer noise calls, but that rests on 32 rentals and 19 calls. Party bans look about the same as saying neither.'),
-    ('6_predicting_stvrs_from_calls', 'stvr_call_predictor/prediction_results.png',
+    ('7_predicting_stvrs_from_calls', 'stvr_call_predictor/prediction_results.png',
      'How well police calls alone pick out short-term rentals. Better than chance, but most flagged homes are not STVRs.'),
 ]
 
 
 def run():
     OUT.mkdir(exist_ok=True)
-    text = ['# Most critical plots', '', 'Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 5 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.', '',
+    for old in OUT.glob('[0-9]_*.png'): old.unlink()
+    text = ['# Most critical plots', '', 'Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 6 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.', '',
             'To refresh them after a rebuild, run `python -m processing.critical_plots` from the study root.', '']
     for name, source, note in PLOTS:
         shutil.copyfile(ROOT / source, OUT / f'{name}.png')

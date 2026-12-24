@@ -1,6 +1,6 @@
 # Most critical plots
 
-Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 5 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.
+Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 6 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.
 
 To refresh them after a rebuild, run `python -m processing.critical_plots` from the study root.
 
@@ -36,11 +36,19 @@ Listing words and noise calls at the property, adjusted for guest capacity, lice
 
 Source: [selected_plots_2016_2026/word_call_associations/direct_all.png](../selected_plots_2016_2026/word_call_associations/direct_all.png)
 
+## Amenity words houses and duplexes
+
+The same comparison for free-standing houses and duplexes only. Outdoor space and pools lean toward more noise calls (2.4 times each), but with 194 homes no single word is clear. Townhouses and condos have their own charts in the source folder.
+
+![5_amenity_words_houses_and_duplexes](5_amenity_words_houses_and_duplexes.png)
+
+Source: [selected_plots_2016_2026/word_calls_by_building_type/houses_and_duplexes.png](../selected_plots_2016_2026/word_calls_by_building_type/houses_and_duplexes.png)
+
 ## Party and event language
 
 Listings that market events, ban parties or say neither. Event listings do not show more calls; they show fewer noise calls, but that rests on 32 rentals and 19 calls. Party bans look about the same as saying neither.
 
-![5_party_and_event_language](5_party_and_event_language.png)
+![6_party_and_event_language](6_party_and_event_language.png)
 
 Source: [selected_plots_2016_2026/party_language/party_language_adjusted_direct.png](../selected_plots_2016_2026/party_language/party_language_adjusted_direct.png)
 
@@ -48,6 +56,6 @@ Source: [selected_plots_2016_2026/party_language/party_language_adjusted_direct.
 
 How well police calls alone pick out short-term rentals. Better than chance, but most flagged homes are not STVRs.
 
-![6_predicting_stvrs_from_calls](6_predicting_stvrs_from_calls.png)
+![7_predicting_stvrs_from_calls](7_predicting_stvrs_from_calls.png)
 
 Source: [stvr_call_predictor/prediction_results.png](../stvr_call_predictor/prediction_results.png)
