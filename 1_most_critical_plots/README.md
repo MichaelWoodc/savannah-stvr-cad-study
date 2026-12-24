@@ -1,6 +1,6 @@
 # Most critical plots
 
-Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 6 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.
+Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 6, 8 and 9 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.
 
 To refresh them after a rebuild, run `python -m processing.critical_plots` from the study root.
 
@@ -59,3 +59,27 @@ How well police calls alone pick out short-term rentals. Better than chance, but
 ![7_predicting_stvrs_from_calls](7_predicting_stvrs_from_calls.png)
 
 Source: [stvr_call_predictor/prediction_results.png](../stvr_call_predictor/prediction_results.png)
+
+## Guest capacity vs same bedrooms
+
+Airbnbs by guest capacity against non-rental homes with the same number of bedrooms. At 8+ guests, noise calls are 2.7 times as high.
+
+![8_guest_capacity_vs_same_bedrooms](8_guest_capacity_vs_same_bedrooms.png)
+
+Source: [selected_plots_2016_2026/occupancy_vs_same_bedrooms/guests_vs_same_bedrooms.png](../selected_plots_2016_2026/occupancy_vs_same_bedrooms/guests_vs_same_bedrooms.png)
+
+## Guests per bedroom
+
+Airbnbs that advertise more than 2 guests per bedroom plus 1 have 3.4 times the noise calls of homes with the same bedrooms. Airbnbs under that line have 1.5 times.
+
+![9_guests_per_bedroom](9_guests_per_bedroom.png)
+
+Source: [selected_plots_2016_2026/occupancy_vs_same_bedrooms/guests_per_bedroom.png](../selected_plots_2016_2026/occupancy_vs_same_bedrooms/guests_per_bedroom.png)
+
+## Predicting large stvrs by amenity
+
+How many STVRs are found by checking the 10% of homes the model scores highest. Large STVRs are easier to find than STVRs in general. Adding an amenity makes no clear difference.
+
+![10_predicting_large_stvrs_by_amenity](10_predicting_large_stvrs_by_amenity.png)
+
+Source: [stvr_call_predictor/amenity_test.png](../stvr_call_predictor/amenity_test.png)

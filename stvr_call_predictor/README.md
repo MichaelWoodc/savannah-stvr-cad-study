@@ -24,6 +24,14 @@ AUC is the chance that a real STVR scores above a non-STVR: 0.50 is a coin flip,
 - **The pattern:** STVRs have more noise calls (6.8 per 100 home-years, 12.7 for 8+ guests, 4.5 for other homes) and fewer domestic, threat and disturbance calls. The total number of calls tells you almost nothing. See `call_profiles.csv`.
 - Also tried: calls from 2019 or 2022 on, random forests and boosted trees, exact call types and time of day. None was clearly better.
 
+## Large STVRs with a given amenity
+
+![Amenity test](amenity_test.png)
+
+Checking the 10% of homes with the highest scores finds 16% of all STVRs and 30% of large ones; picking at random finds 10%. Asking for a large STVR with a particular amenity gives 28% to 42%, and the ranges all overlap, so no amenity clearly helps. Grill is highest, but it is the best of nine tries. Hot tubs and fire pits had too few large rentals to test. The large-STVR result is not just house size: comparing only homes with the same number of bedrooms, the AUC is still 0.67.
+
+These are tests only (`amenity_test.py`, `amenity_test_results.csv`); `models.json` has no amenity models.
+
 ## Use it in another project
 
 Copy `predict.py`, `features.py`, `addresses.py`, `models.json` and `call_types.json`. Scoring needs only pandas and numpy. Cleaning raw addresses also needs `usaddress-scourgify`; finding neighbors needs `shapely` and `pyproj`.
@@ -56,5 +64,6 @@ From the study root:
 ```
 python -m stvr_call_predictor.training_data
 python -m stvr_call_predictor.train
+python -m stvr_call_predictor.amenity_test
 python -m processing.critical_plots
 ```

@@ -19,17 +19,23 @@ PLOTS = [
      'Listings that market events, ban parties or say neither. Event listings do not show more calls; they show fewer noise calls, but that rests on 32 rentals and 19 calls. Party bans look about the same as saying neither.'),
     ('7_predicting_stvrs_from_calls', 'stvr_call_predictor/prediction_results.png',
      'How well police calls alone pick out short-term rentals. Better than chance, but most flagged homes are not STVRs.'),
+    ('8_guest_capacity_vs_same_bedrooms', S + 'occupancy_vs_same_bedrooms/guests_vs_same_bedrooms.png',
+     'Airbnbs by guest capacity against non-rental homes with the same number of bedrooms. At 8+ guests, noise calls are 2.7 times as high.'),
+    ('9_guests_per_bedroom', S + 'occupancy_vs_same_bedrooms/guests_per_bedroom.png',
+     'Airbnbs that advertise more than 2 guests per bedroom plus 1 have 3.4 times the noise calls of homes with the same bedrooms. Airbnbs under that line have 1.5 times.'),
+    ('10_predicting_large_stvrs_by_amenity', 'stvr_call_predictor/amenity_test.png',
+     'How many STVRs are found by checking the 10% of homes the model scores highest. Large STVRs are easier to find than STVRs in general. Adding an amenity makes no clear difference.'),
 ]
 
 
 def run():
     OUT.mkdir(exist_ok=True)
-    for old in OUT.glob('[0-9]_*.png'): old.unlink()
-    text = ['# Most critical plots', '', 'Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 6 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.', '',
+    for old in OUT.glob('[0-9]*_*.png'): old.unlink()
+    text = ['# Most critical plots', '', 'Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 6, 8 and 9 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.', '',
             'To refresh them after a rebuild, run `python -m processing.critical_plots` from the study root.', '']
     for name, source, note in PLOTS:
         shutil.copyfile(ROOT / source, OUT / f'{name}.png')
-        text += [f'## {name[2:].replace("_", " ").capitalize()}', '', note, '', f'![{name}]({name}.png)', '', f'Source: [{source}](../{source})', '']
+        text += [f'## {name.split('_', 1)[1].replace("_", " ").capitalize()}', '', note, '', f'![{name}]({name}.png)', '', f'Source: [{source}](../{source})', '']
     (OUT / 'README.md').write_text('\n'.join(text), encoding='utf-8')
 
 
