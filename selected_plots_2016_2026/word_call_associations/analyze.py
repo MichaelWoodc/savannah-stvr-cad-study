@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FixedLocator, FuncFormatter, NullFormatter
 ROOT=Path(__file__).resolve().parents[2]; OUT=Path(__file__).resolve().parent
 norm=lambda v:str(v).replace(' ','')
-sys.path.insert(0,str(ROOT));from processing.extended_period import load;x=load();years=x['summary']['exposure_years']; parcels={norm(f['properties']['pin']):f['properties'] for f in x['parcels']['features']}
+sys.path.insert(0,str(ROOT));from processing.extended_period import load;x=load(measurable_only=True);years=x['summary']['exposure_years']; parcels={norm(f['properties']['pin']):f['properties'] for f in x['parcels']['features']}
 calls=[c for c in x['calls'] if c['initiation'].casefold()=='cit initiated' and c['category']=='Noise / loud parties' and norm(c['pin']) in parcels];counts=Counter(norm(c['pin']) for c in calls)
 frame=pd.read_csv(ROOT/'adjusted_association_plots/property_feature_call_audit.csv',dtype={'pin':str});frame['parcel_key']=frame.pin.map(norm);frame=frame[frame.advertised_guests.notna() & frame.advertised_guests.gt(0) & frame.parcel_key.isin(parcels)].copy()
 clusters=pd.read_csv(ROOT/'amenity_votes/validation_groups.csv',dtype={'pin':str});clusters['parcel_key']=clusters.pin.map(norm);cluster_map=clusters.set_index('parcel_key').validation_group;frame['cluster']=frame.parcel_key.map(cluster_map);assert frame.cluster.notna().all()

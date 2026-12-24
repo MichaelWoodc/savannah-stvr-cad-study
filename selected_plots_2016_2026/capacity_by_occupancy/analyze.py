@@ -10,7 +10,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 ROOT=Path(__file__).resolve().parents[2]; OUT=Path(__file__).resolve().parent
 norm=lambda v:str(v).replace(' ','')
-sys.path.insert(0,str(ROOT));from processing.extended_period import load;data=load();years=data['summary']['exposure_years']
+sys.path.insert(0,str(ROOT));from processing.extended_period import load;data=load(measurable_only=True);years=data['summary']['exposure_years']
 parcels={norm(f['properties']['pin']):f['properties'] for f in data['parcels']['features']}
 calls=[c for c in data['calls'] if str(c['initiation']).casefold()=='cit initiated' and norm(c['pin']) in parcels]; categories=sorted({c['category'] for c in calls});counts=Counter((norm(c['pin']),c['category']) for c in calls)
 licenses=pd.read_csv(ROOT/'processed_data/licenses/licenses_normalized.csv',dtype=str).fillna('');licenses['permit_key']=licenses['Permit Number'].str.strip().str.upper(); metadata=licenses.set_index('permit_key')

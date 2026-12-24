@@ -15,14 +15,14 @@ v=pd.read_csv(ROOT/'processed_data/listing_matches/verified_listing_matches.csv'
 cohorts={'current':v,'original_758':v[v.match_basis.eq('source_text_validated')]}
 rows=[]
 for window,start in [('2016-2026',None),('2024-09-21 on','2024-09-21')]:
-    x=load(start);years=x['summary']['exposure_years'];parcels={norm(f['properties']['pin']):f['properties'] for f in x['parcels']['features']}
+    x=load(start,measurable_only=True);years=x['summary']['exposure_years'];parcels={norm(f['properties']['pin']):f['properties'] for f in x['parcels']['features']}
     near={p:[norm(z) for z in q['neighbor_pins'] if norm(z) in parcels] for p,q in parcels.items()}
     for outcome in ['All calls','Noise / loud parties']:
         c=Counter(norm(r['pin']) for r in x['calls'] if outcome=='All calls' or r['category']==outcome)
         for name,q in cohorts.items():
             g=q.groupby('pin').guests.max().dropna()
             for m in range(2,17):
-                pins=list(g[g>=m].index);d=sum(c[p] for p in pins);n=sum(c[z] for p in pins for z in near[p]);k=sum(len(near[p]) for p in pins)
+                pins=[p for p in g[g>=m].index if p in parcels];d=sum(c[p] for p in pins);n=sum(c[z] for p in pins for z in near[p]);k=sum(len(near[p]) for p in pins)
                 rows.append(dict(window=window,outcome=outcome,cohort=name,minimum_guests=m,rentals=len(pins),direct_calls=d,neighbor_calls=n,neighbors_per_rental=k/len(pins),
                     per_rental_occupied_year=(d+n)/len(pins)/years/OCCUPANCY,direct_per_occupied_year=d/len(pins)/years/OCCUPANCY,per_100_parcel_years=(d+n)/(len(pins)+k)/years*100))
 r=pd.DataFrame(rows);r.to_csv(OUT/'all_calls_by_capacity.csv',index=False)

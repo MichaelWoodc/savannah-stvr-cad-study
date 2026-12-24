@@ -11,7 +11,7 @@ from processing.extended_period import load
 norm=lambda v:str(v).replace(' ','')
 PLOT_MAX=14;MIN_RENTALS=10
 CORE=['Noise / loud parties','Disturbance / nuisance','Fights / physical disturbances']
-x=load();parcels={norm(f['properties']['pin']):f['properties'] for f in x['parcels']['features']}
+x=load(measurable_only=True);parcels={norm(f['properties']['pin']):f['properties'] for f in x['parcels']['features']}
 cov=json.loads((ROOT/'processed_data/full_period_calls/coverage.json').read_text())
 raw=pd.read_csv(ROOT/'processed_data/full_period_calls/combined_calls.csv',dtype=str).fillna('');raw=raw[raw.initiation.eq('Cit Initiated')];raw['pin']=raw.pin.map(norm)
 core=raw[raw.category.isin(CORE)&~raw.type.str.contains('BARKING DOG')]

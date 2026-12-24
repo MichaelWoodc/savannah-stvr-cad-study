@@ -19,7 +19,7 @@ WINDOWS={'2016-2026':None,'2022-2026':'2022-01-01'}
 RATIO=5;rng=np.random.default_rng(20261224)
 
 size=pd.read_csv(ROOT/'processed_data/property_size/assessor_property_size.csv',dtype={'pin':str}).set_index('pin')
-x=load();proj=Transformer.from_crs(4326,32617,always_xy=True)
+x=load(measurable_only=True);proj=Transformer.from_crs(4326,32617,always_xy=True)
 rows=[]
 for f in x['parcels']['features']:
     q=f['properties'];c=shape(f['geometry']).centroid;e,n=proj.transform(c.x,c.y);rows.append(dict(pin=norm(q['pin']),licensed=bool(q['licensed']),e=e,n=n))
@@ -30,7 +30,7 @@ matched=set(v.matched_pin.map(norm));p['guests']=v.groupby(v.matched_pin.map(nor
 cohort=pd.read_csv(ROOT/'selected_plots_2016_2026/capacity_by_occupancy/parcel_capacity_cohorts.csv',dtype={'pin':str}).set_index('pin').permit_type;p['permit_type']=cohort.reindex(p.index)
 p['baths']=p.full_baths+.5*p.half_baths
 for w,start in WINDOWS.items():
-    z=load(start);p['years_'+w]=z['summary']['exposure_years']
+    z=load(start,measurable_only=True);p['years_'+w]=z['summary']['exposure_years']
     for k,test in [('noise',lambda c:c=='Noise / loud parties'),('party',lambda c:c in PARTY),('other',lambda c:c not in PARTY)]:
         cnt=Counter(norm(r['pin']) for r in z['calls'] if test(r['category']));p[f'{k}_{w}']=p.index.map(lambda i:cnt[i]).astype(float)
 known=p.bedrooms.gt(0)&p.full_baths.gt(0)&p.living_area_sq_ft.gt(200)

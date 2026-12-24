@@ -1,271 +1,271 @@
 cohort,scope,category,focal_parcels,parcel_memberships,call_memberships,distinct_parcel_calls,years,rate_per_100_parcel_years
-all_licensed,direct,Assaults / stabbings,991,991,60,60,10.053388090349076,0.6022338299598347
-all_licensed,direct,Burglary,991,991,636,636,10.053388090349076,6.383678597574247
-all_licensed,direct,Disturbance / nuisance,991,991,244,244,10.053388090349076,2.449084241836661
-all_licensed,direct,Domestic disturbances,991,991,81,81,10.053388090349076,0.8130156704457767
-all_licensed,direct,Fights / physical disturbances,991,991,11,11,10.053388090349076,0.11040953549263635
-all_licensed,direct,Gunfire / shooting reports,991,991,123,123,10.053388090349076,1.234579351417661
-all_licensed,direct,Noise / loud parties,991,991,520,520,10.053388090349076,5.2193598596519
-all_licensed,direct,Property checks / alarms,991,991,79,79,10.053388090349076,0.7929412094471155
-all_licensed,direct,Property damage / vandalism,991,991,184,184,10.053388090349076,1.8468504118768263
-all_licensed,direct,Robbery / holdup / abduction,991,991,22,22,10.053388090349076,0.2208190709852727
-all_licensed,direct,Sexual offenses,991,991,23,23,10.053388090349076,0.2308563014846033
-all_licensed,direct,Suspicious activity / person / vehicle,991,991,628,628,10.053388090349076,6.303380753579603
-all_licensed,direct,Theft / vehicle theft,991,991,487,487,10.053388090349076,4.8881312531739916
-all_licensed,direct,Threats / harassment / stalking,991,991,43,43,10.053388090349076,0.43160091147121477
-all_licensed,direct,Trespass / unwanted person,991,991,363,363,10.053388090349076,3.643514671257
-all_licensed,neighbor_only,Assaults / stabbings,991,2293,122,88,10.053388090349076,0.5292286270519256
-all_licensed,neighbor_only,Burglary,991,2293,1511,1220,10.053388090349076,6.554626684225079
-all_licensed,neighbor_only,Disturbance / nuisance,991,2293,484,401,10.053388090349076,2.099562749943705
-all_licensed,neighbor_only,Domestic disturbances,991,2293,248,207,10.053388090349076,1.0758090123678488
-all_licensed,neighbor_only,Fights / physical disturbances,991,2293,18,15,10.053388090349076,0.07808291218798902
-all_licensed,neighbor_only,Gunfire / shooting reports,991,2293,199,168,10.053388090349076,0.8632499736338787
-all_licensed,neighbor_only,Noise / loud parties,991,2293,703,483,10.053388090349076,3.0495715148975715
-all_licensed,neighbor_only,Property checks / alarms,991,2293,112,90,10.053388090349076,0.48584923139193176
-all_licensed,neighbor_only,Property damage / vandalism,991,2293,373,280,10.053388090349076,1.6180514581177727
-all_licensed,neighbor_only,Robbery / holdup / abduction,991,2293,45,38,10.053388090349076,0.19520728046997257
-all_licensed,neighbor_only,Sexual offenses,991,2293,54,44,10.053388090349076,0.23424873656396708
-all_licensed,neighbor_only,Suspicious activity / person / vehicle,991,2293,999,812,10.053388090349076,4.33360162643339
-all_licensed,neighbor_only,Theft / vehicle theft,991,2293,890,711,10.053388090349076,3.8607662137394576
-all_licensed,neighbor_only,Threats / harassment / stalking,991,2293,140,109,10.053388090349076,0.6073115392399147
-all_licensed,neighbor_only,Trespass / unwanted person,991,2293,590,482,10.053388090349076,2.5593843439396404
-all_licensed,combined,Assaults / stabbings,991,3284,182,113,10.053388090349076,0.5512591252497752
-all_licensed,combined,Burglary,991,3284,2147,1494,10.053388090349076,6.503040340171798
-all_licensed,combined,Disturbance / nuisance,991,3284,728,512,10.053388090349076,2.2050365009991006
-all_licensed,combined,Domestic disturbances,991,3284,329,243,10.053388090349076,0.9965068802592089
-all_licensed,combined,Fights / physical disturbances,991,3284,29,19,10.053388090349076,0.08783799248485429
-all_licensed,combined,Gunfire / shooting reports,991,3284,322,230,10.053388090349076,0.9753046062111406
-all_licensed,combined,Noise / loud parties,991,3284,1223,765,10.053388090349076,3.7043401658267854
-all_licensed,combined,Property checks / alarms,991,3284,191,138,10.053388090349076,0.5785191918830057
-all_licensed,combined,Property damage / vandalism,991,3284,557,380,10.053388090349076,1.6870952349677184
-all_licensed,combined,Robbery / holdup / abduction,991,3284,67,47,10.053388090349076,0.2029360516029392
-all_licensed,combined,Sexual offenses,991,3284,77,57,10.053388090349076,0.233225014528751
-all_licensed,combined,Suspicious activity / person / vehicle,991,3284,1627,1145,10.053388090349076,4.9280142680295835
-all_licensed,combined,Theft / vehicle theft,991,3284,1377,951,10.053388090349076,4.170790194884288
-all_licensed,combined,Threats / harassment / stalking,991,3284,183,130,10.053388090349076,0.5542880215423563
-all_licensed,combined,Trespass / unwanted person,991,3284,953,679,10.053388090349076,2.8865381668298666
-airbnb_matched,direct,Assaults / stabbings,599,599,36,36,10.053388090349076,0.5978100756162231
-airbnb_matched,direct,Burglary,599,599,377,377,10.053388090349076,6.26039995853656
-airbnb_matched,direct,Disturbance / nuisance,599,599,159,159,10.053388090349076,2.6403278339716523
-airbnb_matched,direct,Domestic disturbances,599,599,45,45,10.053388090349076,0.747262594520279
-airbnb_matched,direct,Fights / physical disturbances,599,599,6,6,10.053388090349076,0.09963501260270387
-airbnb_matched,direct,Gunfire / shooting reports,599,599,66,66,10.053388090349076,1.0959851386297423
-airbnb_matched,direct,Noise / loud parties,599,599,362,362,10.053388090349076,6.011312427029799
-airbnb_matched,direct,Property checks / alarms,599,599,53,53,10.053388090349076,0.8801092779905508
-airbnb_matched,direct,Property damage / vandalism,599,599,100,100,10.053388090349076,1.6605835433783978
-airbnb_matched,direct,Robbery / holdup / abduction,599,599,11,11,10.053388090349076,0.18266418977162374
-airbnb_matched,direct,Sexual offenses,599,599,13,13,10.053388090349076,0.2158758606391917
-airbnb_matched,direct,Suspicious activity / person / vehicle,599,599,409,409,10.053388090349076,6.791786692417647
-airbnb_matched,direct,Theft / vehicle theft,599,599,305,305,10.053388090349076,5.064779807304113
-airbnb_matched,direct,Threats / harassment / stalking,599,599,24,24,10.053388090349076,0.39854005041081547
-airbnb_matched,direct,Trespass / unwanted person,599,599,207,207,10.053388090349076,3.437407934793283
-airbnb_matched,neighbor_only,Assaults / stabbings,599,1377,73,65,10.053388090349076,0.5273227058918459
-airbnb_matched,neighbor_only,Burglary,599,1377,917,812,10.053388090349076,6.624040017846887
-airbnb_matched,neighbor_only,Disturbance / nuisance,599,1377,306,271,10.053388090349076,2.210421205519245
-airbnb_matched,neighbor_only,Domestic disturbances,599,1377,169,159,10.053388090349076,1.2207881821331776
-airbnb_matched,neighbor_only,Fights / physical disturbances,599,1377,12,9,10.053388090349076,0.08668318453016646
-airbnb_matched,neighbor_only,Gunfire / shooting reports,599,1377,119,109,10.053388090349076,0.8596082465908175
-airbnb_matched,neighbor_only,Noise / loud parties,599,1377,490,374,10.053388090349076,3.539563368315131
-airbnb_matched,neighbor_only,Property checks / alarms,599,1377,67,55,10.053388090349076,0.48398111362676277
-airbnb_matched,neighbor_only,Property damage / vandalism,599,1377,238,197,10.053388090349076,1.719216493181635
-airbnb_matched,neighbor_only,Robbery / holdup / abduction,599,1377,29,27,10.053388090349076,0.20948436261456893
-airbnb_matched,neighbor_only,Sexual offenses,599,1377,37,34,10.053388090349076,0.26727315230134663
-airbnb_matched,neighbor_only,Suspicious activity / person / vehicle,599,1377,617,529,10.053388090349076,4.456960404592725
-airbnb_matched,neighbor_only,Theft / vehicle theft,599,1377,564,482,10.053388090349076,4.074109672917824
-airbnb_matched,neighbor_only,Threats / harassment / stalking,599,1377,84,67,10.053388090349076,0.6067822917111653
-airbnb_matched,neighbor_only,Trespass / unwanted person,599,1377,392,330,10.053388090349076,2.8316506946521045
-airbnb_matched,combined,Assaults / stabbings,599,1976,109,82,10.053388090349076,0.5486900816331931
-airbnb_matched,combined,Burglary,599,1976,1294,1025,10.053388090349076,6.513807024159192
-airbnb_matched,combined,Disturbance / nuisance,599,1976,465,371,10.053388090349076,2.340742091370961
-airbnb_matched,combined,Domestic disturbances,599,1976,214,187,10.053388090349076,1.077244747426636
-airbnb_matched,combined,Fights / physical disturbances,599,1976,18,12,10.053388090349076,0.09060937127887592
-airbnb_matched,combined,Gunfire / shooting reports,599,1976,185,152,10.053388090349076,0.931262982588447
-airbnb_matched,combined,Noise / loud parties,599,1976,852,585,10.053388090349076,4.288843573866793
-airbnb_matched,combined,Property checks / alarms,599,1976,120,96,10.053388090349076,0.6040624751925062
-airbnb_matched,combined,Property damage / vandalism,599,1976,338,265,10.053388090349076,1.7014426384588923
-airbnb_matched,combined,Robbery / holdup / abduction,599,1976,40,36,10.053388090349076,0.20135415839750204
-airbnb_matched,combined,Sexual offenses,599,1976,50,42,10.053388090349076,0.25169269799687755
-airbnb_matched,combined,Suspicious activity / person / vehicle,599,1976,1026,800,10.053388090349076,5.164734162895927
-airbnb_matched,combined,Theft / vehicle theft,599,1976,869,668,10.053388090349076,4.374419091185732
-airbnb_matched,combined,Threats / harassment / stalking,599,1976,108,83,10.053388090349076,0.5436562276732555
-airbnb_matched,combined,Trespass / unwanted person,599,1976,599,466,10.053388090349076,3.0152785220025935
-airbnb_6plus,direct,Assaults / stabbings,264,264,20,20,10.053388090349076,0.7535526836997425
-airbnb_6plus,direct,Burglary,264,264,256,256,10.053388090349076,9.645474351356704
-airbnb_6plus,direct,Disturbance / nuisance,264,264,99,99,10.053388090349076,3.7300857843137254
-airbnb_6plus,direct,Domestic disturbances,264,264,28,28,10.053388090349076,1.0549737571796396
-airbnb_6plus,direct,Fights / physical disturbances,264,264,4,4,10.053388090349076,0.1507105367399485
-airbnb_6plus,direct,Gunfire / shooting reports,264,264,43,43,10.053388090349076,1.6201382699544464
-airbnb_6plus,direct,Noise / loud parties,264,264,272,272,10.053388090349076,10.248316498316498
-airbnb_6plus,direct,Property checks / alarms,264,264,42,42,10.053388090349076,1.5824606357694595
-airbnb_6plus,direct,Property damage / vandalism,264,264,52,52,10.053388090349076,1.9592369776193306
-airbnb_6plus,direct,Robbery / holdup / abduction,264,264,6,6,10.053388090349076,0.22606580510992277
-airbnb_6plus,direct,Sexual offenses,264,264,9,9,10.053388090349076,0.33909870766488415
-airbnb_6plus,direct,Suspicious activity / person / vehicle,264,264,220,220,10.053388090349076,8.289079520697168
-airbnb_6plus,direct,Theft / vehicle theft,264,264,172,172,10.053388090349076,6.480553079817786
-airbnb_6plus,direct,Threats / harassment / stalking,264,264,15,15,10.053388090349076,0.565164512774807
-airbnb_6plus,direct,Trespass / unwanted person,264,264,130,130,10.053388090349076,4.898092444048326
-airbnb_6plus,neighbor_only,Assaults / stabbings,264,552,39,35,10.053388090349076,0.702769785450412
-airbnb_6plus,neighbor_only,Burglary,264,552,465,408,10.053388090349076,8.379178211139529
-airbnb_6plus,neighbor_only,Disturbance / nuisance,264,552,198,191,10.053388090349076,3.5679081415174765
-airbnb_6plus,neighbor_only,Domestic disturbances,264,552,104,101,10.053388090349076,1.8740527612010986
-airbnb_6plus,neighbor_only,Fights / physical disturbances,264,552,8,7,10.053388090349076,0.1441579047077768
-airbnb_6plus,neighbor_only,Gunfire / shooting reports,264,552,54,52,10.053388090349076,0.9730658567774936
-airbnb_6plus,neighbor_only,Noise / loud parties,264,552,255,227,10.053388090349076,4.595033212560386
-airbnb_6plus,neighbor_only,Property checks / alarms,264,552,34,29,10.053388090349076,0.6126710950080515
-airbnb_6plus,neighbor_only,Property damage / vandalism,264,552,127,111,10.053388090349076,2.288506737235957
-airbnb_6plus,neighbor_only,Robbery / holdup / abduction,264,552,21,19,10.053388090349076,0.3784144998579142
-airbnb_6plus,neighbor_only,Sexual offenses,264,552,25,25,10.053388090349076,0.45049345221180254
-airbnb_6plus,neighbor_only,Suspicious activity / person / vehicle,264,552,340,319,10.053388090349076,6.126710950080515
-airbnb_6plus,neighbor_only,Theft / vehicle theft,264,552,279,255,10.053388090349076,5.027506926683717
-airbnb_6plus,neighbor_only,Threats / harassment / stalking,264,552,49,45,10.053388090349076,0.8829671663351332
-airbnb_6plus,neighbor_only,Trespass / unwanted person,264,552,236,200,10.053388090349076,4.252658188879416
-airbnb_6plus,combined,Assaults / stabbings,264,816,59,46,10.053388090349076,0.719199546648725
-airbnb_6plus,combined,Burglary,264,816,721,596,10.053388090349076,8.78886225650391
-airbnb_6plus,combined,Disturbance / nuisance,264,816,297,256,10.053388090349076,3.620377378892734
-airbnb_6plus,combined,Domestic disturbances,264,816,132,121,10.053388090349076,1.609056612841215
-airbnb_6plus,combined,Fights / physical disturbances,264,816,12,9,10.053388090349076,0.1462778738946559
-airbnb_6plus,combined,Gunfire / shooting reports,264,816,97,89,10.053388090349076,1.182412813981802
-airbnb_6plus,combined,Noise / loud parties,264,816,527,399,10.053388090349076,6.424036628540305
-airbnb_6plus,combined,Property checks / alarms,264,816,76,67,10.053388090349076,0.926426534666154
-airbnb_6plus,combined,Property damage / vandalism,264,816,179,145,10.053388090349076,2.181978285595284
-airbnb_6plus,combined,Robbery / holdup / abduction,264,816,27,24,10.053388090349076,0.3291252162629758
-airbnb_6plus,combined,Sexual offenses,264,816,34,30,10.053388090349076,0.41445397603485845
-airbnb_6plus,combined,Suspicious activity / person / vehicle,264,816,560,476,10.053388090349076,6.826300781750609
-airbnb_6plus,combined,Theft / vehicle theft,264,816,451,380,10.053388090349076,5.497610093874152
-airbnb_6plus,combined,Threats / harassment / stalking,264,816,64,54,10.053388090349076,0.7801486607714982
-airbnb_6plus,combined,Trespass / unwanted person,264,816,366,299,10.053388090349076,4.461475153787005
-airbnb_8plus,direct,Assaults / stabbings,147,147,13,13,10.053388090349076,0.8796574185229648
-airbnb_8plus,direct,Burglary,147,147,141,141,10.053388090349076,9.540899693210617
-airbnb_8plus,direct,Disturbance / nuisance,147,147,60,60,10.053388090349076,4.059957316259837
-airbnb_8plus,direct,Domestic disturbances,147,147,13,13,10.053388090349076,0.8796574185229648
-airbnb_8plus,direct,Fights / physical disturbances,147,147,1,1,10.053388090349076,0.06766595527099728
-airbnb_8plus,direct,Gunfire / shooting reports,147,147,30,30,10.053388090349076,2.0299786581299184
-airbnb_8plus,direct,Noise / loud parties,147,147,196,196,10.053388090349076,13.262527233115467
-airbnb_8plus,direct,Property checks / alarms,147,147,31,31,10.053388090349076,2.097644613400916
-airbnb_8plus,direct,Property damage / vandalism,147,147,34,34,10.053388090349076,2.300642479213908
-airbnb_8plus,direct,Robbery / holdup / abduction,147,147,2,2,10.053388090349076,0.13533191054199456
-airbnb_8plus,direct,Sexual offenses,147,147,7,7,10.053388090349076,0.473661686896981
-airbnb_8plus,direct,Suspicious activity / person / vehicle,147,147,151,151,10.053388090349076,10.21755924592059
-airbnb_8plus,direct,Theft / vehicle theft,147,147,110,110,10.053388090349076,7.443255079809702
-airbnb_8plus,direct,Threats / harassment / stalking,147,147,10,10,10.053388090349076,0.6766595527099729
-airbnb_8plus,direct,Trespass / unwanted person,147,147,92,92,10.053388090349076,6.225267884931751
-airbnb_8plus,neighbor_only,Assaults / stabbings,147,283,24,22,10.053388090349076,0.8435529688907366
-airbnb_8plus,neighbor_only,Burglary,147,283,299,267,10.053388090349076,10.509264070763761
-airbnb_8plus,neighbor_only,Disturbance / nuisance,147,283,129,126,10.053388090349076,4.53409720778771
-airbnb_8plus,neighbor_only,Domestic disturbances,147,283,63,63,10.053388090349076,2.2143265433381836
-airbnb_8plus,neighbor_only,Fights / physical disturbances,147,283,5,5,10.053388090349076,0.1757402018522368
-airbnb_8plus,neighbor_only,Gunfire / shooting reports,147,283,29,29,10.053388090349076,1.0192931707429733
-airbnb_8plus,neighbor_only,Noise / loud parties,147,283,183,169,10.053388090349076,6.432091387791866
-airbnb_8plus,neighbor_only,Property checks / alarms,147,283,22,21,10.053388090349076,0.773256888149842
-airbnb_8plus,neighbor_only,Property damage / vandalism,147,283,82,73,10.053388090349076,2.8821393103766835
-airbnb_8plus,neighbor_only,Robbery / holdup / abduction,147,283,5,5,10.053388090349076,0.1757402018522368
-airbnb_8plus,neighbor_only,Sexual offenses,147,283,6,6,10.053388090349076,0.21088824222268415
-airbnb_8plus,neighbor_only,Suspicious activity / person / vehicle,147,283,205,197,10.053388090349076,7.2053482759417085
-airbnb_8plus,neighbor_only,Theft / vehicle theft,147,283,165,159,10.053388090349076,5.799426661123814
-airbnb_8plus,neighbor_only,Threats / harassment / stalking,147,283,29,29,10.053388090349076,1.0192931707429733
-airbnb_8plus,neighbor_only,Trespass / unwanted person,147,283,131,127,10.053388090349076,4.6043932885286045
-airbnb_8plus,combined,Assaults / stabbings,147,430,37,31,10.053388090349076,0.8558956528347773
-airbnb_8plus,combined,Burglary,147,430,440,384,10.053388090349076,10.178218574251407
-airbnb_8plus,combined,Disturbance / nuisance,147,430,189,179,10.053388090349076,4.372007523939808
-airbnb_8plus,combined,Domestic disturbances,147,430,76,73,10.053388090349076,1.7580559355525154
-airbnb_8plus,combined,Fights / physical disturbances,147,430,6,6,10.053388090349076,0.1387938896488828
-airbnb_8plus,combined,Gunfire / shooting reports,147,430,59,58,10.053388090349076,1.3648065815473476
-airbnb_8plus,combined,Noise / loud parties,147,430,379,305,10.053388090349076,8.767147362821097
-airbnb_8plus,combined,Property checks / alarms,147,430,53,50,10.053388090349076,1.2260126918984648
-airbnb_8plus,combined,Property damage / vandalism,147,430,116,101,10.053388090349076,2.683348533211734
-airbnb_8plus,combined,Robbery / holdup / abduction,147,430,7,7,10.053388090349076,0.16192620459036328
-airbnb_8plus,combined,Sexual offenses,147,430,13,13,10.053388090349076,0.30072009423924606
-airbnb_8plus,combined,Suspicious activity / person / vehicle,147,430,356,326,10.053388090349076,8.235104119167046
-airbnb_8plus,combined,Theft / vehicle theft,147,430,275,256,10.053388090349076,6.361386608907129
-airbnb_8plus,combined,Threats / harassment / stalking,147,430,39,37,10.053388090349076,0.9021602827177382
-airbnb_8plus,combined,Trespass / unwanted person,147,430,223,205,10.053388090349076,5.158506231950144
-nonlicensed_homes,direct,Assaults / stabbings,3813,3813,292,292,10.053388090349076,0.7617344516266162
-nonlicensed_homes,direct,Burglary,3813,3813,3243,3243,10.053388090349076,8.459948036387384
-nonlicensed_homes,direct,Disturbance / nuisance,3813,3813,1602,1602,10.053388090349076,4.1791047654309565
-nonlicensed_homes,direct,Domestic disturbances,3813,3813,838,838,10.053388090349076,2.186073528983234
-nonlicensed_homes,direct,Fights / physical disturbances,3813,3813,68,68,10.053388090349076,0.1773902147623627
-nonlicensed_homes,direct,Gunfire / shooting reports,3813,3813,572,572,10.053388090349076,1.492164747706933
-nonlicensed_homes,direct,Noise / loud parties,3813,3813,1330,1330,10.053388090349076,3.4695439063815052
-nonlicensed_homes,direct,Property checks / alarms,3813,3813,285,285,10.053388090349076,0.7434736942246083
-nonlicensed_homes,direct,Property damage / vandalism,3813,3813,912,912,10.053388090349076,2.3791158215187465
-nonlicensed_homes,direct,Robbery / holdup / abduction,3813,3813,102,102,10.053388090349076,0.266085322143544
-nonlicensed_homes,direct,Sexual offenses,3813,3813,153,153,10.053388090349076,0.399127983215316
-nonlicensed_homes,direct,Suspicious activity / person / vehicle,3813,3813,2656,2656,10.053388090349076,6.9286530942475775
-nonlicensed_homes,direct,Theft / vehicle theft,3813,3813,2329,2329,10.053388090349076,6.0756148556109215
-nonlicensed_homes,direct,Threats / harassment / stalking,3813,3813,461,461,10.053388090349076,1.2026013089036647
-nonlicensed_homes,direct,Trespass / unwanted person,3813,3813,1939,1939,10.053388090349076,5.0582298003561945
-nonlicensed_homes,neighbor_only,Assaults / stabbings,3813,8928,527,282,10.053388090349076,0.5871431327160493
-nonlicensed_homes,neighbor_only,Burglary,3813,8928,6083,3377,10.053388090349076,6.777213807043128
-nonlicensed_homes,neighbor_only,Disturbance / nuisance,3813,8928,2858,1523,10.053388090349076,3.1841652244828635
-nonlicensed_homes,neighbor_only,Domestic disturbances,3813,8928,1561,797,10.053388090349076,1.739146926318317
-nonlicensed_homes,neighbor_only,Fights / physical disturbances,3813,8928,94,60,10.053388090349076,0.10472761760020614
-nonlicensed_homes,neighbor_only,Gunfire / shooting reports,3813,8928,1073,602,10.053388090349076,1.1954546136704385
-nonlicensed_homes,neighbor_only,Noise / loud parties,3813,8928,3076,1562,10.053388090349076,3.427044167428023
-nonlicensed_homes,neighbor_only,Property checks / alarms,3813,8928,579,306,10.053388090349076,0.6450775594736102
-nonlicensed_homes,neighbor_only,Property damage / vandalism,3813,8928,1675,921,10.053388090349076,1.8661570157483542
-nonlicensed_homes,neighbor_only,Robbery / holdup / abduction,3813,8928,214,109,10.053388090349076,0.23842244857919273
-nonlicensed_homes,neighbor_only,Sexual offenses,3813,8928,270,150,10.053388090349076,0.3008133697027198
-nonlicensed_homes,neighbor_only,Suspicious activity / person / vehicle,3813,8928,4844,2652,10.053388090349076,5.396814677185092
-nonlicensed_homes,neighbor_only,Theft / vehicle theft,3813,8928,4523,2377,10.053388090349076,5.039181004316302
-nonlicensed_homes,neighbor_only,Threats / harassment / stalking,3813,8928,793,405,10.053388090349076,0.8835000080528029
-nonlicensed_homes,neighbor_only,Trespass / unwanted person,3813,8928,3444,1863,10.053388090349076,3.8370416490969146
-nonlicensed_homes,combined,Assaults / stabbings,3813,12741,819,342,10.053388090349076,0.6393930894703066
-nonlicensed_homes,combined,Burglary,3813,12741,9326,3766,10.053388090349076,7.2808058026863
-nonlicensed_homes,combined,Disturbance / nuisance,3813,12741,4460,1794,10.053388090349076,3.481920853525723
-nonlicensed_homes,combined,Domestic disturbances,3813,12741,2399,898,10.053388090349076,1.8728986833202268
-nonlicensed_homes,combined,Fights / physical disturbances,3813,12741,162,75,10.053388090349076,0.12647335835676393
-nonlicensed_homes,combined,Gunfire / shooting reports,3813,12741,1645,670,10.053388090349076,1.2842510771412141
-nonlicensed_homes,combined,Noise / loud parties,3813,12741,4406,1738,10.053388090349076,3.439763067406802
-nonlicensed_homes,combined,Property checks / alarms,3813,12741,864,349,10.053388090349076,0.6745245779027411
-nonlicensed_homes,combined,Property damage / vandalism,3813,12741,2587,1058,10.053388090349076,2.0196702349935083
-nonlicensed_homes,combined,Robbery / holdup / abduction,3813,12741,316,118,10.053388090349076,0.246701118769984
-nonlicensed_homes,combined,Sexual offenses,3813,12741,423,172,10.053388090349076,0.3302359912648836
-nonlicensed_homes,combined,Suspicious activity / person / vehicle,3813,12741,7500,3138,10.053388090349076,5.8552480720724045
-nonlicensed_homes,combined,Theft / vehicle theft,3813,12741,6852,2714,10.053388090349076,5.349354638645349
-nonlicensed_homes,combined,Threats / harassment / stalking,3813,12741,1254,495,10.053388090349076,0.9789974776505062
-nonlicensed_homes,combined,Trespass / unwanted person,3813,12741,5383,2203,10.053388090349076,4.202506716262101
-nonlicensed_no_licensed_neighbor,direct,Assaults / stabbings,2871,2871,239,239,10.053388090349076,0.828041799559717
-nonlicensed_no_licensed_neighbor,direct,Burglary,2871,2871,2385,2385,10.053388090349076,8.263094945397178
-nonlicensed_no_licensed_neighbor,direct,Disturbance / nuisance,2871,2871,1334,1334,10.053388090349076,4.621789793358421
-nonlicensed_no_licensed_neighbor,direct,Domestic disturbances,2871,2871,676,676,10.053388090349076,2.3420763870392
-nonlicensed_no_licensed_neighbor,direct,Fights / physical disturbances,2871,2871,60,60,10.053388090349076,0.20787660239992897
-nonlicensed_no_licensed_neighbor,direct,Gunfire / shooting reports,2871,2871,466,466,10.053388090349076,1.6145082786394487
-nonlicensed_no_licensed_neighbor,direct,Noise / loud parties,2871,2871,1085,1085,10.053388090349076,3.7591018933987157
-nonlicensed_no_licensed_neighbor,direct,Property checks / alarms,2871,2871,226,226,10.053388090349076,0.7830018690397326
-nonlicensed_no_licensed_neighbor,direct,Property damage / vandalism,2871,2871,716,716,10.053388090349076,2.4806607886391525
-nonlicensed_no_licensed_neighbor,direct,Robbery / holdup / abduction,2871,2871,77,77,10.053388090349076,0.2667749730799089
-nonlicensed_no_licensed_neighbor,direct,Sexual offenses,2871,2871,120,120,10.053388090349076,0.41575320479985794
-nonlicensed_no_licensed_neighbor,direct,Suspicious activity / person / vehicle,2871,2871,2139,2139,10.053388090349076,7.410800875557469
-nonlicensed_no_licensed_neighbor,direct,Theft / vehicle theft,2871,2871,1867,1867,10.053388090349076,6.468426944677791
-nonlicensed_no_licensed_neighbor,direct,Threats / harassment / stalking,2871,2871,374,374,10.053388090349076,1.2957641549595573
-nonlicensed_no_licensed_neighbor,direct,Trespass / unwanted person,2871,2871,1623,1623,10.053388090349076,5.623062094918079
-nonlicensed_no_licensed_neighbor,neighbor_only,Assaults / stabbings,2871,6411,383,206,10.053388090349076,0.5942381762146963
-nonlicensed_no_licensed_neighbor,neighbor_only,Burglary,2871,6411,4344,2511,10.053388090349076,6.7398711161269995
-nonlicensed_no_licensed_neighbor,neighbor_only,Disturbance / nuisance,2871,6411,2183,1140,10.053388090349076,3.3870024508529566
-nonlicensed_no_licensed_neighbor,neighbor_only,Domestic disturbances,2871,6411,1216,633,10.053388090349076,1.8866674210889576
-nonlicensed_no_licensed_neighbor,neighbor_only,Fights / physical disturbances,2871,6411,75,46,10.053388090349076,0.1163651781099275
-nonlicensed_no_licensed_neighbor,neighbor_only,Gunfire / shooting reports,2871,6411,783,448,10.053388090349076,1.214852459467643
-nonlicensed_no_licensed_neighbor,neighbor_only,Noise / loud parties,2871,6411,1996,1033,10.053388090349076,3.0968652734322037
-nonlicensed_no_licensed_neighbor,neighbor_only,Property checks / alarms,2871,6411,414,216,10.053388090349076,0.6423357831667997
-nonlicensed_no_licensed_neighbor,neighbor_only,Property damage / vandalism,2871,6411,1188,632,10.053388090349076,1.8432244212612514
-nonlicensed_no_licensed_neighbor,neighbor_only,Robbery / holdup / abduction,2871,6411,157,84,10.053388090349076,0.24359110617678154
-nonlicensed_no_licensed_neighbor,neighbor_only,Sexual offenses,2871,6411,213,115,10.053388090349076,0.3304771058321941
-nonlicensed_no_licensed_neighbor,neighbor_only,Suspicious activity / person / vehicle,2871,6411,3466,1917,10.053388090349076,5.377622764386782
-nonlicensed_no_licensed_neighbor,neighbor_only,Theft / vehicle theft,2871,6411,3341,1780,10.053388090349076,5.183680800870237
-nonlicensed_no_licensed_neighbor,neighbor_only,Threats / harassment / stalking,2871,6411,634,317,10.053388090349076,0.9836736389559205
-nonlicensed_no_licensed_neighbor,neighbor_only,Trespass / unwanted person,2871,6411,2677,1469,10.053388090349076,4.153461090670345
-nonlicensed_no_licensed_neighbor,combined,Assaults / stabbings,2871,9282,622,269,10.053388090349076,0.6665555865382855
-nonlicensed_no_licensed_neighbor,combined,Burglary,2871,9282,6729,2842,10.053388090349076,7.211016948257433
-nonlicensed_no_licensed_neighbor,combined,Disturbance / nuisance,2871,9282,3517,1438,10.053388090349076,3.7689324724359325
-nonlicensed_no_licensed_neighbor,combined,Domestic disturbances,2871,9282,1892,718,10.053388090349076,2.027529211785267
-nonlicensed_no_licensed_neighbor,combined,Fights / physical disturbances,2871,9282,135,64,10.053388090349076,0.14467042473097835
-nonlicensed_no_licensed_neighbor,combined,Gunfire / shooting reports,2871,9282,1249,515,10.053388090349076,1.338469336955496
-nonlicensed_no_licensed_neighbor,combined,Noise / loud parties,2871,9282,3081,1196,10.053388090349076,3.3017005821936616
-nonlicensed_no_licensed_neighbor,combined,Property checks / alarms,2871,9282,640,248,10.053388090349076,0.6858449765024159
-nonlicensed_no_licensed_neighbor,combined,Property damage / vandalism,2871,9282,1904,791,10.053388090349076,2.0403888050946875
-nonlicensed_no_licensed_neighbor,combined,Robbery / holdup / abduction,2871,9282,234,95,10.053388090349076,0.25076206953369584
-nonlicensed_no_licensed_neighbor,combined,Sexual offenses,2871,9282,333,142,10.053388090349076,0.35685371433641333
-nonlicensed_no_licensed_neighbor,combined,Suspicious activity / person / vehicle,2871,9282,5605,2368,10.053388090349076,6.0065017082750645
-nonlicensed_no_licensed_neighbor,combined,Theft / vehicle theft,2871,9282,5208,2085,10.053388090349076,5.58106349628841
-nonlicensed_no_licensed_neighbor,combined,Threats / harassment / stalking,2871,9282,1008,408,10.053388090349076,1.080205837991305
-nonlicensed_no_licensed_neighbor,combined,Trespass / unwanted person,2871,9282,4300,1773,10.053388090349076,4.608020935875607
+all_licensed,direct,Assaults / stabbings,714,714,60,60,10.053388090349076,0.8358735651123195
+all_licensed,direct,Burglary,714,714,636,636,10.053388090349076,8.860259790190586
+all_licensed,direct,Disturbance / nuisance,714,714,244,244,10.053388090349076,3.399219164790099
+all_licensed,direct,Domestic disturbances,714,714,81,81,10.053388090349076,1.1284293129016312
+all_licensed,direct,Fights / physical disturbances,714,714,11,11,10.053388090349076,0.15324348693725856
+all_licensed,direct,Gunfire / shooting reports,714,714,123,123,10.053388090349076,1.7135408084802548
+all_licensed,direct,Noise / loud parties,714,714,520,520,10.053388090349076,7.2442375643067685
+all_licensed,direct,Property checks / alarms,714,714,79,79,10.053388090349076,1.1005668607312205
+all_licensed,direct,Property damage / vandalism,714,714,184,184,10.053388090349076,2.5633455996777794
+all_licensed,direct,Robbery / holdup / abduction,714,714,22,22,10.053388090349076,0.3064869738745171
+all_licensed,direct,Sexual offenses,714,714,23,23,10.053388090349076,0.3204181999597224
+all_licensed,direct,Suspicious activity / person / vehicle,714,714,624,624,10.053388090349076,8.693085077168123
+all_licensed,direct,Theft / vehicle theft,714,714,487,487,10.053388090349076,6.784507103494993
+all_licensed,direct,Threats / harassment / stalking,714,714,43,43,10.053388090349076,0.5990427216638289
+all_licensed,direct,Trespass / unwanted person,714,714,361,361,10.053388090349076,5.029172616759122
+all_licensed,neighbor_only,Assaults / stabbings,714,1410,104,83,10.053388090349076,0.7336717192787281
+all_licensed,neighbor_only,Burglary,714,1410,1328,1149,10.053388090349076,9.368423492328374
+all_licensed,neighbor_only,Disturbance / nuisance,714,1410,466,386,10.053388090349076,3.2874136652296855
+all_licensed,neighbor_only,Domestic disturbances,714,1410,235,195,10.053388090349076,1.6578159041394334
+all_licensed,neighbor_only,Fights / physical disturbances,714,1410,17,15,10.053388090349076,0.11992710795902285
+all_licensed,neighbor_only,Gunfire / shooting reports,714,1410,189,165,10.053388090349076,1.3333072590738424
+all_licensed,neighbor_only,Noise / loud parties,714,1410,670,476,10.053388090349076,4.72653896073796
+all_licensed,neighbor_only,Property checks / alarms,714,1410,108,89,10.053388090349076,0.7618898623279099
+all_licensed,neighbor_only,Property damage / vandalism,714,1410,354,273,10.053388090349076,2.4973056598525933
+all_licensed,neighbor_only,Robbery / holdup / abduction,714,1410,44,37,10.053388090349076,0.31039957354100034
+all_licensed,neighbor_only,Sexual offenses,714,1410,52,44,10.053388090349076,0.36683585963936405
+all_licensed,neighbor_only,Suspicious activity / person / vehicle,714,1410,965,795,10.053388090349076,6.80762701061512
+all_licensed,neighbor_only,Theft / vehicle theft,714,1410,811,681,10.053388090349076,5.72122850322162
+all_licensed,neighbor_only,Threats / harassment / stalking,714,1410,131,104,10.053388090349076,0.9241441848607056
+all_licensed,neighbor_only,Trespass / unwanted person,714,1410,543,459,10.053388090349076,3.8306129189264357
+all_licensed,combined,Assaults / stabbings,714,2124,164,111,10.053388090349076,0.7680277070024494
+all_licensed,combined,Burglary,714,2124,1964,1431,10.053388090349076,9.197600100931773
+all_licensed,combined,Disturbance / nuisance,714,2124,710,499,10.053388090349076,3.3249979998276773
+all_licensed,combined,Domestic disturbances,714,2124,316,232,10.053388090349076,1.4798582647120366
+all_licensed,combined,Fights / physical disturbances,714,2124,28,19,10.053388090349076,0.13112668168334501
+all_licensed,combined,Gunfire / shooting reports,714,2124,312,227,10.053388090349076,1.461125881614416
+all_licensed,combined,Noise / loud parties,714,2124,1190,762,10.053388090349076,5.572883971542163
+all_licensed,combined,Property checks / alarms,714,2124,187,137,10.053388090349076,0.8757389098137687
+all_licensed,combined,Property damage / vandalism,714,2124,538,373,10.053388090349076,2.5195055266299864
+all_licensed,combined,Robbery / holdup / abduction,714,2124,66,47,10.053388090349076,0.3090843211107418
+all_licensed,combined,Sexual offenses,714,2124,75,57,10.053388090349076,0.35123218308038845
+all_licensed,combined,Suspicious activity / person / vehicle,714,2124,1589,1129,10.053388090349076,7.4414391855298305
+all_licensed,combined,Theft / vehicle theft,714,2124,1298,933,10.053388090349076,6.078658315177923
+all_licensed,combined,Threats / harassment / stalking,714,2124,174,125,10.053388090349076,0.8148586647465011
+all_licensed,combined,Trespass / unwanted person,714,2124,904,663,10.053388090349076,4.233518580062282
+airbnb_matched,direct,Assaults / stabbings,444,444,36,36,10.053388090349076,0.8065050344462109
+airbnb_matched,direct,Burglary,444,444,377,377,10.053388090349076,8.445899944061708
+airbnb_matched,direct,Disturbance / nuisance,444,444,159,159,10.053388090349076,3.5620639021374316
+airbnb_matched,direct,Domestic disturbances,444,444,45,45,10.053388090349076,1.0081312930577635
+airbnb_matched,direct,Fights / physical disturbances,444,444,6,6,10.053388090349076,0.13441750574103514
+airbnb_matched,direct,Gunfire / shooting reports,444,444,66,66,10.053388090349076,1.4785925631513865
+airbnb_matched,direct,Noise / loud parties,444,444,362,362,10.053388090349076,8.10985617970912
+airbnb_matched,direct,Property checks / alarms,444,444,53,53,10.053388090349076,1.1873546340458105
+airbnb_matched,direct,Property damage / vandalism,444,444,100,100,10.053388090349076,2.240291762350586
+airbnb_matched,direct,Robbery / holdup / abduction,444,444,11,11,10.053388090349076,0.24643209385856443
+airbnb_matched,direct,Sexual offenses,444,444,13,13,10.053388090349076,0.29123792910557617
+airbnb_matched,direct,Suspicious activity / person / vehicle,444,444,409,409,10.053388090349076,9.162793308013896
+airbnb_matched,direct,Theft / vehicle theft,444,444,305,305,10.053388090349076,6.832889875169286
+airbnb_matched,direct,Threats / harassment / stalking,444,444,24,24,10.053388090349076,0.5376700229641406
+airbnb_matched,direct,Trespass / unwanted person,444,444,207,207,10.053388090349076,4.637403948065712
+airbnb_matched,neighbor_only,Assaults / stabbings,444,873,65,60,10.053388090349076,0.7406050430863449
+airbnb_matched,neighbor_only,Burglary,444,873,880,791,10.053388090349076,10.02665289101513
+airbnb_matched,neighbor_only,Disturbance / nuisance,444,873,289,257,10.053388090349076,3.2928439607992877
+airbnb_matched,neighbor_only,Domestic disturbances,444,873,156,147,10.053388090349076,1.7774521034072277
+airbnb_matched,neighbor_only,Fights / physical disturbances,444,873,11,9,10.053388090349076,0.12533316113768914
+airbnb_matched,neighbor_only,Gunfire / shooting reports,444,873,113,108,10.053388090349076,1.287513382596261
+airbnb_matched,neighbor_only,Noise / loud parties,444,873,478,369,10.053388090349076,5.446295547619583
+airbnb_matched,neighbor_only,Property checks / alarms,444,873,64,55,10.053388090349076,0.7292111193465549
+airbnb_matched,neighbor_only,Property damage / vandalism,444,873,223,190,10.053388090349076,2.5408449939731526
+airbnb_matched,neighbor_only,Robbery / holdup / abduction,444,873,28,26,10.053388090349076,0.3190298647141178
+airbnb_matched,neighbor_only,Sexual offenses,444,873,35,34,10.053388090349076,0.39878733089264723
+airbnb_matched,neighbor_only,Suspicious activity / person / vehicle,444,873,593,515,10.053388090349076,6.756596777695423
+airbnb_matched,neighbor_only,Theft / vehicle theft,444,873,513,458,10.053388090349076,5.84508287851223
+airbnb_matched,neighbor_only,Threats / harassment / stalking,444,873,76,63,10.053388090349076,0.865938204224034
+airbnb_matched,neighbor_only,Trespass / unwanted person,444,873,352,309,10.053388090349076,4.010661156406052
+airbnb_matched,combined,Assaults / stabbings,444,1317,101,80,10.053388090349076,0.7628218966655252
+airbnb_matched,combined,Burglary,444,1317,1257,1011,10.053388090349076,9.493733902065003
+airbnb_matched,combined,Disturbance / nuisance,444,1317,448,358,10.053388090349076,3.3836060366946072
+airbnb_matched,combined,Domestic disturbances,444,1317,201,175,10.053388090349076,1.5180911012848572
+airbnb_matched,combined,Fights / physical disturbances,444,1317,17,12,10.053388090349076,0.12839576478528644
+airbnb_matched,combined,Gunfire / shooting reports,444,1317,179,151,10.053388090349076,1.3519318762686041
+airbnb_matched,combined,Noise / loud parties,444,1317,840,583,10.053388090349076,6.344261318802388
+airbnb_matched,combined,Property checks / alarms,444,1317,117,96,10.053388090349076,0.8836649694046184
+airbnb_matched,combined,Property damage / vandalism,444,1317,323,258,10.053388090349076,2.439519530920442
+airbnb_matched,combined,Robbery / holdup / abduction,444,1317,39,35,10.053388090349076,0.2945549898015395
+airbnb_matched,combined,Sexual offenses,444,1317,48,42,10.053388090349076,0.36252921821727935
+airbnb_matched,combined,Suspicious activity / person / vehicle,444,1317,1002,788,10.053388090349076,7.567797430285707
+airbnb_matched,combined,Theft / vehicle theft,444,1317,818,654,10.053388090349076,6.178102093786135
+airbnb_matched,combined,Threats / harassment / stalking,444,1317,100,79,10.053388090349076,0.755269204619332
+airbnb_matched,combined,Trespass / unwanted person,444,1317,559,448,10.053388090349076,4.221954853822066
+airbnb_6plus,direct,Assaults / stabbings,239,239,20,20,10.053388090349076,0.832376186178795
+airbnb_6plus,direct,Burglary,239,239,256,256,10.053388090349076,10.654415183088577
+airbnb_6plus,direct,Disturbance / nuisance,239,239,99,99,10.053388090349076,4.120262121585036
+airbnb_6plus,direct,Domestic disturbances,239,239,28,28,10.053388090349076,1.1653266606503132
+airbnb_6plus,direct,Fights / physical disturbances,239,239,4,4,10.053388090349076,0.16647523723575902
+airbnb_6plus,direct,Gunfire / shooting reports,239,239,43,43,10.053388090349076,1.7896088002844095
+airbnb_6plus,direct,Noise / loud parties,239,239,272,272,10.053388090349076,11.320316132031612
+airbnb_6plus,direct,Property checks / alarms,239,239,42,42,10.053388090349076,1.7479899909754695
+airbnb_6plus,direct,Property damage / vandalism,239,239,52,52,10.053388090349076,2.1641780840648672
+airbnb_6plus,direct,Robbery / holdup / abduction,239,239,6,6,10.053388090349076,0.2497128558536385
+airbnb_6plus,direct,Sexual offenses,239,239,9,9,10.053388090349076,0.3745692837804578
+airbnb_6plus,direct,Suspicious activity / person / vehicle,239,239,220,220,10.053388090349076,9.156138047966746
+airbnb_6plus,direct,Theft / vehicle theft,239,239,172,172,10.053388090349076,7.158435201137638
+airbnb_6plus,direct,Threats / harassment / stalking,239,239,15,15,10.053388090349076,0.6242821396340964
+airbnb_6plus,direct,Trespass / unwanted person,239,239,130,130,10.053388090349076,5.410445210162168
+airbnb_6plus,neighbor_only,Assaults / stabbings,239,457,39,35,10.053388090349076,0.8488597846140644
+airbnb_6plus,neighbor_only,Burglary,239,457,449,394,10.053388090349076,9.772770340813205
+airbnb_6plus,neighbor_only,Disturbance / nuisance,239,457,189,182,10.053388090349076,4.113705110052774
+airbnb_6plus,neighbor_only,Domestic disturbances,239,457,93,90,10.053388090349076,2.024204101772
+airbnb_6plus,neighbor_only,Fights / physical disturbances,239,457,8,7,10.053388090349076,0.17412508402339782
+airbnb_6plus,neighbor_only,Gunfire / shooting reports,239,457,53,51,10.053388090349076,1.1535786816550107
+airbnb_6plus,neighbor_only,Noise / loud parties,239,457,252,226,10.053388090349076,5.484940146737032
+airbnb_6plus,neighbor_only,Property checks / alarms,239,457,31,28,10.053388090349076,0.6747347005906666
+airbnb_6plus,neighbor_only,Property damage / vandalism,239,457,125,109,10.053388090349076,2.7207044378655914
+airbnb_6plus,neighbor_only,Robbery / holdup / abduction,239,457,21,19,10.053388090349076,0.4570783455614193
+airbnb_6plus,neighbor_only,Sexual offenses,239,457,24,24,10.053388090349076,0.5223752520701935
+airbnb_6plus,neighbor_only,Suspicious activity / person / vehicle,239,457,333,314,10.053388090349076,7.247956622473935
+airbnb_6plus,neighbor_only,Theft / vehicle theft,239,457,267,247,10.053388090349076,5.811424679280903
+airbnb_6plus,neighbor_only,Threats / harassment / stalking,239,457,47,43,10.053388090349076,1.0229848686374623
+airbnb_6plus,neighbor_only,Trespass / unwanted person,239,457,206,186,10.053388090349076,4.483720913602494
+airbnb_6plus,combined,Assaults / stabbings,239,696,59,46,10.053388090349076,0.8431994684847118
+airbnb_6plus,combined,Burglary,239,696,705,588,10.053388090349076,10.075519072571558
+airbnb_6plus,combined,Disturbance / nuisance,239,696,288,248,10.053388090349076,4.1159567275185935
+airbnb_6plus,combined,Domestic disturbances,239,696,121,110,10.053388090349076,1.7292734862144092
+airbnb_6plus,combined,Fights / physical disturbances,239,696,12,9,10.053388090349076,0.1714981969799414
+airbnb_6plus,combined,Gunfire / shooting reports,239,696,96,88,10.053388090349076,1.3719855758395312
+airbnb_6plus,combined,Noise / loud parties,239,696,524,398,10.053388090349076,7.488754601457441
+airbnb_6plus,combined,Property checks / alarms,239,696,73,66,10.053388090349076,1.0432806982946436
+airbnb_6plus,combined,Property damage / vandalism,239,696,177,143,10.053388090349076,2.5295984054541356
+airbnb_6plus,combined,Robbery / holdup / abduction,239,696,27,24,10.053388090349076,0.38587094320486814
+airbnb_6plus,combined,Sexual offenses,239,696,33,29,10.053388090349076,0.47162004169483884
+airbnb_6plus,combined,Suspicious activity / person / vehicle,239,696,553,473,10.053388090349076,7.9032085774923
+airbnb_6plus,combined,Theft / vehicle theft,239,696,439,373,10.053388090349076,6.273975706182856
+airbnb_6plus,combined,Threats / harassment / stalking,239,696,62,52,10.053388090349076,0.8860740177296973
+airbnb_6plus,combined,Trespass / unwanted person,239,696,336,286,10.053388090349076,4.801949515438359
+airbnb_8plus,direct,Assaults / stabbings,144,144,13,13,10.053388090349076,0.8979836147421932
+airbnb_8plus,direct,Burglary,144,144,141,141,10.053388090349076,9.739668436819173
+airbnb_8plus,direct,Disturbance / nuisance,144,144,60,60,10.053388090349076,4.144539760348584
+airbnb_8plus,direct,Domestic disturbances,144,144,13,13,10.053388090349076,0.8979836147421932
+airbnb_8plus,direct,Fights / physical disturbances,144,144,1,1,10.053388090349076,0.0690756626724764
+airbnb_8plus,direct,Gunfire / shooting reports,144,144,30,30,10.053388090349076,2.072269880174292
+airbnb_8plus,direct,Noise / loud parties,144,144,196,196,10.053388090349076,13.538829883805375
+airbnb_8plus,direct,Property checks / alarms,144,144,31,31,10.053388090349076,2.1413455428467683
+airbnb_8plus,direct,Property damage / vandalism,144,144,34,34,10.053388090349076,2.3485725308641974
+airbnb_8plus,direct,Robbery / holdup / abduction,144,144,2,2,10.053388090349076,0.1381513253449528
+airbnb_8plus,direct,Sexual offenses,144,144,7,7,10.053388090349076,0.48352963870733484
+airbnb_8plus,direct,Suspicious activity / person / vehicle,144,144,151,151,10.053388090349076,10.430425063543938
+airbnb_8plus,direct,Theft / vehicle theft,144,144,110,110,10.053388090349076,7.598322893972403
+airbnb_8plus,direct,Threats / harassment / stalking,144,144,10,10,10.053388090349076,0.690756626724764
+airbnb_8plus,direct,Trespass / unwanted person,144,144,92,92,10.053388090349076,6.3549609658678285
+airbnb_8plus,neighbor_only,Assaults / stabbings,144,262,24,22,10.053388090349076,0.9111659931148032
+airbnb_8plus,neighbor_only,Burglary,144,262,299,267,10.053388090349076,11.351609664221924
+airbnb_8plus,neighbor_only,Disturbance / nuisance,144,262,129,126,10.053388090349076,4.897517212992067
+airbnb_8plus,neighbor_only,Domestic disturbances,144,262,63,63,10.053388090349076,2.391810731926358
+airbnb_8plus,neighbor_only,Fights / physical disturbances,144,262,5,5,10.053388090349076,0.189826248565584
+airbnb_8plus,neighbor_only,Gunfire / shooting reports,144,262,29,29,10.053388090349076,1.100992241680387
+airbnb_8plus,neighbor_only,Noise / loud parties,144,262,182,168,10.053388090349076,6.909675447787257
+airbnb_8plus,neighbor_only,Property checks / alarms,144,262,21,20,10.053388090349076,0.7972702439754528
+airbnb_8plus,neighbor_only,Property damage / vandalism,144,262,82,73,10.053388090349076,3.1131504764755773
+airbnb_8plus,neighbor_only,Robbery / holdup / abduction,144,262,5,5,10.053388090349076,0.189826248565584
+airbnb_8plus,neighbor_only,Sexual offenses,144,262,6,6,10.053388090349076,0.2277914982787008
+airbnb_8plus,neighbor_only,Suspicious activity / person / vehicle,144,262,204,196,10.053388090349076,7.744910941475827
+airbnb_8plus,neighbor_only,Theft / vehicle theft,144,262,163,157,10.053388090349076,6.188335703238038
+airbnb_8plus,neighbor_only,Threats / harassment / stalking,144,262,29,29,10.053388090349076,1.100992241680387
+airbnb_8plus,neighbor_only,Trespass / unwanted person,144,262,123,119,10.053388090349076,4.6697257147133655
+airbnb_8plus,combined,Assaults / stabbings,144,406,37,31,10.053388090349076,0.9064904697511188
+airbnb_8plus,combined,Burglary,144,406,440,384,10.053388090349076,10.779886667310604
+airbnb_8plus,combined,Disturbance / nuisance,144,406,189,179,10.053388090349076,4.630451318458418
+airbnb_8plus,combined,Domestic disturbances,144,406,76,73,10.053388090349076,1.8619804243536497
+airbnb_8plus,combined,Fights / physical disturbances,144,406,6,6,10.053388090349076,0.1469984545542355
+airbnb_8plus,combined,Gunfire / shooting reports,144,406,59,58,10.053388090349076,1.445484803116649
+airbnb_8plus,combined,Noise / loud parties,144,406,378,304,10.053388090349076,9.260902636916835
+airbnb_8plus,combined,Property checks / alarms,144,406,52,49,10.053388090349076,1.2739866061367078
+airbnb_8plus,combined,Property damage / vandalism,144,406,116,101,10.053388090349076,2.841970121381886
+airbnb_8plus,combined,Robbery / holdup / abduction,144,406,7,7,10.053388090349076,0.17149819697994143
+airbnb_8plus,combined,Sexual offenses,144,406,13,13,10.053388090349076,0.31849665153417694
+airbnb_8plus,combined,Suspicious activity / person / vehicle,144,406,355,325,10.053388090349076,8.6974085611256
+airbnb_8plus,combined,Theft / vehicle theft,144,406,273,254,10.053388090349076,6.688429682217715
+airbnb_8plus,combined,Threats / harassment / stalking,144,406,39,37,10.053388090349076,0.9554899546025307
+airbnb_8plus,combined,Trespass / unwanted person,144,406,215,197,10.053388090349076,5.267444621526772
+nonlicensed_homes,direct,Assaults / stabbings,2910,2910,292,292,10.053388090349076,0.9981077196055972
+nonlicensed_homes,direct,Burglary,2910,2910,3241,3241,10.053388090349076,11.07831205219774
+nonlicensed_homes,direct,Disturbance / nuisance,2910,2910,1602,1602,10.053388090349076,5.475919749343036
+nonlicensed_homes,direct,Domestic disturbances,2910,2910,838,838,10.053388090349076,2.864432428183186
+nonlicensed_homes,direct,Fights / physical disturbances,2910,2910,68,68,10.053388090349076,0.2324360442917144
+nonlicensed_homes,direct,Gunfire / shooting reports,2910,2910,572,572,10.053388090349076,1.9551973137479508
+nonlicensed_homes,direct,Noise / loud parties,2910,2910,1330,1330,10.053388090349076,4.546175572176179
+nonlicensed_homes,direct,Property checks / alarms,2910,2910,285,285,10.053388090349076,0.9741804797520383
+nonlicensed_homes,direct,Property damage / vandalism,2910,2910,912,912,10.053388090349076,3.1173775352065225
+nonlicensed_homes,direct,Robbery / holdup / abduction,2910,2910,102,102,10.053388090349076,0.34865406643757163
+nonlicensed_homes,direct,Sexual offenses,2910,2910,153,153,10.053388090349076,0.5229810996563574
+nonlicensed_homes,direct,Suspicious activity / person / vehicle,2910,2910,2656,2656,10.053388090349076,9.07867843586461
+nonlicensed_homes,direct,Theft / vehicle theft,2910,2910,2329,2329,10.053388090349076,7.960934516991218
+nonlicensed_homes,direct,Threats / harassment / stalking,2910,2910,461,461,10.053388090349076,1.5757796532129462
+nonlicensed_homes,direct,Trespass / unwanted person,2910,2910,1938,1938,10.053388090349076,6.62442726231386
+nonlicensed_homes,neighbor_only,Assaults / stabbings,2910,6065,508,280,10.053388090349076,0.8331447445699908
+nonlicensed_homes,neighbor_only,Burglary,2910,6065,5923,3344,10.053388090349076,9.714008508047353
+nonlicensed_homes,neighbor_only,Disturbance / nuisance,2910,6065,2772,1510,10.053388090349076,4.546215023519713
+nonlicensed_homes,neighbor_only,Domestic disturbances,2910,6065,1483,790,10.053388090349076,2.432192236608851
+nonlicensed_homes,neighbor_only,Fights / physical disturbances,2910,6065,89,56,10.053388090349076,0.14596433517072674
+nonlicensed_homes,neighbor_only,Gunfire / shooting reports,2910,6065,1048,597,10.053388090349076,1.7187710478530516
+nonlicensed_homes,neighbor_only,Noise / loud parties,2910,6065,2959,1541,10.053388090349076,4.8529041322492175
+nonlicensed_homes,neighbor_only,Property checks / alarms,2910,6065,557,303,10.053388090349076,0.9135071313493797
+nonlicensed_homes,neighbor_only,Property damage / vandalism,2910,6065,1620,912,10.053388090349076,2.656878909849183
+nonlicensed_homes,neighbor_only,Robbery / holdup / abduction,2910,6065,208,108,10.053388090349076,0.3411301316349568
+nonlicensed_homes,neighbor_only,Sexual offenses,2910,6065,263,149,10.053388090349076,0.4313328106730464
+nonlicensed_homes,neighbor_only,Suspicious activity / person / vehicle,2910,6065,4671,2623,10.053388090349076,7.660667523398478
+nonlicensed_homes,neighbor_only,Theft / vehicle theft,2910,6065,4353,2339,10.053388090349076,7.139132033687341
+nonlicensed_homes,neighbor_only,Threats / harassment / stalking,2910,6065,764,397,10.053388090349076,1.252997214274553
+nonlicensed_homes,neighbor_only,Trespass / unwanted person,2910,6065,3353,1849,10.053388090349076,5.499083323903895
+nonlicensed_homes,combined,Assaults / stabbings,2910,8975,800,342,10.053388090349076,0.8866313470606442
+nonlicensed_homes,combined,Burglary,2910,8975,9164,3761,10.053388090349076,10.156362080579678
+nonlicensed_homes,combined,Disturbance / nuisance,2910,8975,4374,1794,10.053388090349076,4.847656890054072
+nonlicensed_homes,combined,Domestic disturbances,2910,8975,2321,897,10.053388090349076,2.5723391956596937
+nonlicensed_homes,combined,Fights / physical disturbances,2910,8975,157,75,10.053388090349076,0.1740014018606514
+nonlicensed_homes,combined,Gunfire / shooting reports,2910,8975,1620,670,10.053388090349076,1.7954284777978045
+nonlicensed_homes,combined,Noise / loud parties,2910,8975,4289,1736,10.053388090349076,4.753452309428878
+nonlicensed_homes,combined,Property checks / alarms,2910,8975,842,349,10.053388090349076,0.9331794927813281
+nonlicensed_homes,combined,Property damage / vandalism,2910,8975,2532,1058,10.053388090349076,2.8061882134469385
+nonlicensed_homes,combined,Robbery / holdup / abduction,2910,8975,310,118,10.053388090349076,0.3435696469859996
+nonlicensed_homes,combined,Sexual offenses,2910,8975,416,172,10.053388090349076,0.461048300471535
+nonlicensed_homes,combined,Suspicious activity / person / vehicle,2910,8975,7327,3124,10.053388090349076,8.120434849891675
+nonlicensed_homes,combined,Theft / vehicle theft,2910,8975,6682,2705,10.053388090349076,7.405588326324031
+nonlicensed_homes,combined,Threats / harassment / stalking,2910,8975,1225,495,10.053388090349076,1.3576542501866113
+nonlicensed_homes,combined,Trespass / unwanted person,2910,8975,5291,2199,10.053388090349076,5.863958071622335
+nonlicensed_no_licensed_neighbor,direct,Assaults / stabbings,2182,2182,241,241,10.053388090349076,1.0986259383068842
+nonlicensed_no_licensed_neighbor,direct,Burglary,2182,2182,2446,2446,10.053388090349076,11.150369481737089
+nonlicensed_no_licensed_neighbor,direct,Disturbance / nuisance,2182,2182,1347,1347,10.053388090349076,6.140452858503622
+nonlicensed_no_licensed_neighbor,direct,Domestic disturbances,2182,2182,687,687,10.053388090349076,3.131767716252404
+nonlicensed_no_licensed_neighbor,direct,Fights / physical disturbances,2182,2182,60,60,10.053388090349076,0.2735168311137471
+nonlicensed_no_licensed_neighbor,direct,Gunfire / shooting reports,2182,2182,469,469,10.053388090349076,2.137989896539123
+nonlicensed_no_licensed_neighbor,direct,Noise / loud parties,2182,2182,1088,1088,10.053388090349076,4.959771870862614
+nonlicensed_no_licensed_neighbor,direct,Property checks / alarms,2182,2182,227,227,10.053388090349076,1.034805344380343
+nonlicensed_no_licensed_neighbor,direct,Property damage / vandalism,2182,2182,723,723,10.053388090349076,3.2958778149206522
+nonlicensed_no_licensed_neighbor,direct,Robbery / holdup / abduction,2182,2182,77,77,10.053388090349076,0.3510132665959754
+nonlicensed_no_licensed_neighbor,direct,Sexual offenses,2182,2182,120,120,10.053388090349076,0.5470336622274942
+nonlicensed_no_licensed_neighbor,direct,Suspicious activity / person / vehicle,2182,2182,2151,2151,10.053388090349076,9.805578395427833
+nonlicensed_no_licensed_neighbor,direct,Theft / vehicle theft,2182,2182,1885,1885,10.053388090349076,8.592987110823554
+nonlicensed_no_licensed_neighbor,direct,Threats / harassment / stalking,2182,2182,379,379,10.053388090349076,1.7277146498685023
+nonlicensed_no_licensed_neighbor,direct,Trespass / unwanted person,2182,2182,1636,1636,10.053388090349076,7.457892261701504
+nonlicensed_no_licensed_neighbor,neighbor_only,Assaults / stabbings,2182,4323,375,205,10.053388090349076,0.8628465843890182
+nonlicensed_no_licensed_neighbor,neighbor_only,Burglary,2182,4323,4256,2481,10.053388090349076,9.792733501759097
+nonlicensed_no_licensed_neighbor,neighbor_only,Disturbance / nuisance,2182,4323,2150,1135,10.053388090349076,4.946987083830371
+nonlicensed_no_licensed_neighbor,neighbor_only,Domestic disturbances,2182,4323,1195,631,10.053388090349076,2.7496044489196714
+nonlicensed_no_licensed_neighbor,neighbor_only,Fights / physical disturbances,2182,4323,70,42,10.053388090349076,0.16106469575261673
+nonlicensed_no_licensed_neighbor,neighbor_only,Gunfire / shooting reports,2182,4323,770,446,10.053388090349076,1.771711653278784
+nonlicensed_no_licensed_neighbor,neighbor_only,Noise / loud parties,2182,4323,1956,1018,10.053388090349076,4.500607784173119
+nonlicensed_no_licensed_neighbor,neighbor_only,Property checks / alarms,2182,4323,399,212,10.053388090349076,0.9180687657899154
+nonlicensed_no_licensed_neighbor,neighbor_only,Property damage / vandalism,2182,4323,1162,627,10.053388090349076,2.6736739494934376
+nonlicensed_no_licensed_neighbor,neighbor_only,Robbery / holdup / abduction,2182,4323,154,83,10.053388090349076,0.3543423306557568
+nonlicensed_no_licensed_neighbor,neighbor_only,Sexual offenses,2182,4323,208,114,10.053388090349076,0.47859223880777546
+nonlicensed_no_licensed_neighbor,neighbor_only,Suspicious activity / person / vehicle,2182,4323,3397,1906,10.053388090349076,7.816239592451986
+nonlicensed_no_licensed_neighbor,neighbor_only,Theft / vehicle theft,2182,4323,3253,1749,10.053388090349076,7.484906504046602
+nonlicensed_no_licensed_neighbor,neighbor_only,Threats / harassment / stalking,2182,4323,620,313,10.053388090349076,1.4265730195231767
+nonlicensed_no_licensed_neighbor,neighbor_only,Trespass / unwanted person,2182,4323,2641,1460,10.053388090349076,6.076740878323726
+nonlicensed_no_licensed_neighbor,combined,Assaults / stabbings,2182,6505,616,269,10.053388090349076,0.9419350625210371
+nonlicensed_no_licensed_neighbor,combined,Burglary,2182,6505,6702,2822,10.053388090349076,10.248131150999985
+nonlicensed_no_licensed_neighbor,combined,Disturbance / nuisance,2182,6505,3497,1447,10.053388090349076,5.347316418240369
+nonlicensed_no_licensed_neighbor,combined,Domestic disturbances,2182,6505,1882,728,10.053388090349076,2.877795109845117
+nonlicensed_no_licensed_neighbor,combined,Fights / physical disturbances,2182,6505,130,63,10.053388090349076,0.1987849969606085
+nonlicensed_no_licensed_neighbor,combined,Gunfire / shooting reports,2182,6505,1239,515,10.053388090349076,1.8945739325707225
+nonlicensed_no_licensed_neighbor,combined,Noise / loud parties,2182,6505,3044,1192,10.053388090349076,4.65462715960071
+nonlicensed_no_licensed_neighbor,combined,Property checks / alarms,2182,6505,626,247,10.053388090349076,0.9572262161333916
+nonlicensed_no_licensed_neighbor,combined,Property damage / vandalism,2182,6505,1885,791,10.053388090349076,2.8823824559288234
+nonlicensed_no_licensed_neighbor,combined,Robbery / holdup / abduction,2182,6505,231,96,10.053388090349076,0.35322564844538895
+nonlicensed_no_licensed_neighbor,combined,Sexual offenses,2182,6505,328,141,10.053388090349076,0.5015498384852276
+nonlicensed_no_licensed_neighbor,combined,Suspicious activity / person / vehicle,2182,6505,5548,2369,10.053388090349076,8.483532024134275
+nonlicensed_no_licensed_neighbor,combined,Theft / vehicle theft,2182,6505,5138,2086,10.053388090349076,7.856594726027742
+nonlicensed_no_licensed_neighbor,combined,Threats / harassment / stalking,2182,6505,999,412,10.053388090349076,1.5275862458742144
+nonlicensed_no_licensed_neighbor,combined,Trespass / unwanted person,2182,6505,4277,1776,10.053388090349076,6.540026400004019

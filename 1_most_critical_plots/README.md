@@ -1,0 +1,53 @@
+# Most critical plots
+
+Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 5 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.
+
+To refresh them after a rebuild, run `python -m processing.critical_plots` from the study root.
+
+## Party house calls vs similar homes
+
+The controlled comparison. Airbnbs against non-rental homes of the same size, type and area. At 8+ guests, noise calls are 2.9 times as high and party-house calls 2.3 times; other calls are about the same.
+
+![1_party_house_calls_vs_similar_homes](1_party_house_calls_vs_similar_homes.png)
+
+Source: [selected_plots_2016_2026/size_matched_comparison/airbnb_vs_similar_homes.png](../selected_plots_2016_2026/size_matched_comparison/airbnb_vs_similar_homes.png)
+
+## Party house calls by guest capacity
+
+Noise, disturbance and fight calls by guest capacity. The dashed line is homes without a rental license. Not adjusted for home size. The jump at 13 to 14 guests rests mainly on two properties. Parking covers only January 1 to September 20, 2024.
+
+![2_party_house_calls_by_guest_capacity](2_party_house_calls_by_guest_capacity.png)
+
+Source: [selected_plots_2016_2026/party_house_calls/party_house_calls_direct.png](../selected_plots_2016_2026/party_house_calls/party_house_calls_direct.png)
+
+## Noise calls by guest capacity
+
+Noise and loud-party calls only, by advertised guests. The same two properties drive the jump at 13 to 14.
+
+![3_noise_calls_by_guest_capacity](3_noise_calls_by_guest_capacity.png)
+
+Source: [selected_plots_2016_2026/capacity_by_occupancy/noise_loud_party_direct_advertised_airbnb_matched.png](../selected_plots_2016_2026/capacity_by_occupancy/noise_loud_party_direct_advertised_airbnb_matched.png)
+
+## Amenity words and calls
+
+Listing words and noise calls at the property, adjusted for guest capacity, license count and permit type. Only outdoor space (2.4 times) stays clear after correcting for testing many words.
+
+![4_amenity_words_and_calls](4_amenity_words_and_calls.png)
+
+Source: [selected_plots_2016_2026/word_call_associations/direct_all.png](../selected_plots_2016_2026/word_call_associations/direct_all.png)
+
+## Party and event language
+
+Listings that market events, ban parties or say neither. Event listings do not show more calls; they show fewer noise calls, but that rests on 32 rentals and 19 calls. Party bans look about the same as saying neither.
+
+![5_party_and_event_language](5_party_and_event_language.png)
+
+Source: [selected_plots_2016_2026/party_language/party_language_adjusted_direct.png](../selected_plots_2016_2026/party_language/party_language_adjusted_direct.png)
+
+## Predicting stvrs from calls
+
+How well police calls alone pick out short-term rentals. Better than chance, but most flagged homes are not STVRs.
+
+![6_predicting_stvrs_from_calls](6_predicting_stvrs_from_calls.png)
+
+Source: [stvr_call_predictor/prediction_results.png](../stvr_call_predictor/prediction_results.png)

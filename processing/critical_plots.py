@@ -1,0 +1,33 @@
+"""Copy the most important plots into 1_most_critical_plots/. Run after any plot is rebuilt: python -m processing.critical_plots"""
+from pathlib import Path
+import shutil
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / '1_most_critical_plots'
+S = 'selected_plots_2016_2026/'
+PLOTS = [
+    ('1_party_house_calls_vs_similar_homes', S + 'size_matched_comparison/airbnb_vs_similar_homes.png',
+     'The controlled comparison. Airbnbs against non-rental homes of the same size, type and area. At 8+ guests, noise calls are 2.9 times as high and party-house calls 2.3 times; other calls are about the same.'),
+    ('2_party_house_calls_by_guest_capacity', S + 'party_house_calls/party_house_calls_direct.png',
+     'Noise, disturbance and fight calls by guest capacity. The dashed line is homes without a rental license. Not adjusted for home size. The jump at 13 to 14 guests rests mainly on two properties. Parking covers only January 1 to September 20, 2024.'),
+    ('3_noise_calls_by_guest_capacity', S + 'capacity_by_occupancy/noise_loud_party_direct_advertised_airbnb_matched.png',
+     'Noise and loud-party calls only, by advertised guests. The same two properties drive the jump at 13 to 14.'),
+    ('4_amenity_words_and_calls', S + 'word_call_associations/direct_all.png',
+     'Listing words and noise calls at the property, adjusted for guest capacity, license count and permit type. Only outdoor space (2.4 times) stays clear after correcting for testing many words.'),
+    ('5_party_and_event_language', S + 'party_language/party_language_adjusted_direct.png',
+     'Listings that market events, ban parties or say neither. Event listings do not show more calls; they show fewer noise calls, but that rests on 32 rentals and 19 calls. Party bans look about the same as saying neither.'),
+    ('6_predicting_stvrs_from_calls', 'stvr_call_predictor/prediction_results.png',
+     'How well police calls alone pick out short-term rentals. Better than chance, but most flagged homes are not STVRs.'),
+]
+
+
+def run():
+    OUT.mkdir(exist_ok=True)
+    text = ['# Most critical plots', '', 'Copies of the key plots, using citizen calls from September 27, 2016 to October 16, 2026 unless noted. Plots 1 to 5 leave out homes that share an address with other parcels (mostly condos), because calls cannot be tied to one unit. All show associations, not proof of cause.', '',
+            'To refresh them after a rebuild, run `python -m processing.critical_plots` from the study root.', '']
+    for name, source, note in PLOTS:
+        shutil.copyfile(ROOT / source, OUT / f'{name}.png')
+        text += [f'## {name[2:].replace("_", " ").capitalize()}', '', note, '', f'![{name}]({name}.png)', '', f'Source: [{source}](../{source})', '']
+    (OUT / 'README.md').write_text('\n'.join(text), encoding='utf-8')
+
+
+if __name__ == '__main__': run()

@@ -10,7 +10,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 ROOT=Path(__file__).resolve().parents[2];OUT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
-from processing.extended_period import load
+from processing.extended_period import load,MEASURABLE
 norm=lambda v:str(v).replace(' ','')
 THRESHOLD=.8
 GROUPS=[('welcomes','Markets events / gatherings','#c2410c'),('neutral','Says neither','#94a3b8'),('prohibits','Bans parties / limits noise','#1d6fb8')]
@@ -37,13 +37,13 @@ parcel=scores.groupby('pin').agg(welcome=('party_signal','max'),restrict=('prohi
 audit=pd.read_csv(ROOT/'adjusted_association_plots/property_feature_call_audit.csv',dtype={'pin':str});audit['pin']=audit.pin.map(norm)
 clusters=pd.read_csv(ROOT/'amenity_votes/validation_groups.csv',dtype={'pin':str});audit['cluster']=audit.pin.map(dict(zip(clusters.pin.map(norm),clusters.validation_group)))
 frame=audit[['pin','address','permit_type','license_count','advertised_guests','cluster']].merge(parcel,left_on='pin',right_index=True,how='inner')
-frame=frame[frame.advertised_guests.gt(0)].copy()
+frame=frame[frame.advertised_guests.gt(0)&frame.pin.isin(pd.read_csv(MEASURABLE,dtype=str).pin)].copy()
 # A parcel with both kinds of text (often different units) counts as welcoming.
 frame['group']=np.where(frame.welcome.ge(THRESHOLD),'welcomes',np.where(frame.restrict.astype(bool),'prohibits','neutral'))
 
 rates=[];models=[]
 for window,start,end in WINDOWS:
-    x=load(start,end);years=x['summary']['exposure_years']
+    x=load(start,end,measurable_only=True);years=x['summary']['exposure_years']
     parcels={norm(f['properties']['pin']):f['properties'] for f in x['parcels']['features']}
     home=[p for p,v in parcels.items() if not v['licensed'] and p not in parcel.index]
     near={p:[p]+[norm(z) for z in parcels[p]['neighbor_pins'] if norm(z) in parcels] for p in parcels}

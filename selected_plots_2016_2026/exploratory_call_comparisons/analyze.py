@@ -9,7 +9,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 ROOT=Path(__file__).resolve().parents[2]; OUT=Path(__file__).resolve().parent
-sys.path.insert(0,str(ROOT));from processing.extended_period import load;x=load(); years=x['summary']['exposure_years']
+sys.path.insert(0,str(ROOT));from processing.extended_period import load;x=load(measurable_only=True); years=x['summary']['exposure_years']
 norm=lambda v:str(v).replace(' ','')
 parcels={norm(f['properties']['pin']):f['properties'] for f in x['parcels']['features']}
 calls=[c for c in x['calls'] if str(c['initiation']).casefold()=='cit initiated' and norm(c['pin']) in parcels]

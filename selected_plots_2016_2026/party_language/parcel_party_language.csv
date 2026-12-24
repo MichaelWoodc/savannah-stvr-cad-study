@@ -1,70 +1,14 @@
 pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict,listings,group
-2000309019,212 W BAY ST,non_owner,1,6.0,0,0.0,True,1,prohibits
-2000309020,212 W BAY ST,non_owner,1,6.0,0,0.0,False,1,neutral
-2000309027,208 W BAY ST,non_owner,1,4.0,0,0.0,False,1,neutral
-2000309028,208 W BAY ST,non_owner,1,6.0,0,0.0,False,1,neutral
 2000309030,208 W LOWER FACTORS WALK,non_owner,1,4.0,0,0.0,False,1,neutral
-2000410013,42 E BAY ST #5,non_owner,1,4.0,5,0.0,False,1,neutral
 2000410028,20 E UPPER FACTORS WALK,non_owner,1,4.0,6,0.0,False,1,neutral
-2000410029,22 E BAY ST ##A,non_owner,1,4.0,6,0.0,False,1,neutral
-2000410030,22 E BAY ST ##B,non_owner,1,4.0,6,0.0,False,1,neutral
-2000410031,24 E BAY ST ##A,non_owner,1,3.0,6,0.0,False,1,neutral
-2000410032,24 E BAY ST ##B,non_owner,1,4.0,6,0.0,False,1,neutral
 2000411011,228 E BAY ST #5,non_owner,1,4.0,11,0.0,False,1,neutral
-2000413039,165 W BAY ST #204W,non_owner,1,4.0,12,0.0,True,1,prohibits
-2000413043,165 W BAY ST #302W,non_owner,1,4.0,12,0.0,False,1,neutral
-2000413044,165 W BAY ST #303W,non_owner,1,4.0,12,0.0,True,1,prohibits
-2000413048,165 W BAY ST #401W,non_owner,1,4.0,12,0.0,False,1,neutral
-2000413049,165 W BAY ST #402W,non_owner,1,4.0,12,0.0,False,1,neutral
-2000413056,165 W BAY ST #602W,non_owner,1,4.0,12,0.0,False,1,neutral
 2000418005,324 E BRYAN ST,non_owner,1,4.0,18,0.0,False,1,neutral
-2000418011,7 HABERSHAM ST #1,non_owner,1,4.0,19,0.0,False,1,neutral
-2000418013,7 HABERSHAM ST #3,non_owner,1,4.0,19,0.0,False,1,neutral
 2000419001,425 E BAY ST,non_owner,2,10.0,21,0.0,False,1,neutral
-2000436317,104 W BROUGHTON ST #A,non_owner,1,4.0,22,0.0,True,1,prohibits
-2000436318,104 W BROUGHTON ST #B,non_owner,1,4.0,22,0.0,False,1,neutral
-2000436319,104 W BROUGHTON ST #C,non_owner,1,6.0,24,0.0,False,1,neutral
-2000436324,37 WHITAKER ST #B,non_owner,1,4.0,25,0.0,True,1,prohibits
 2000441010,321 E CONGRESS ST,non_owner,1,4.0,26,0.0,False,1,neutral
 2000442001,421 E CONGRESS ST,non_owner,2,10.0,27,0.0,False,3,neutral
 2000442006,34 HABERSHAM ST,non_owner,2,8.0,28,0.0,False,3,neutral
 2000442009,417 E CONGRESS ST,non_owner,1,4.0,27,0.0,False,1,neutral
-2000443016,110 BARNARD ST #210,non_owner,1,4.0,30,0.0,False,1,neutral
-2000443017,110 BARNARD ST #211,non_owner,1,4.0,30,0.0,False,1,neutral
-2000443019,110 BARNARD ST #213,non_owner,1,10.0,30,0.0,False,1,neutral
-2000443022,110 BARNARD ST #311,non_owner,1,6.0,30,0.0,False,1,neutral
-2000443023,110 BARNARD ST #312,non_owner,1,4.0,30,0.0,False,1,neutral
-2000443025,110 BARNARD ST #410,non_owner,1,4.0,30,0.0,False,1,neutral
-2000443026,110 BARNARD ST #411,non_owner,1,4.0,30,0.0,True,1,prohibits
-2000443028,110 BARNARD ST #413,non_owner,1,4.0,30,0.0,True,1,prohibits
-2000443029,110 BARNARD ST #501,non_owner,1,4.0,30,0.0,False,1,neutral
-2000443035,105 WHITAKER ST #202,non_owner,1,4.0,39,0.0,False,1,neutral
-2000443036,105 WHITAKER ST #203,non_owner,1,4.0,40,0.0,False,1,neutral
-2000443037,105 WHITAKER ST #204,non_owner,1,4.0,40,0.0,True,1,prohibits
-2000443038,105 WHITAKER ST #301,non_owner,1,4.0,39,0.0,False,1,neutral
-2000443041,105 WHITAKER ST #304,non_owner,1,4.0,40,0.0,False,1,neutral
-2000447001D,216 E STATE ST #1D,non_owner,1,4.0,44,0.0,False,1,neutral
-2000447003C,216 E STATE ST #3C,non_owner,1,4.0,44,0.0,False,1,neutral
-2000447003D,216 E STATE ST #3D,non_owner,1,4.0,44,0.0,False,1,neutral
 2000447008,224 E STATE ST,non_owner,1,6.0,44,0.0,False,1,neutral
-2000447010,210 E STATE ST #2,non_owner,1,2.0,49,0.0,True,1,prohibits
-2000447016,210 E STATE ST #8,non_owner,1,4.0,49,0.0,False,1,neutral
-2000447017,210 E STATE ST #9,non_owner,1,2.0,49,0.0,False,1,neutral
-2000447019,210 E STATE ST #10,non_owner,1,2.0,49,0.0,False,1,neutral
-2000447022,210 E STATE ST #12,non_owner,1,4.0,53,0.0,False,1,neutral
-2000447025,210 E STATE ST #16,non_owner,1,2.0,49,0.0,True,1,prohibits
-2000447028,210 E STATE ST #19,non_owner,1,2.0,49,0.0,False,1,neutral
-2000447035,210 E STATE ST #26,non_owner,1,2.0,49,0.0,False,1,neutral
-2000447039,210 E STATE ST #30,non_owner,1,4.0,44,0.0,False,1,neutral
-2000447040,210 E STATE ST #31,non_owner,1,2.0,49,0.0,False,1,neutral
-2000447041,210 E STATE ST #32,non_owner,1,2.0,49,0.0,False,1,neutral
-2000447042,210 E STATE ST #33,non_owner,1,2.0,49,0.0,False,1,neutral
-2000447044,210 E STATE ST #35,non_owner,1,2.0,49,0.0,False,1,neutral
-2000447048,111 LINCOLN ST #111-1A,non_owner,1,6.0,44,0.0,False,1,neutral
-2000447049,111 LINCOLN ST #111-1B,non_owner,1,4.0,44,0.0,False,1,neutral
-2000447050,111 LINCOLN ST #111-2A,non_owner,1,4.0,44,0.9847983717918396,False,1,welcomes
-2000447054,117 LINCOLN ST #117-4A,non_owner,1,4.0,44,0.0,False,1,neutral
-2000447056,117 LINCOLN ST #117-5A,non_owner,1,4.0,44,0.0036076083779335,False,1,neutral
 2000447061,222 E STATE ST,non_owner,1,6.0,44,0.0,False,1,neutral
 2000449002,424 E STATE ST,owner,1,2.0,68,0.0,False,1,neutral
 2000449011,422 E STATE ST,non_owner,2,3.0,68,0.0,False,1,neutral
@@ -95,7 +39,6 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2000517019,534 E STATE ST,non_owner,1,6.0,92,0.0,False,1,neutral
 2000523001,424 E PRESIDENT ST,non_owner,2,10.0,95,0.0,False,3,neutral
 2000524005,504 E PRESIDENT ST,non_owner,1,4.0,96,0.0,False,1,neutral
-2000526006,125 E BROAD ST #1B,non_owner,1,4.0,97,0.0,False,1,neutral
 2000528003,131 HOUSTON ST,non_owner,1,4.0,98,0.0,False,1,neutral
 2000528008,508 E YORK ST,non_owner,1,3.0,98,0.0,False,1,neutral
 2000530005D,514 E OGLETHORPE AVE,non_owner,1,8.0,100,0.0003215763426851,False,1,neutral
@@ -172,31 +115,13 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2001507005,124 E OGLETHORPE AVE,owner,1,4.0,171,0.0,False,1,neutral
 2001507007,116 E OGLETHORPE AVE,non_owner,3,8.0,171,0.0,False,2,neutral
 2001509009,16 W OGLETHORPE AVE,non_owner,2,2.0,174,0.0,False,1,neutral
-2001509012G,1 W YORK ST #G,non_owner,1,4.0,175,0.0,False,1,neutral
-2001512003,105 W OGLETHORPE AVE #201,non_owner,1,3.0,177,0.0,False,1,neutral
-2001512003B,105 W OGLETHORPE AVE #203,non_owner,1,6.0,177,0.0,False,1,neutral
-2001512003K,105 W OGLETHORPE AVE #402,non_owner,1,4.0,177,0.0,False,1,neutral
-2001512003Q,105 W OGLETHORPE AVE #3,non_owner,1,6.0,177,0.0,False,1,neutral
-2001515003A,217 ABERCORN ST #A-3,non_owner,1,4.0,181,0.0,False,1,neutral
 2001517027,408 E MCDONOUGH ST,non_owner,1,6.0,182,0.0,False,1,neutral
 2001518010,234 HABERSHAM ST,non_owner,1,8.0,183,0.0,False,1,neutral
 2001518018,422 E LIBERTY ST,non_owner,2,6.0,184,0.0,False,2,neutral
 2001519003,208 E LIBERTY ST,owner,2,4.0,185,0.0,True,2,prohibits
-2001519017B,312 E LIBERTY ST #G,non_owner,1,4.0,186,0.0,False,1,neutral
-2001519017D,312 E LIBERTY ST #A,non_owner,1,4.0,186,0.0,False,1,neutral
-2001519017E,312 E LIBERTY ST #H,non_owner,1,6.0,186,0.0,False,1,neutral
-2001519017H,312 E LIBERTY ST #D,non_owner,1,4.0,186,0.0,False,1,neutral
 2001527004,113 W PERRY ST,non_owner,4,3.0,190,0.0,True,2,prohibits
 2001527016,119 W PERRY ST,non_owner,1,4.0,191,0.0,False,1,neutral
-2001527022,116 W LIBERTY ST,non_owner,1,4.0,192,0.0,False,1,neutral
-2001527023,116 W LIBERTY ST,non_owner,1,4.0,192,0.0,False,1,neutral
-2001527024,116 W LIBERTY ST,non_owner,1,6.0,192,0.0,False,1,neutral
-2001527025,116 W LIBERTY ST,non_owner,1,4.0,192,0.0,False,1,neutral
 2001530004,235 ABERCORN ST,non_owner,3,5.0,196,0.0,True,3,prohibits
-2001530015,102 E LIBERTY ST #403,non_owner,1,4.0,197,0.0,False,1,neutral
-2001530043,102 E LIBERTY ST #606,non_owner,1,4.0,198,0.0,False,1,neutral
-2001530047,102 E LIBERTY ST #502,non_owner,1,4.0,197,0.0,False,1,neutral
-2001530049,102 E LIBERTY ST #504,non_owner,1,4.0,197,0.0,False,1,neutral
 2001533004,127 E LIBERTY ST,non_owner,2,4.0,201,0.0,False,2,neutral
 2001533010C,110 E HARRIS ST,owner,1,8.0,202,0.0,False,1,neutral
 2001535006,12 W HARRIS ST,non_owner,3,16.0,203,0.9852744340896606,False,5,welcomes
@@ -204,47 +129,12 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2001541001,326 BULL ST,non_owner,2,4.0,205,0.0,False,1,neutral
 2001545009,106 W JONES ST,non_owner,1,3.0,206,0.0,False,1,neutral
 2001545015,122 W JONES ST,non_owner,9,4.0,207,0.0,False,4,neutral
-2001545022,339 WHITAKER ST #1,non_owner,1,4.0,208,0.0,False,1,neutral
-2001545023,339 WHITAKER ST #2,non_owner,1,4.0,208,0.0,True,1,prohibits
-2001545026,339 WHITAKER ST #5,non_owner,1,4.0,208,0.0,True,1,prohibits
 2001545028,103 W CHARLTON LN,non_owner,1,4.0,206,0.0,False,1,neutral
 2001545030,101 W CHARLTON LN,non_owner,1,2.0,206,0.0,True,1,prohibits
-2001545031,104 W JONES ST,owner,1,6.0,206,0.0,False,1,neutral
-2001545033,104 W JONES ST,non_owner,1,2.0,206,0.0,False,1,neutral
-2001545036,120 W JONES ST,non_owner,1,4.0,207,0.0,False,1,neutral
-2001545039,120 W JONES ST,non_owner,1,2.0,207,0.0,False,1,neutral
 2001546009,19 W CHARLTON ST,owner,1,2.0,217,0.0,False,1,neutral
-2001614200,202 W BROUGHTON ST,non_owner,1,4.0,218,0.0,False,1,neutral
-2001614203,202 W BROUGHTON ST,non_owner,1,4.0,218,0.0,False,1,neutral
-2001614300,202 W BROUGHTON ST,non_owner,1,4.0,218,0.0,False,1,neutral
-2001614302,202 W BROUGHTON ST,non_owner,1,4.0,218,0.0,False,1,neutral
-2001614303,202 W BROUGHTON ST,non_owner,1,4.0,218,0.0,False,1,neutral
-2001615017,310 W BROUGHTON ST #2002,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615018,310 W BROUGHTON ST #2003,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615019,310 W BROUGHTON ST #2004,non_owner,1,5.0,223,0.0,True,1,prohibits
-2001615022,310 W BROUGHTON ST #2007,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615024,310 W BROUGHTON ST #2009,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615025,310 W BROUGHTON ST #2010,non_owner,1,4.0,223,0.0,True,1,prohibits
-2001615028,310 W BROUGHTON ST #2013,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615030,310 W BROUGHTON ST #3000,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615032,310 W BROUGHTON ST #3002,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615034,310 W BROUGHTON ST #3004,non_owner,1,5.0,223,0.0,False,1,neutral
-2001615039,310 W BROUGHTON ST #3009,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615040,310 W BROUGHTON ST #3010,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615042,310 W BROUGHTON ST #3012,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615044,310 W BROUGHTON ST #3014,non_owner,1,8.0,223,0.0,False,1,neutral
-2001615045,310 W BROUGHTON ST #3015A,non_owner,1,4.0,223,0.0,False,1,neutral
-2001615046,310 W BROUGHTON ST #3015B,non_owner,1,4.0,223,0.0,False,1,neutral
-2001625015,227 W BROUGHTON ST #4,non_owner,1,4.0,239,0.0,False,1,neutral
 2001636003,311 W YORK ST,non_owner,2,10.0,240,0.0,False,1,neutral
 2003116010,212 W HARRIS ST,owner,1,6.0,241,0.0,False,1,neutral
-2003116015,201 W LIBERTY ST,non_owner,1,2.0,242,0.0,False,1,neutral
-2003116017,201 W LIBERTY ST,non_owner,1,2.0,242,0.0,False,1,neutral
-2003116018,201 W LIBERTY ST,non_owner,1,2.0,242,0.0,False,1,neutral
-2003116019,201 W LIBERTY ST,non_owner,1,2.0,242,0.0,False,1,neutral
 2003116021,209 W LIBERTY LN,non_owner,1,4.0,241,0.0,False,1,neutral
-2003116022,210 W HARRIS ST,non_owner,1,5.0,241,0.0,False,1,neutral
-2003116023,210 W HARRIS ST,non_owner,1,4.0,241,0.0,False,1,neutral
 2003121003,331 TATTNALL ST,non_owner,2,6.0,249,0.0,False,1,neutral
 2003121005,224 W CHARLTON ST,non_owner,1,5.0,249,0.0,False,1,neutral
 2003127003,349 TATTNALL ST,non_owner,1,4.0,251,0.0,False,1,neutral
@@ -256,18 +146,11 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2003128005,214 W JONES ST,non_owner,1,8.0,256,0.0,False,1,neutral
 2003128007,218 W JONES ST,non_owner,1,10.0,256,0.0,False,1,neutral
 2003128008,215 W CHARLTON ST,non_owner,1,8.0,259,0.0,False,1,neutral
-2003138001,401 TATTNALL ST,non_owner,1,6.0,260,0.0,False,1,neutral
 2003201002,301 E HARRIS ST,non_owner,1,8.0,261,0.0,False,1,neutral
 2003206006,16 E JONES ST,non_owner,2,3.0,262,0.0,False,1,neutral
 2003207009,112 E JONES ST,non_owner,1,12.0,263,0.0,False,1,neutral
 2003208004,217 E CHARLTON ST,non_owner,3,4.0,264,0.0,False,4,neutral
 2003208008,340 ABERCORN ST,non_owner,3,16.0,265,0.0,False,4,neutral
-2003208019,208 E JONES ST,non_owner,1,4.0,266,0.0,False,1,neutral
-2003208020,208 E JONES ST,non_owner,1,4.0,266,0.0,False,1,neutral
-2003208021,208 E JONES ST,non_owner,1,5.0,266,0.0,False,1,neutral
-2003208022,208 E JONES ST,non_owner,1,6.0,266,0.0,False,1,neutral
-2003208023,208 E JONES ST,non_owner,1,4.0,266,0.0,False,1,neutral
-2003208025,208 E JONES ST,non_owner,1,2.0,266,0.0,False,1,neutral
 2003208031,211 E CHARLTON LN,non_owner,1,4.0,272,0.0,False,1,neutral
 2003210013,416 E JONES ST,non_owner,1,4.0,273,0.0,False,1,neutral
 2003210014,410 E JONES ST,non_owner,2,11.0,274,0.0,False,1,neutral
@@ -303,10 +186,7 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2003242020,116 W GASTON ST,owner,1,3.0,304,0.0,True,1,prohibits
 2003242021,118 W GASTON ST,non_owner,2,4.0,304,0.0,False,2,neutral
 2003242025,124 W GASTON ST,owner,1,4.0,304,0.0,False,1,neutral
-2003242026,101 W GORDON ST #A,non_owner,1,4.0,302,0.0,False,1,neutral
-2003242028,103 W GORDON ST #A,non_owner,1,5.0,302,0.0,False,1,neutral
 2003242030,443 WHITAKER ST,non_owner,1,2.0,302,0.0,False,1,neutral
-2003242032,W GORDON ST,non_owner,1,4.0,302,0.0,False,1,neutral
 2003243005,9 W GORDON ST,non_owner,2,2.0,311,0.0,True,1,prohibits
 2003243009,24 W GASTON ST,non_owner,2,4.0,312,0.0,False,2,neutral
 2003244002,3 E GORDON ST,owner,1,4.0,313,0.0,False,1,neutral
@@ -331,16 +211,6 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2003255004,507 BARNARD ST,non_owner,3,4.0,334,0.0,False,2,neutral
 2003255022,215 W GASTON ST,non_owner,1,6.0,335,0.0,False,1,neutral
 2003258002,603 WHITAKER ST,non_owner,4,4.0,336,0.0,False,1,neutral
-2003260009,101 E GASTON ST #2B,non_owner,1,4.0,340,0.0,False,1,neutral
-2003260010,101 E GASTON ST #3A,non_owner,1,6.0,340,0.0,False,1,neutral
-2003260013,101 E GASTON ST #4B,non_owner,1,4.0,340,0.0,False,1,neutral
-2003260016,101 E GASTON ST #6A,non_owner,1,6.0,340,0.0,False,1,neutral
-2003260019,101 E GASTON ST #7B,non_owner,1,4.0,340,0.0,False,1,neutral
-2003260023,101 E GASTON ST #9B,non_owner,1,4.0,340,0.0,False,2,neutral
-2003260027,101 E GASTON ST #11B,non_owner,1,4.0,340,0.0,False,1,neutral
-2003260029,101 E GASTON ST #12B,non_owner,1,4.0,340,0.0,False,1,neutral
-2003260030,101 E GASTON ST #14A,non_owner,1,6.0,340,0.0,False,1,neutral
-2003260031,101 E GASTON ST #14B,non_owner,1,4.0,340,0.0,False,1,neutral
 2003261003,705 WHITAKER ST,non_owner,6,14.0,347,0.9975605010986328,True,3,welcomes
 2003262022,121 W HALL ST,owner,4,2.0,348,0.0,False,1,neutral
 2003301001,503 E JONES ST,non_owner,2,6.0,349,0.0,False,1,neutral
@@ -381,10 +251,6 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2004306043,527 E GWINNETT ST,non_owner,1,4.0,385,0.0,False,1,neutral
 2004306044,529 E GWINNETT ST,non_owner,1,4.0,385,0.0,False,1,neutral
 2004306045,524 E GWINNETT LN,owner,1,2.0,387,0.0,False,1,neutral
-2004306057,522 E BOLTON ST,non_owner,1,4.0,388,0.0,True,1,prohibits
-2004306058,522 E BOLTON ST,non_owner,1,4.0,388,0.0,False,1,neutral
-2004306059,522 E BOLTON ST,non_owner,1,4.0,388,0.0,False,1,neutral
-2004306060,522 E BOLTON ST,non_owner,1,4.0,388,0.0,True,1,prohibits
 2004306065,535 E GWINNETT ST,owner,1,6.0,392,0.0,False,1,neutral
 2004311014,506 E WALDBURG ST,non_owner,2,6.0,393,0.0,False,2,neutral
 2004311015,502 E WALDBURG ST,non_owner,2,6.0,393,0.0,False,2,neutral
@@ -423,7 +289,6 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2004413013,113 E GWINNETT ST,non_owner,3,5.0,429,0.0,False,3,neutral
 2004413014,115 E GWINNETT ST,owner,2,12.0,429,0.0,True,3,prohibits
 2004413015,819 ABERCORN ST,non_owner,1,10.0,429,0.9972639083862304,False,2,welcomes
-2004413034,812 DRAYTON ST,non_owner,1,6.0,433,0.0,True,1,prohibits
 2004413035,814 DRAYTON ST,non_owner,1,8.0,433,0.0,False,2,neutral
 2004414001,223 E GWINNETT ST,non_owner,2,14.0,435,0.0,False,1,neutral
 2004414008,203 E GWINNETT ST,non_owner,4,4.0,436,0.0,True,1,prohibits
@@ -437,7 +302,6 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2004420006,116 E WALDBURG ST,non_owner,2,8.0,444,0.0,False,1,neutral
 2004421010,212 E WALDBURG ST,non_owner,5,6.0,445,0.0,True,5,prohibits
 2004421020,913 LINCOLN ST,owner,3,8.0,446,0.0,True,4,prohibits
-2004421045,220 E WALDBURG ST,non_owner,1,6.0,446,0.699140727519989,False,1,neutral
 2004421047,918 ABERCORN ST,non_owner,2,12.0,445,0.9382714033126832,False,3,welcomes
 2004422011,307 E BOLTON ST,non_owner,4,4.0,449,0.0,True,4,prohibits
 2004423015,420 E WALDBURG ST,non_owner,2,6.0,450,0.0,False,1,neutral
@@ -451,19 +315,14 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2004427005,222 E PARK AVE,non_owner,2,4.0,459,0.0,False,2,neutral
 2004427006,220 E PARK AVE,non_owner,2,11.0,459,0.0,False,3,neutral
 2004427032,1018 ABERCORN ST,non_owner,2,4.0,461,0.0,False,2,neutral
-2004428015,302 E PARK AVE,owner,1,4.0,462,0.0,False,1,neutral
 2004429002,418 E PARK AVE,non_owner,2,4.0,463,0.0,True,2,prohibits
-2004429013,402 E PARK AVE,non_owner,1,4.0,464,0.0,True,1,prohibits
 2004430004,110 W DUFFY ST,non_owner,2,6.0,465,0.0,True,2,prohibits
 2004430010,1110 BARNARD ST,owner,1,10.0,466,0.0,False,1,neutral
 2004430013,117 W PARK AVE,non_owner,4,8.0,466,0.0,False,4,neutral
-2004430024,121 W PARK AVE,non_owner,1,3.0,468,0.0,True,1,prohibits
 2004431008,17 W PARK AVE,non_owner,3,10.0,469,0.9933269023895264,False,6,welcomes
-2004431021,20 W DUFFY ST #B,non_owner,1,6.0,470,0.0,False,1,neutral
 2004433002,1109 ABERCORN ST,non_owner,2,14.0,471,0.8045840859413147,True,4,welcomes
 2004433005,116 E DUFFY ST,non_owner,2,6.0,472,0.0,True,2,prohibits
 2004433015,107 E PARK AVE,non_owner,3,4.0,473,0.0,False,3,neutral
-2004433019,109 E PARK AVE,non_owner,1,4.0,473,0.0,False,1,neutral
 2004434004,224 E DUFFY ST,non_owner,1,3.0,475,0.0,False,1,neutral
 2004435012,107 W DUFFY ST,non_owner,2,2.0,476,0.0,False,2,neutral
 2004435015,110 W DUFFY LN,non_owner,1,4.0,477,0.0,False,1,neutral
@@ -485,9 +344,6 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2004525001,601 JEFFERSON ST,non_owner,2,8.0,493,0.8395372033119202,False,3,welcomes
 2004525009,307 W HUNTINGDON ST,non_owner,1,6.0,493,0.0,True,1,prohibits
 2004526007,319 LORCH ST,non_owner,2,4.0,495,0.0,True,2,prohibits
-2004526018,315 LORCH ST W #A,non_owner,1,8.0,495,0.0,False,1,neutral
-2004526019,315 LORCH ST W #B,non_owner,1,6.0,495,0.0,False,1,neutral
-2004526020,315 LORCH ST W #C,non_owner,1,6.0,495,0.0,False,1,neutral
 2004527011,607 TATTNALL ST,non_owner,1,6.0,499,0.0,False,1,neutral
 2004527019,603 TATTNALL ST,non_owner,1,7.0,500,0.0,False,1,neutral
 2004529010,315 W HALL ST,non_owner,2,10.0,501,0.0,True,3,prohibits
@@ -513,9 +369,6 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2005215019,220 W PARK AVE,non_owner,1,4.0,521,0.0,False,1,neutral
 2005215025,1010 JEFFERSON ST,owner,1,6.0,522,0.0084762293845415,False,1,neutral
 2005215028,219 W WALDBURG ST,non_owner,2,10.0,522,0.0,False,3,neutral
-2005215033,223 W WALDBURG ST,non_owner,1,4.0,522,0.0,False,1,neutral
-2005216020,206 W DUFFY ST #A,non_owner,1,5.0,525,0.0,False,1,neutral
-2005216022,206 W DUFFY ST #C,non_owner,1,4.0,525,0.0,False,1,neutral
 2005217014,318 W DUFFY ST,non_owner,2,10.0,527,0.0,False,3,neutral
 2005227027,203 W DUFFY ST,non_owner,1,5.0,528,0.0,False,1,neutral
 2005228002,221 W HENRY ST,non_owner,2,14.0,529,0.0,False,6,neutral
@@ -532,11 +385,8 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2005302021,307 E PARK AVE,non_owner,1,4.0,537,0.0,False,1,neutral
 2005303004,116 E HENRY ST,non_owner,2,10.0,541,0.0,True,2,prohibits
 2005303011,105 E DUFFY ST,non_owner,3,16.0,542,0.0,False,3,neutral
-2005304026,203 E DUFFY ST #B,non_owner,1,4.0,543,0.0,False,1,neutral
 2005305004,314 E HENRY ST,owner,1,4.0,544,0.0,False,1,neutral
 2005305011,1202 LINCOLN ST,non_owner,1,12.0,545,0.0,False,1,neutral
-2005306015,415 E DUFFY ST,owner,1,4.0,546,0.0,False,1,neutral
-2005306016,415 E DUFFY ST,owner,1,4.0,546,0.0,False,1,neutral
 2005307004,520 E HENRY ST,owner,1,12.0,548,0.0,True,3,prohibits
 2005307005,518 E HENRY ST,non_owner,2,9.0,548,0.0,False,4,neutral
 2005307013,1212 PRICE ST,non_owner,2,10.0,550,0.0,False,3,neutral
@@ -553,8 +403,6 @@ pin,address,permit_type,license_count,advertised_guests,cluster,welcome,restrict
 2005321047,541 E ANDERSON ST,non_owner,1,12.0,561,0.0,False,1,neutral
 2005321048,543 E ANDERSON ST,non_owner,1,6.0,561,0.0,False,1,neutral
 2005323019,1518 BULL ST,non_owner,1,12.0,563,0.0,False,2,neutral
-2005323020,1524 BULL ST,non_owner,1,6.0,563,0.0,False,1,neutral
-2005323021,1524 BULL ST,non_owner,1,5.0,563,0.0,False,1,neutral
 2006411013,412 E 35TH ST,owner,1,6.0,566,0.0,False,1,neutral
 2006435015,536 SEILER AVE,owner,1,9.0,567,0.0,False,1,neutral
 2006501012,102 E 35TH ST,non_owner,5,16.0,568,0.0,True,7,prohibits
