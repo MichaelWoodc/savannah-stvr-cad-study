@@ -1,0 +1,7 @@
+cohort,capacity_control,scope,outcome,feature,label,family,properties,events,present_properties,absent_properties,present_calls,absent_calls,adjusted_rate_ratio,ci_low,ci_high,p_value,q_fdr
+all,advertised_guests,direct,Parking complaints,mention_wine,Wine / wine accessories,amenities,472,26,318,154,12,14,0.4083652990035307,0.06679361396432311,2.4966790615539503,0.3322875499180773,0.6614179734711372
+all,advertised_guests,direct,Parking complaints,mention_outdoor,Outdoor space,amenities,472,26,286,186,12,14,0.445085924532792,0.07698305973249014,2.57331263404698,0.3658854597243719,0.6738725609868652
+all,advertised_guests,direct,Parking complaints,mention_events,Events / gatherings,amenities,472,26,151,321,5,21,0.3340517405277318,0.07487165455663551,1.4904247276276772,0.15071848504320973,0.45672409823476534
+all,advertised_guests,direct,Parking complaints,mention_grill,Grill / BBQ,amenities,472,26,108,364,4,22,0.39001236620990537,0.07601493177348445,2.0010495602353253,0.25907978406009946,0.5851990809767207
+all,advertised_guests,direct,Parking complaints,mention_cocktails,Cocktails / spirits,amenities,472,26,75,397,3,23,0.6351097147236795,0.13532055249260047,2.980806258224892,0.5649765258824541,0.7892707559213732
+all,advertised_guests,direct,Parking complaints,mention_outdoor_dining,Outdoor dining,amenities,472,26,121,351,7,19,0.8800274780782879,0.22590328506181703,3.428229748677219,0.8538516306232209,0.9344218169588155

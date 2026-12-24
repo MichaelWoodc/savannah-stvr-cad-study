@@ -4,7 +4,6 @@ from itertools import combinations
 import hashlib
 import json
 import shutil
-import textwrap
 import warnings
 import numpy as np
 import pandas as pd
@@ -14,7 +13,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from processing.amenity_votes import PHYSICAL
-from processing.plot_axes import discrete_axis
+from processing.plot_axes import discrete_axis,plot_filename
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -105,9 +104,8 @@ def run(root=ROOT):
         ax.axhline(data['baselines']['All calls'],color='#64748b',linestyle=':',label=f'All residential: ALL citizen call types ({data["baselines"]["All calls"]:.3f}/year; context only)')
         for i,(value,count,events) in enumerate([(mean_yes,int(mask.sum()),int(y[mask].sum())),(mean_no,int((~mask).sum()),int(y[~mask].sum()))]):ax.annotate(f'{count} properties; {events} calls',(i,value),xytext=(0,8),textcoords='offset points',ha='center')
         ax.set(title='Review candidate '+str(rank)+': '+row.label,xlabel='Same-listing advertised condition',ylabel='Direct citizen noise/party/disturbance calls per estimated occupied year',ylim=(0,None));ax.margins(y=.25);ax.legend()
-        note=f'Adjusted rate ratio {row.adjusted_rate_ratio:.2f} (clustered 95% interval {row.ci_low:.2f}-{row.ci_high:.2f}); multiple-testing q={row.q_fdr:.3f}. Bars count only noise/party/disturbance calls. Both reference lines use all 4,806 eligible residential parcels; the ALL-call line is not a like-for-like outcome comparison. Adjusted model controls log advertised capacity, owner type and log license count. 59% scenario; full available period. Exploratory, not cause or demonstrated synergy.'
-        fig.text(.07,.02,'\n'.join(textwrap.wrap(note,width=150)),fontsize=8);fig.tight_layout(rect=(0,.15,1,1))
-        for extension in ['png','svg']:fig.savefig(plots/f'{rank:02d}__candidate.{extension}',dpi=140)
+        fig.tight_layout()
+        for extension in ['png','svg']:fig.savefig(plots/(plot_filename(f'{rank:02d}__candidate')+'.'+extension),dpi=140)
         plt.close(fig)
         for i,p in enumerate(props):
             if mask[i]:audits.append(dict(candidate_rank=rank,condition=row.label,pin=p['pin'],address=p['address'],capacity=p['advertised_guests'],approved_guests=p['approved_guests'],direct_calls=p['counts']['direct'][outcome],combined_calls=p['counts']['combined'][outcome],listing_urls=' | '.join(l['url'] for l in p['listings'])))
@@ -137,29 +135,13 @@ def run(root=ROOT):
     old=pd.read_csv(root/'plots_with_trends_with_averages/increasing_plot_rankings.csv').drop_duplicates('data_signature').drop_duplicates('plot').head(10)
     size_dir=out/'top_10_size_trends';size_dir.mkdir(exist_ok=True)
     for rank,(_,r) in enumerate(old.iterrows(),1):
-        for ext in ['png','svg']:shutil.copy2(root/'plots_with_trends_with_averages'/(r['plot']+'.'+ext),size_dir/(f'{rank:02d}__'+r['plot']+'.'+ext))
+        for ext in ['png','svg']:shutil.copy2(root/'plots_with_trends_with_averages'/(r['plot']+'.'+ext),size_dir/(plot_filename(f'{rank:02d}__'+r['plot'])+'.'+ext))
     summary=dict(validated_properties=len(all_properties),properties_with_advertised_capacity=len(props),direct_target_calls=sum(p['counts']['direct'][outcome] for p in all_properties),
         candidate_descriptions=candidate_count,distinct_property_groups=len(masks),fitted_tests=len(results),fdr05_increases=int(results.passes_fdr_05.sum()),top_direct_candidates=len(top),
         uncertainty_clusters=len(set(clusters)),source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
         policy='Citizen initiation only; patrol excluded. Noise/loud-party/disturbance outcomes. Same-listing features and capacity. Clustered uncertainty; FDR across fitted direct and neighborhood tests.')
     (out/'summary.json').write_text(json.dumps(summary,indent=2))
-    size_table=['| Rank | Size measure | Call type | Cohort | Parcels | Calls | Plot |','|---:|---|---|---|---:|---:|---|']
-    names={'bedrooms':'Advertised bedrooms','guests':'Advertised guests','licensed_bedrooms':'Licensed bedrooms','approved_guests':'Approved guest capacity'}
-    for rank,(_,r) in enumerate(old.iterrows(),1):
-        parts=r['plot'].split('__');size_table.append(f"| {rank} | {names.get(parts[2],parts[2])} | {r.category} | {'Matched Airbnb' if parts[1]=='matched_airbnb' else 'All covered licenses with known size'} | {r.parcels} | {r.category_events:.0f} | [View](top_10_size_trends/{rank:02d}__{r['plot']}.png) |")
-    text=['# Corrected size and party-feature associations','',f"{summary['validated_properties']} source-validated matched parcels, including zeros. {summary['direct_target_calls']} direct noise/loud-party/disturbance calls; only {len(props)} parcels have known advertised capacity for modeling.",'',
-        'These are recorded-address citizen calls, not confirmed crimes, guest responsibility or verified 911 origin. Medical and other unrelated categories are not counted in this primary outcome. Direct and combined neighborhood results are separate. The main available period is January 1, 2024-October 16, 2026; 59% adjusts only focal rental exposure, not neighbors. The later source remains a retained/filtered extract.','',
-        '## Top ten size plots','', '[Open the copied size-trend plots](top_10_size_trends/) or [the interactive source-property explorer](../top_correlations/index.html). These rank supported exact-size group-mean rises, not causal effects or individual-property explained variance. All ten selected series are non-owner-occupied.','',*size_table,'',
-        '## Top ten combination review candidates','',f"Search considered {candidate_count} descriptions, collapsed to {len(masks)} distinct property groups. {len(results)} direct/neighborhood tests passed minimum support and were fitted. {summary['fdr05_increases']} increases passed the 5% false-discovery screen. All ten below remain exploratory review candidates; higher joint rates do not establish extra synergy.",'',
-        '| Rank | Condition | Properties | Calls | Adjusted ratio | Clustered 95% interval | FDR q |','|---:|---|---:|---:|---:|---:|---:|']
-    for _,r in top.iterrows():text.append(f"| {r.review_rank} | [{r.label}](plots/{r.review_rank:02d}__candidate.png) | {r.properties} | {r.calls} | {r.adjusted_rate_ratio:.2f} | {r.ci_low:.2f}-{r.ci_high:.2f} | {r.q_fdr:.3f} |")
-    text+=['','[Property and Airbnb links behind each candidate](candidate_properties_and_calls.csv) · [All adjusted results](all_adjusted_combinations.csv) · [Unsupported/failed conditions](insufficient_support_or_failed.csv) · [Interaction support](pair_synergy_support.csv)','',
-        '## Method and limits','',
-        'Physical on-site evidence and positive description/party-language evidence are declared separate families. Each condition must occur in one listing; a capacity cutoff must apply to that same listing. Each parcel is counted once. Identical exposed-property groups are tested once, retaining their aliases. Broad party words are not physical amenities.','',
-        'Each binary condition is tested with a Poisson model, controlling log(1 + advertised capacity), owner-occupied permit type and log(1 + license count), using an exposure offset. Combined-neighbor counts use the eligible neighbor count plus 0.59 focal rental. Uncertainty clusters connect neighborhoods sharing any parcel. Minimum support: 15 exposed and 15 comparison parcels, 8 events and 5 positive-call parcels on each side, and 8 exposed spatial clusters. Controls do not remove all location or reporting confounding.','',
-        'Benjamini-Hochberg false-discovery correction includes every fitted unique condition across both scopes. Large searches can create impressive accidental ratios; do not rank by raw votes or take the top row as established fact. Pair interaction tests require adequate observations in all four presence/absence cells. Sparse combinations are flagged rather than forced.','',
-        'This data set is small enough for CPU analysis. CUDA memory or overnight computation cannot repair sparse outcomes, missing coverage or uncertain source matches. Rebuild with `python -m processing.party_combination_analysis`.']
-    (out/'README.md').write_text('\n'.join(text)+'\n',encoding='utf-8')
+    (out/'README.md').write_text('# Party-combination analysis\n\n1. Rebuild: `python -m processing.party_combination_analysis`.\n2. Open `plots/` and `top_10_size_trends/`.\n',encoding='utf-8')
     print(json.dumps(summary,indent=2),flush=True)
     return summary
 

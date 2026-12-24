@@ -1,0 +1,7 @@
+# Exploratory call-category comparisons
+
+Run `python 1_selected_plots/exploratory_call_comparisons/analyze.py` from the study root.
+
+Source: `data.js` and verified listing matches. Citizen-initiated recorded calls, 2024-09-21 through 2026-10-16; calendar-year rates, no occupancy adjustment. The published-period data is a filtered extract; it does not establish complete coverage for every category. The 6+ and 8+ groups use maximum current advertised guest capacity among verified listings on each licensed parcel. The two verified matched parcels not marked licensed in the older map snapshot are included in the matched group and excluded from the comparison group; the all-licensed group uses the older snapshot.
+
+Direct rates use focal parcels. Neighbor-only rates use residential border-neighbor parcel memberships; combined uses focal plus neighbor memberships. Neighbors and calls may appear for multiple focal properties and the comparison groups may overlap. Distinct parcel calls are supplied as an audit; these rates are descriptive, not independent samples or causal estimates. The comparison group is residential parcels without a listed license, not necessarily owner-occupied. Airbnbs may be present among unlicensed parcels. Groups overlap: 8+ is a subset of 6+, and both are subsets of Airbnb-matched properties. Category selection is exploratory and must not be presented as confirmatory testing.
