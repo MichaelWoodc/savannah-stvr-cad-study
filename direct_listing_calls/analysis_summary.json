@@ -1,61 +1,65 @@
 {
   "occupancy_scenario": 0.59,
-  "exposure_years": 2.7926078028747434,
-  "date_start": "2024-01-01",
+  "exposure_years": 10.053388090349076,
+  "date_start": "2016-09-27",
   "date_end": "2026-10-16",
   "residential_baseline_parcels": 4806,
-  "matched_listing_rows": 758,
-  "matched_parcels": 484,
+  "matched_listing_rows": 962,
+  "matched_parcels": 599,
   "network_folders": 4561,
   "current_sources_changed": 0,
   "coverage": {
-    "quarantined_no_source_text_permit": 2042,
+    "quarantined_no_source_text_permit": 1892,
     "excluded_Tybee_Island_location": 1402,
-    "eligible_residential": 758,
-    "not_in_old_audit": 189,
+    "eligible_residential": 962,
+    "not_in_old_audit": 144,
     "outside_fixed_residential_coverage": 90,
-    "quarantined_unknown_source_permit_requires_review": 68,
+    "quarantined_unknown_source_permit_requires_review": 59,
     "quarantined_source_permit_location_conflict": 7,
     "quarantined_multiple_source_parcels_requires_review": 5
   },
   "measures": {
     "citizen": {
       "baselines": {
-        "All calls": 0.5967392169102348,
-        "Parking complaints": 0.04116599042863087,
-        "Noise complaints": 0.020489859489363785,
-        "Loud party": 0.013635070132922084,
-        "Disturbance / nuisance": 0.021905522508628917
+        "All calls": 0.41993863539312243,
+        "Parking complaints": 0.04145386448757235,
+        "Noise complaints": 0.006353926124479476,
+        "Loud party": 0.03139708772259077,
+        "Disturbance / nuisance": 0.038206344057945
       },
-      "matched_parcels": 484,
-      "above_average_parcels": 226,
-      "above_average_listing_rows": 432
+      "matched_parcels": 599,
+      "above_average_parcels": 266,
+      "above_average_listing_rows": 539
     }
   },
   "call_coverage": {
-    "date_start": "2024-01-01",
+    "date_start": "2016-09-27",
     "date_end": "2026-10-16",
-    "exposure_days": 1020,
-    "exposure_years": 2.7926078028747434,
+    "exposure_days": 3672,
+    "exposure_years": 10.053388090349076,
     "parking_date_start": "2024-01-01",
     "parking_date_end": "2024-09-20",
     "parking_exposure_years": 0.7227926078028748,
     "raw_rows": 146213,
-    "early_matched_calls": 2587,
-    "published_matched_calls": 5661,
-    "combined_calls": 8248,
+    "historical_matched_calls": 15109,
+    "call_scope": "15 nuisance and crime categories in every year; \"All calls\" means all of these and excludes parking",
+    "early_matched_calls": 1638,
+    "published_matched_calls": 3770,
+    "combined_calls": 20517,
     "conflicting_call_numbers": 0,
     "source_sha256": {
-      "data.js": "26b7ccc8a66b688f20a98f1f4b009fded18283c440d9472fc30b0b51f07039c6",
+      "data.js": "56d33c6452bc532b692ac32114b1e60d56db931afbcc4d3c88efb138e3637b0a",
       "parcel_rates.csv": "e138c0ce4c6d990269fb9e85ad3421588cc0607971984b223c48c21c7c9f3337",
       "occupancy_plots/cad_rental_match_audit.csv": "af81ac178e8adad9539869b951957cae91dce416c5c8be29546f9d96424d9b2c",
       "neighborhood_occupancy_plots/digest_parcel_addresses.csv": "837b05664095c9094a97cf7162ef2813f652d573283bb28c28a9993ac00317dc",
       "processed_data/licenses/licenses_normalized.csv": "9fb9c2a0278a41ba84c30e823fce8141f9d5c3395354fd7938db29046c03c84e",
-      "processing/entire_call_period.py": "0f5e3da45b57e391762d74523349e53efe0832809451af12b24c1d6427555d4d"
+      "processing/entire_call_period.py": "8fa85a4401e97d607bce33b46843991a2f5e557c48db35c7c9913a589d1ad6c8",
+      "processed_data/historical_calls/matched_calls.csv": "7cdc524fd5232fa336dc723a2252ad5054c9dc265d6e5ecbb9cc511817194d9f",
+      "processed_data/historical_calls/type_categories.json": "e62f3e2068ccf00ee5b77deec443e94bceff9282e75241dbc0b877bcfd23875e"
     },
     "source_coverage_note": "Uses every available date. Later publication is a retained/filtered extract, not the full source CAD. Parking coverage exists only in the early raw CAD window. Complete category coverage over the entire span is not established."
   },
-  "category_coverage_note": "* Parking uses 2024-01-01 to 2024-09-20 (0.723 years); later parking coverage is unavailable.",
+  "category_coverage_note": "* Parking uses 2024-01-01 to 2024-09-20 (0.723 years); other years have no parking coverage.",
   "parking_plot_settings": {
     "default": "all_matched",
     "alternative": "follow_main_cohort",
@@ -66,18 +70,18 @@
     "exception_mark": "*"
   },
   "source_sha256": {
-    "data.js": "26b7ccc8a66b688f20a98f1f4b009fded18283c440d9472fc30b0b51f07039c6",
-    "listing_screen_all.csv": "4ebb867a9fb6a6a7fa94bd3bf32613a2e2b24e9c9c75f1e532d73867a20336a0",
+    "data.js": "56d33c6452bc532b692ac32114b1e60d56db931afbcc4d3c88efb138e3637b0a",
+    "listing_screen_all.csv": "7c70574829775e958ce493c4cabd9f66180ac601d1e9fd00c2e9f0f749973d45",
     "listing_keyword_evidence.csv": "4eff141cc1c0efe90a4fb390fbe7b94bb66aa5cea286ece9539ce211f5822bcd",
-    "processed_data/listing_details/current_detail_inventory.csv": "024bbe3631d841cc97da5d584d578c24ded137ea3f6bc2a9a4f29f7f80f4b129",
+    "processed_data/listing_details/current_detail_inventory.csv": "73bbffb1e21a4084ad2487a2ce641f7647ba059bbadf032e9d0ca9fe81171647",
     "processed_data/licenses/licenses_normalized.csv": "9fb9c2a0278a41ba84c30e823fce8141f9d5c3395354fd7938db29046c03c84e",
-    "processing/direct_report_controls.py": "5f6036cfc88bcce4e5f30271f49d70fc30accd506c629e9c5bcb73d08b05c76d"
+    "processing/direct_report_controls.py": "03859882e12eae06d407373d747782d0c5db4b95581c41c4fe65554c8dfbae8b"
   },
   "license_controls": {
     "complete_license_rows": 1683,
     "covered_license_rows": 1453,
     "covered_license_parcels": 997,
-    "matched_listing_parcels": 484,
+    "matched_listing_parcels": 597,
     "license_rows_by_type": {
       "non_owner": 1502,
       "owner": 181
@@ -86,6 +90,6 @@
       "non_owner": 864,
       "owner": 133
     },
-    "listings_over_approved_limit": 103
+    "listings_over_approved_limit": 157
   }
 }

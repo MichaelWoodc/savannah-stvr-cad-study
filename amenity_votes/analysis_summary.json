@@ -1,19 +1,19 @@
 {
-  "properties": 484,
-  "listings": 758,
+  "properties": 597,
+  "listings": 959,
   "features": 26,
-  "unique_calls_in_neighborhoods": 1219,
-  "call_memberships": 1509,
-  "raw_feature_vote_memberships": 7852,
+  "unique_calls_in_neighborhoods": 4916,
+  "call_memberships": 6345,
+  "raw_feature_vote_memberships": 33963,
   "residential_baseline_properties": 4806,
-  "date_start": "2024-01-01",
+  "date_start": "2016-09-27",
   "date_end": "2026-10-16",
-  "parking_note": "* Parking uses 2024-01-01 to 2024-09-20 (0.723 years); later parking coverage is unavailable.",
+  "parking_note": "* Parking uses 2024-01-01 to 2024-09-20 (0.723 years); other years have no parking coverage.",
   "citizen_only": true,
   "source_hashes": {
-    "direct_listing_calls/report_data.js": "0885dd885e7cb36201cd2ea6d82211e76e78dc7a009975cf47902879469e33f9",
-    "processed_data/full_period_calls/combined_calls.csv": "869fac0691566de1cbead0d6a2cd20b84da9da10a1641181c4333cbc2ca7ed94",
+    "direct_listing_calls/report_data.js": "6e1ca29e544c8002cbb1e1784657591f1b80df5e556a94937f738416e7efd580",
+    "processed_data/full_period_calls/combined_calls.csv": "0f80264f67561d8c67f895576ed9fe151b895f1e5cd63c073c6fa15ea85f957b",
     "neighborhood_occupancy_plots/all_direct_boundary_links.csv": "7c210ce97e5a4e6594d75fbcedb0bc13947ce26ec31ea277fcec5db41ed416c9",
-    "processed_data/listing_matches/source_match_audit.csv": "6687319bf6ca053b7715070889a2410b18469e16e7925bdfabb5d5af1abd08b6"
+    "processed_data/listing_matches/source_match_audit.csv": "ccf6e7fd705d82c956ec83f5fb142181644c6973b61c96c59cb1c68381d4978e"
   }
 }

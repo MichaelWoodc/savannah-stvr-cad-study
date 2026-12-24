@@ -37,7 +37,7 @@ def build(root=ROOT):
     calls['analysis_category']=[category(r) for r in calls.itertuples()]
     categories=set(picks.category)
     call_map={}
-    for r in calls[calls.analysis_category.isin(categories)].itertuples():
+    for r in (calls[calls.analysis_category.ne('Parking complaints')|calls.analysis_category.isin(categories)] if 'All calls' in categories else calls[calls.analysis_category.isin(categories)]).itertuples():
         call_map.setdefault(r.pin,[]).append(dict(number=r.number,date=r.date,type=r.type,category=r.analysis_category,
             address=r.address,source=r.source))
     reverse={v:k for k,v in TYPES.items()};factors=[];properties={};audit=[]
@@ -67,7 +67,7 @@ def build(root=ROOT):
         events=sum(properties[pin]['counts'][row['category']] for pin in ids)
         assert np.isclose(events,row['category_events'])
         for pin in ids:
-            actual=sum(c['category']==row['category'] for c in properties[pin]['calls'])
+            actual=sum(c['category']!='Parking complaints' if row['category']=='All calls' else c['category']==row['category'] for c in properties[pin]['calls'])
             assert actual==properties[pin]['counts'][row['category']],(pin,row['category'],actual)
         base=plot_filename(f'{rank:02d}__'+row['plot'])
         for extension in ['png','svg','csv']:shutil.copy2(source/(row['plot']+'.'+extension),out/(base+'.'+extension))

@@ -1,0 +1,11 @@
+cohort,capacity_control,scope,outcome,feature,label,family,properties,events,present_properties,absent_properties,present_calls,absent_calls,adjusted_rate_ratio,ci_low,ci_high,p_value,q_fdr
+owner,advertised_guests,direct,Loud party,mention_bar,Bar mention,amenities,83,33,22,61,15,18,2.142132594444618,0.7700654818570679,5.95888552375569,0.14444257509832492,0.39272405211065303
+owner,advertised_guests,direct,Loud party,mention_wine,Wine / wine accessories,amenities,83,33,61,22,22,11,0.7563708038699225,0.22996288647194593,2.4877787964999514,0.645759922943081,0.8466630100809285
+owner,advertised_guests,direct,Loud party,mention_yard,Yard / garden / courtyard,amenities,83,33,60,23,27,6,1.6659508965245242,0.43671878704939054,6.355101891499309,0.45495244223707865,0.7225355071867468
+owner,advertised_guests,direct,Loud party,mention_pool,Swimming pool,amenities,83,33,11,72,6,27,1.2892141959264487,0.3389323594103298,4.903849387145959,0.7093818379564079,0.8858942412445528
+owner,advertised_guests,direct,Loud party,mention_events,Events / gatherings,amenities,83,33,17,66,7,26,0.8434240644238798,0.23741292954382118,2.99631597072726,0.792330202516776,0.9204143192503536
+owner,advertised_guests,direct,Loud party,mention_patio,Patio / deck / balcony / porch,amenities,83,33,57,26,27,6,2.0447073394332795,0.6290815858680143,6.64592351429833,0.2343173055619513,0.5185966905657413
+owner,advertised_guests,direct,Loud party,mention_grill,Grill / BBQ,amenities,83,33,23,60,11,22,1.138321262588529,0.3401170042957415,3.8097927492458714,0.8335108219043885,0.9397714657562374
+owner,advertised_guests,direct,Loud party,mention_cocktails,Cocktails / spirits,amenities,83,33,12,71,6,27,1.0702082245700384,0.2757808896579023,4.153100112767493,0.9218713017139986,0.9740566373772432
+owner,advertised_guests,direct,Loud party,mention_outdoor_dining,Outdoor dining,amenities,83,33,28,55,17,16,2.087125807870531,0.6543445442066894,6.657187221084626,0.21374801340559613,0.500441777417864
+owner,advertised_guests,direct,Loud party,keyword_swimming_pool,Swimming Pool,keywords,83,33,11,72,6,27,1.2892141959264487,0.3389323594103298,4.903849387145959,0.7093818379564079,0.8858942412445528

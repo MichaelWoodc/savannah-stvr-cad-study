@@ -26,17 +26,17 @@ def run(root=ROOT):
         folder_map[old_folder]=new_folder;path_map[row.source_file]='Savannah/'+new_folder+'/details.txt'
         table.loc[index,'folder_name']=new_folder;table.loc[index,'source_file']=path_map[row.source_file]
         table.loc[index,'match_validation_status']=a['status']
-        table.loc[index,'permit_match_source']='source_text_validated' if a['verified'] else 'none_source_match_quarantined'
+        table.loc[index,'permit_match_source']=(a.get('match_basis') or 'source_text_validated') if a['verified'] else 'none_source_match_quarantined'
         table.loc[index,'permit_numbers']=a['matched_permits'] if a['verified'] else a['source_text_permits']
         table.loc[index,'old_unverified_parcel_PIN']=row.parcel_PIN
         if a['verified'] and a['status']=='source_supported_in_study':
             pin=canonical[a['matched_pin']]
             table.loc[index,'parcel_PIN']=pin;table.loc[index,'scope_status']='eligible_residential'
-            table.loc[index,'location_exclusion']='';table.loc[index,'normalized_license_address']=addresses[a['matched_pin']]
+            table.loc[index,'location_exclusion']='';table.loc[index,'normalized_license_address']=addresses.get(a['matched_pin'],rates[pin]['address'])
             table.loc[index,'matched_approved_capacity']=a['approved_capacity'];table.loc[index,'capacity_basis']='source_text_certificates'
-            capacity=pd.to_numeric(row.advertised_capacity,errors='coerce');approved=float(a['approved_capacity'])
-            table.loc[index,'capacity_overage']=str(capacity-approved) if pd.notna(capacity) else ''
-            table.loc[index,'capacity_status']='unknown_advertised_capacity' if pd.isna(capacity) else ('advertised_above_source_matched_allowance' if capacity>approved else 'not_above_source_matched_allowance')
+            capacity=pd.to_numeric(row.advertised_capacity,errors='coerce');approved=pd.to_numeric(a['approved_capacity'],errors='coerce')
+            table.loc[index,'capacity_overage']=str(capacity-approved) if pd.notna(capacity) and pd.notna(approved) else ''
+            table.loc[index,'capacity_status']='unknown_advertised_capacity' if pd.isna(capacity) else 'unknown_source_matched_allowance' if pd.isna(approved) else ('advertised_above_source_matched_allowance' if capacity>approved else 'not_above_source_matched_allowance')
             for key,source in [('direct_calls','direct_calls'),('neighbor_only_calls','neighbor_only_calls'),('direct_calls_per_year','direct_per_year'),('neighbor_only_calls_per_focal_year','neighbor_only_per_year')]:table.loc[index,key]=rates[pin][source]
         else:
             if row.parcel_PIN:table.loc[index,'rejected_candidate_parcel_PIN']=row.parcel_PIN

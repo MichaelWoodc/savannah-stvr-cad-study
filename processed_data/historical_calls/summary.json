@@ -1,0 +1,25 @@
+{
+  "date_start": "2016-09-27",
+  "date_end": "2023-12-31",
+  "cleaned_rows": 327323,
+  "matched": 15109,
+  "parcels_with_calls": 2868,
+  "methods": {
+    "outside_fixed_residential_cohort": 218363,
+    "no_unique_address": 86257,
+    "address_and_coordinate": 14223,
+    "address_coordinate_conflict": 7591,
+    "address_only": 886,
+    "ambiguous_coordinate_parcels": 3
+  },
+  "by_year": {
+    "2016": 710,
+    "2017": 2330,
+    "2018": 2036,
+    "2019": 2166,
+    "2020": 2032,
+    "2021": 1893,
+    "2022": 1970,
+    "2023": 1972
+  }
+}

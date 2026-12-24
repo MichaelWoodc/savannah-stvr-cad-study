@@ -1,0 +1,12 @@
+cohort,capacity_control,scope,outcome,feature,label,family,properties,events,present_properties,absent_properties,present_calls,absent_calls,adjusted_rate_ratio,ci_low,ci_high,p_value,q_fdr
+owner,approved_guests,combined,Loud party,mention_bar,Bar mention,amenities,83,123,22,61,29,94,1.0268365536891015,0.42653504129861175,2.471996919132241,0.9528866878638027,0.9848223850832274
+owner,approved_guests,combined,Loud party,mention_wine,Wine / wine accessories,amenities,83,123,61,22,103,20,2.1954893296693974,0.7453139402058764,6.467306106418341,0.15366327674745167,0.40909629363295846
+owner,approved_guests,combined,Loud party,mention_outdoor,Outdoor space,amenities,83,123,66,17,118,5,6.1960285833541136,1.532453140180568,25.051839563079636,0.010500862528568073,0.09605440142411105
+owner,approved_guests,combined,Loud party,mention_yard,Yard / garden / courtyard,amenities,83,123,60,23,78,45,0.7057482292611662,0.24961756902133073,1.9953746247032347,0.5110480824586479,0.7727066138463488
+owner,approved_guests,combined,Loud party,mention_pool,Swimming pool,amenities,83,123,11,72,13,110,0.8135554500900279,0.3069049010549597,2.156604433803621,0.6782506902521527,0.8680431827522127
+owner,approved_guests,combined,Loud party,mention_events,Events / gatherings,amenities,83,123,17,66,25,98,1.036386629949377,0.3137633466244441,3.4232718967759372,0.9532491552050287,0.9848223850832274
+owner,approved_guests,combined,Loud party,mention_patio,Patio / deck / balcony / porch,amenities,83,123,57,26,108,15,3.099587296153757,1.1276862312006417,8.519605135418532,0.028311466317367102,0.1713206679717599
+owner,approved_guests,combined,Loud party,mention_grill,Grill / BBQ,amenities,83,123,23,60,43,80,1.5768666449016326,0.6163872566447469,4.034003605685222,0.3419455156019119,0.621402007793236
+owner,approved_guests,combined,Loud party,mention_cocktails,Cocktails / spirits,amenities,83,123,12,71,27,96,2.1284590509579826,0.64392796309248,7.035473207046167,0.21557062587471287,0.5015465213172012
+owner,approved_guests,combined,Loud party,mention_outdoor_dining,Outdoor dining,amenities,83,123,28,55,32,91,0.8261490980731817,0.3451670661608798,1.9773680607437012,0.6679961961509491,0.8596585821809583
+owner,approved_guests,combined,Loud party,keyword_swimming_pool,Swimming Pool,keywords,83,123,11,72,13,110,0.8135554500900279,0.3069049010549597,2.156604433803621,0.6782506902521527,0.8680431827522127

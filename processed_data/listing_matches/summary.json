@@ -12,6 +12,15 @@
   },
   "renamed": 848,
   "old_eligible_without_source_support": 169,
-  "source_supported_in_study": 758,
-  "policy": "Source-text SVR permits required. Folder names are never evidence. Location distances beyond max(privacy radius,500m)+250m quarantine the join. Display coordinates never assign an address."
+  "source_supported_in_study": 962,
+  "policy": "Source-text SVR permits required. Folder names are never evidence. Location distances beyond max(privacy radius,500m)+250m quarantine the join. Display coordinates never assign an address.",
+  "added_matches": {
+    "added_utc": "2026-12-24T07:50:51.675526+00:00",
+    "listings": 204,
+    "by_basis": {
+      "license": 151,
+      "photo": 53
+    },
+    "policy": "City of Savannah study parcels only. December page text shows a registered permit, or the photo review marked the property the same. Same location limit as the original matches."
+  }
 }

@@ -8043,7 +8043,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 8043,24015014930,01/15/2024,11506 Abercorn St,41 PAST VEHICLE THEFT,,no_unique_address
 8044,24015014931,01/15/2024,1101-1139 E 55TH ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 8045,24015014933,01/15/2024,Martin Luther King Jr Blvd / W 33rd St,5 MVC,,no_unique_address
-8046,24015014934,01/15/2024,1930 Mills B Lane Blvd,22 NON-URGENT request,,outside_fixed_residential_cohort
+8046,24015014934,01/15/2024,1930 Mills B Lane Blvd,22 NON-URGENT request,,no_unique_address
 8047,24015014935,01/15/2024,EDGEMERE/SACKVILLE,Special Detail,,no_unique_address
 8048,24015014939,01/15/2024,3709 Hopkins St,44-R RUNAWAY,,outside_fixed_residential_cohort
 8049,24015014937,01/15/2024,ASH ST,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -13514,7 +13514,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 13514,24025024783,01/25/2024,19 W Gateway Blvd,CHEST PAIN-D,,outside_fixed_residential_cohort
 13515,24025024784,01/25/2024,E HULL ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 13516,24025024785,01/25/2024,7407 ABERCORN ST,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
-13517,24025024786,01/25/2024,907 E US HIGHWAY 80,TRAFFIC STOP,,outside_fixed_residential_cohort
+13517,24025024786,01/25/2024,907 E US HIGHWAY 80,TRAFFIC STOP,,no_unique_address
 13518,24025024788,01/25/2024,4315 Ogeechee Rd,42-J THEFT,,outside_fixed_residential_cohort
 13519,24025024789,01/25/2024,522-580 HIGHLANDS BLVD,90 CRIME HOT SPOT PATROL,,no_unique_address
 13520,24025024791,01/25/2024,1751-1785 GROVE POINT RD,70 CHECK BUILDING,,no_unique_address
@@ -16141,7 +16141,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 16141,24029029722,01/29/2024,WHITE BLUFF RD / TELEVISION CIR,TRAFFIC STOP,,no_unique_address
 16142,24029029725,01/29/2024,14 Reuben Clark Dr,911 Hang Up,,no_unique_address
 16143,24029029723,01/29/2024,MIDDLEGROUND RD / ABERCORN ST,TRAFFIC STOP,,no_unique_address
-16144,24029029727,01/29/2024,1940 Mills B Lane Blvd,52 PAST FRAUD/FORGERY,,outside_fixed_residential_cohort
+16144,24029029727,01/29/2024,1940 Mills B Lane Blvd,52 PAST FRAUD/FORGERY,,no_unique_address
 16145,24029029724,01/29/2024,MALL WAY / HODGSON MEMORIAL DR,TRAFFIC STOP,,no_unique_address
 16146,24029029726,01/29/2024,MIDDLEGROUND RD / TIBET AVE,TRAFFIC STOP,,no_unique_address
 16147,24029029728,01/29/2024,MIDDLEGROUND RD / W MONTGOMERY CROSS RD,TRAFFIC STOP,,no_unique_address
@@ -18291,7 +18291,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 18291,24033033560,02/02/2024,9 MARTIN LUTHER KING JR BLVD,OPEN DOOR,,no_unique_address
 18292,24033033563,02/02/2024,BULL ST / W BAY LN,71 NUISANCE,,no_unique_address
 18293,24033033564,02/02/2024,CORNELL AVE / WATERS AVE,TRAFFIC STOP,,no_unique_address
-18294,24033033565,02/02/2024,1940 MILLS B LANE BLVD,10-46 MOTORIST ASSIST,,outside_fixed_residential_cohort
+18294,24033033565,02/02/2024,1940 MILLS B LANE BLVD,10-46 MOTORIST ASSIST,,no_unique_address
 18295,24033033568,02/02/2024,9400 Abercorn St,68-4 DRUG USE,,outside_fixed_residential_cohort
 18296,24033033566,02/02/2024,9611 Middleground Rd,***Generic Law Call,,outside_fixed_residential_cohort
 18297,24033033567,02/02/2024,WHITE BLUFF RD / WHEELER ST,TRAFFIC STOP,,no_unique_address
@@ -19070,7 +19070,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 19070,24034034976,02/03/2024,201 W MONTGOMERY CROSS RD,42 PAST THEFT,,no_unique_address
 19071,24034034977,02/03/2024,1701-1799 PENNSYLVANIA AVE,90 CRIME HOT SPOT PATROL,,no_unique_address
 19072,24034034981,02/03/2024,1011 HABERSHAM ST,FOLLOW-UP REPORT,20044 28002,address_and_coordinate
-19073,24034034983,02/03/2024,1930 Mills B Lane Blvd,10-15 CIVIL ISSUE,,outside_fixed_residential_cohort
+19073,24034034983,02/03/2024,1930 Mills B Lane Blvd,10-15 CIVIL ISSUE,,no_unique_address
 19074,24034034986,02/03/2024,1237 E Bolton St,31 URGENT CHECK-THE-WELFARE,,outside_fixed_residential_cohort
 19075,24034034984,02/03/2024,BONA BELLA AVE,90 CRIME HOT SPOT PATROL,,no_unique_address
 19076,24034034990,02/03/2024,E PRESIDENT ST / SB E PRESIDENT ST - HARRY S TRUMAN PKWY S RAMP,TRAFFIC STOP,,no_unique_address
@@ -20182,7 +20182,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 20182,24036037008,02/05/2024,7 E Broughton St,71 NUISANCE,,outside_fixed_residential_cohort
 20183,24036037007,02/05/2024,MONTGOMERY ST / W 54TH ST,TRAFFIC STOP,,no_unique_address
 20184,24036037010,02/05/2024,Coconut Dr / Highgate Blvd,45 PAST VANDALISM,,no_unique_address
-20185,24036037015,02/05/2024,19 E Lathrop Ave,8 PAST RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
+20185,24036037015,02/05/2024,19 E Lathrop Ave,8 PAST RESIDENTIAL BURGLARY,,no_unique_address
 20186,24036037016,02/05/2024,333 W MONTGOMERY CROSS RD,TRAFFIC STOP,,no_unique_address
 20187,24036037018,02/05/2024,917-921 E ANDERSON ST,TRAFFIC ASSIGN,,no_unique_address
 20188,24036037021,02/05/2024,SHELL RD / SKIDAWAY RD,TRAFFIC STOP,,no_unique_address
@@ -20261,7 +20261,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 20261,24036037158,02/05/2024,138 Southern Blvd,71 SUSPICIOUS person,,no_unique_address
 20262,24036037159,02/05/2024,INTERSTATE 516 W/MM 4,TRAFFIC STOP,,no_unique_address
 20263,24036037165,02/05/2024,2 Park Of Commerce Blvd,52 PAST FRAUD/FORGERY,,outside_fixed_residential_cohort
-20264,24036037162,02/05/2024,19 E LATHROP AVE,SUBJECT STOP,,outside_fixed_residential_cohort
+20264,24036037162,02/05/2024,19 E LATHROP AVE,SUBJECT STOP,,no_unique_address
 20265,24036037168,02/05/2024,E BOLTON ST / DIETER ST,TRAFFIC STOP,,no_unique_address
 20266,24036037170,02/05/2024,106 E BROAD ST,911 Hang Up,,outside_fixed_residential_cohort
 20267,24036037169,02/05/2024,LARGO DR / PLANTATION DR,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -24341,7 +24341,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 24341,24044044826,02/13/2024,4711 WATERS AVE,***CALLER IN IMMINENT DANGER,,no_unique_address
 24342,24044044829,02/13/2024,4711 WATERS AVE,90 CRIME HOT SPOT PATROL,,no_unique_address
 24343,24044044831,02/13/2024,NEW CASTLE ST,90 CRIME HOT SPOT PATROL,,no_unique_address
-24344,24044044832,02/13/2024,1810 MILLS B LANE BLVD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
+24344,24044044832,02/13/2024,1810 MILLS B LANE BLVD,90 CRIME HOT SPOT PATROL,,no_unique_address
 24345,24044044833,02/13/2024,30 Chatham St,15B RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
 24346,24044044837,02/13/2024,11911 White Bluff Rd,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 24347,24044044838,02/13/2024,42 W MONTGOMERY CROSS RD,15B COMMERCIAL BURGLARY,,no_unique_address
@@ -24399,7 +24399,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 24399,24044044936,02/13/2024,2113 BARNARD ST,15B COMMERCIAL BURGLARY,,no_unique_address
 24400,24044044937,02/13/2024,PENNSYLVANIA AVE,90 CRIME HOT SPOT PATROL,,no_unique_address
 24401,24044044938,02/13/2024,1915 E VICTORY DR,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
-24402,24044044940,02/13/2024,1410 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+24402,24044044940,02/13/2024,1410 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,no_unique_address
 24403,24044044941,02/13/2024,1841-1897 PENNSYLVANIA AVE,4 SUPPLEMENTAL Additional Info,,no_unique_address
 24404,24044044942,02/13/2024,7301 Abercorn St,24-4 UNWANTED person,,outside_fixed_residential_cohort
 24405,24044044943,02/13/2024,601 W 38TH ST,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
@@ -24511,7 +24511,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 24511,24044045114,02/13/2024,NEW YORK AVE / NEW JERSEY AVE,OPEN DOOR,,no_unique_address
 24512,24044045115,02/13/2024,145 W MULBERRY BLVD,70 CHECK BUILDING,,outside_fixed_residential_cohort
 24513,24044045118,02/13/2024,Chatham Pkwy / Police Memorial Dr,26 HAZARDOUS ROAD CONDITIONS,,no_unique_address
-24514,24044045121,02/13/2024,1940 Mills B Lane Blvd,71 NUISANCE,,outside_fixed_residential_cohort
+24514,24044045121,02/13/2024,1940 Mills B Lane Blvd,71 NUISANCE,,no_unique_address
 24515,24044045123,02/13/2024,BAKERS ST PARK,91 COMMUNITY ENGAGEMENT,,no_unique_address
 24516,24044045126,02/13/2024,1021 W 41st St,15B RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
 24517,24044045127,02/13/2024,Abercorn St / Harry S Truman Pkwy,5-30 MVC,,no_unique_address
@@ -25314,7 +25314,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 25314,24045046589,02/14/2024,3618 Ogeechee Rd,5 MVC,,outside_fixed_residential_cohort
 25315,24045046592,02/14/2024,1920 E Gwinnett St,71 NUISANCE,,outside_fixed_residential_cohort
 25316,24045046594,02/14/2024,Waters Ave / E Derenne Ave,71 SUSPICIOUS person,,no_unique_address
-25317,24045046595,02/14/2024,1940 MILLS B LANE BLVD,FOLLOW-UP REPORT,,outside_fixed_residential_cohort
+25317,24045046595,02/14/2024,1940 MILLS B LANE BLVD,FOLLOW-UP REPORT,,no_unique_address
 25318,24045046605,02/14/2024,0 Wb I16  Mm 165,26 ROAD RAGE,,no_unique_address
 25319,24045046598,02/14/2024,HODGSON MEMORIAL DR / EISENHOWER DR,TRAFFIC STOP,,no_unique_address
 25320,24045046600,02/14/2024,OHIO AVE,TRAFFIC STOP,,no_unique_address
@@ -26549,7 +26549,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 26549,24047048939,02/16/2024,504 Staley Ave,71 SUSPICIOUS ACTIVITY,,outside_fixed_residential_cohort
 26550,24047048938,02/16/2024,1920 E Gwinnett St,24-4 UNWANTED person,,outside_fixed_residential_cohort
 26551,24047048941,02/16/2024,1102 E Victory Dr,5 MVC,,outside_fixed_residential_cohort
-26552,24047048942,02/16/2024,1940 Mills B Lane Blvd,24-4 UNWANTED person,,outside_fixed_residential_cohort
+26552,24047048942,02/16/2024,1940 Mills B Lane Blvd,24-4 UNWANTED person,,no_unique_address
 26553,24047048943,02/16/2024,1030 Shawnee St,53 SHOTS FIRED(heard only),,outside_fixed_residential_cohort
 26554,24047048944,02/16/2024,6700 ABERCORN ST,28-4 DOMESTIC DISTURB. EMS,,outside_fixed_residential_cohort
 26555,24047048945,02/16/2024,580 Jimmy Deloach Pkwy,5 MVC AIRBAGS DEPLOY,,no_unique_address
@@ -29137,7 +29137,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 29137,24052053850,02/21/2024,I516 / MILDRED ST,TRAFFIC STOP,,no_unique_address
 29138,24052053853,02/21/2024,136 Pine Valley Rd,26 MINOR TRAFFIC CMPLNT,,outside_fixed_residential_cohort
 29139,24052053851,02/21/2024,LINCOLN ST / MAUPAS AVE,TRAFFIC STOP,,no_unique_address
-29140,24052053860,02/21/2024,1940 Mills B Lane Blvd,26 SERIOUS TRAFFIC CMPLNT,,outside_fixed_residential_cohort
+29140,24052053860,02/21/2024,1940 Mills B Lane Blvd,26 SERIOUS TRAFFIC CMPLNT,,no_unique_address
 29141,24052053854,02/21/2024,1710 MARTIN LUTHER KING JR BLVD,22 OTHER OR  C,,no_unique_address
 29142,24052053857,02/21/2024,4 HOVER CREEK RD,70 CHECK BUILDING,,outside_fixed_residential_cohort
 29143,24052053861,02/21/2024,2100-2180 BENTON BLVD,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -29396,7 +29396,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 29396,24052054286,02/21/2024,MIDDLEGROUND RD / QUAIL FOREST DR,TRAFFIC STOP,,no_unique_address
 29397,24052054287,02/21/2024,DAFFIN PARK DR,90 CRIME HOT SPOT PATROL,,no_unique_address
 29398,24052054288,02/21/2024,W VICTORY DR / BULLOCH ST,TRAFFIC STOP,,no_unique_address
-29399,24052054290,02/21/2024,1810 MILLS B LANE BLVD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
+29399,24052054290,02/21/2024,1810 MILLS B LANE BLVD,90 CRIME HOT SPOT PATROL,,no_unique_address
 29400,24052054292,02/21/2024,1 JOHNSTON ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 29401,24052054294,02/21/2024,I95,90 CRIME HOT SPOT PATROL,,no_unique_address
 29402,24052054296,02/21/2024,W ANDERSON ST / MAY ST,TRAFFIC STOP,,no_unique_address
@@ -31233,7 +31233,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 31233,24055057718,02/24/2024,200 Port St,***Generic Law Call,,outside_fixed_residential_cohort
 31234,24055057719,02/24/2024,14065 ABERCORN ST,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 31235,24055057724,02/24/2024,6103 Howard Foss Dr,5-30 MVC,,no_unique_address
-31236,24055057726,02/24/2024,12 Old West Lathrop Ave,69 ABANDONED VEHICLE,,outside_fixed_residential_cohort
+31236,24055057726,02/24/2024,12 Old West Lathrop Ave,69 ABANDONED VEHICLE,,no_unique_address
 31237,24055057725,02/24/2024,WHEATON ST / HARMON ST,TRAFFIC STOP,,no_unique_address
 31238,24055057728,02/24/2024,MIDDLEGROUND RD / SHAWNEE ST,69 SUSPICIOUS vehicle,,no_unique_address
 31239,24055057731,02/24/2024,E Victory Dr / Bull St,5 MVC,,no_unique_address
@@ -31626,7 +31626,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 31626,24056058471,02/25/2024,2217 Hanson St,70 PROPERTY/VACATION CHECK,,outside_fixed_residential_cohort
 31627,24056058472,02/25/2024,1234 E 55th St,CHOKING-E,,outside_fixed_residential_cohort
 31628,24056058476,02/25/2024,E St Julian St / Bull St,41 PAST VEHICLE THEFT,,no_unique_address
-31629,24056058474,02/25/2024,1940 Mills B Lane Blvd,5 MVC,,outside_fixed_residential_cohort
+31629,24056058474,02/25/2024,1940 Mills B Lane Blvd,5 MVC,,no_unique_address
 31630,24056058475,02/25/2024,110-112 W 60TH ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 31631,24056058478,02/25/2024,U S Highway 17,10-46 MOTORIST ASSIST,,no_unique_address
 31632,24056058485,02/25/2024,12220 Apache Ave,10-15 CIVIL ISSUE,,outside_fixed_residential_cohort
@@ -32543,7 +32543,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 32543,24058060154,02/27/2024,5500-5444 ABERCORN ST,91 COMMUNITY ENGAGEMENT,,no_unique_address
 32544,24058060156,02/27/2024,HOME DEPOT TARGET SHOPPING COMPLEX DR,90 CRIME HOT SPOT PATROL,,no_unique_address
 32545,24058060159,02/27/2024,Montgomery St / Birchfield Dr,27 VERBAL DISTURB.,,no_unique_address
-32546,24058060158,02/27/2024,1930 Mills B Lane Blvd,41 NCIC/GCIC vehicle recovery,,outside_fixed_residential_cohort
+32546,24058060158,02/27/2024,1930 Mills B Lane Blvd,41 NCIC/GCIC vehicle recovery,,no_unique_address
 32547,24058060161,02/27/2024,NB I 516 W - OGEECHEE RD RAMP / OGEECHEE RD,TRAFFIC STOP,,no_unique_address
 32548,24058060162,02/27/2024,8484 ABERCORN ST,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 32549,24058060165,02/27/2024,8404 ABERCORN ST,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -36343,7 +36343,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 36343,24065067657,03/05/2024,1705-1723 BURROUGHS ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 36344,24065067658,03/05/2024,2-98 E DERENNE AVE,90 CRIME HOT SPOT PATROL,,no_unique_address
 36345,24065067663,03/05/2024,708 E 32nd St,22 NON-URGENT request,,outside_fixed_residential_cohort
-36346,24065067665,03/05/2024,1940 Mills B Lane Blvd,5-30 MVC,,outside_fixed_residential_cohort
+36346,24065067665,03/05/2024,1940 Mills B Lane Blvd,5-30 MVC,,no_unique_address
 36347,24065067661,03/05/2024,SHORT LEAF XING EXT,90 CRIME HOT SPOT PATROL,,no_unique_address
 36348,24065067664,03/05/2024,1905 HALE ST,91 COMMUNITY ENGAGEMENT,,outside_fixed_residential_cohort
 36349,24065067666,03/05/2024,912 Joe St,42 PAST THEFT,,no_unique_address
@@ -40347,7 +40347,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 40347,24072075315,03/12/2024,102 W MULBERRY BLVD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 40348,24072075322,03/12/2024,840 E Derenne Ave,50V ANIMAL LOCKED IN VEHICLE,,no_unique_address
 40349,24072075323,03/12/2024,1150 Cornell Ave,44-R RUNAWAY,,outside_fixed_residential_cohort
-40350,24072075325,03/12/2024,1940 Mills B Lane Blvd,9 HIT-AND-RUN,,outside_fixed_residential_cohort
+40350,24072075325,03/12/2024,1940 Mills B Lane Blvd,9 HIT-AND-RUN,,no_unique_address
 40351,24072075326,03/12/2024,415 W Waldburg St,14-4 THREAT,20052 13003,address_and_coordinate
 40352,24072075328,03/12/2024,1401 MILLS B LANE BLVD,22 OTHER OR  C,,outside_fixed_residential_cohort
 40353,24072075338,03/12/2024,315 E Anderson St,71 SUSPICIOUS person,20053 19011,address_and_coordinate
@@ -40949,7 +40949,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 40949,24073076493,03/13/2024,7000 Abercorn St,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 40950,24073076492,03/13/2024,14080 ABERCORN ST,61 PARK/WALK/TALK,,outside_fixed_residential_cohort
 40951,24073076495,03/13/2024,2307 Bull St,71 SUSPICIOUS ACTIVITY,,outside_fixed_residential_cohort
-40952,24073076496,03/13/2024,12 Old West Lathrop Ave,45-4 VANDALISM,,outside_fixed_residential_cohort
+40952,24073076496,03/13/2024,12 Old West Lathrop Ave,45-4 VANDALISM,,no_unique_address
 40953,24073076498,03/13/2024,SKIDAWAY RD / EISENHOWER DR,10-46 MOTORIST ASSIST,,no_unique_address
 40954,24073076500,03/13/2024,11900 White Bluff Rd,22 OTHER,,no_unique_address
 40955,24073076503,03/13/2024,11101 Abercorn St,24-4 UNWANTED person,,no_unique_address
@@ -42342,7 +42342,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 42342,24075079249,03/15/2024,7500 Abercorn St,71 SUSPICIOUS ACTIVITY,,outside_fixed_residential_cohort
 42343,24075079252,03/15/2024,132 E 60TH ST,15B RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
 42344,24075079255,03/15/2024,1420 CLOVERDALE DR,15B RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
-42345,24075079259,03/15/2024,1264 E US HIGHWAY 80,TRAFFIC STOP,,outside_fixed_residential_cohort
+42345,24075079259,03/15/2024,1264 E US HIGHWAY 80,TRAFFIC STOP,,no_unique_address
 42346,24075079260,03/15/2024,AUGUSTA AVE / DE LYON ST,TRAFFIC STOP,,no_unique_address
 42347,24075079266,03/15/2024,2121 Indiana Ave,28-J DOMESTIC DISTURB,,outside_fixed_residential_cohort
 42348,24075079262,03/15/2024,2250 E VICTORY DR,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
@@ -42609,7 +42609,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 42609,24076079738,03/16/2024,2175 BENTON BLVD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 42610,24076079744,03/16/2024,0 Nb I95 Mm 106,69 SUSPICIOUS vehicle,,no_unique_address
 42611,24076079741,03/16/2024,915 MONTGOMERY ST,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
-42612,24076079745,03/16/2024,410 E DUFFY ST,25 PARKING COMPLAINT,,no_unique_address
+42612,24076079745,03/16/2024,410 E DUFFY ST,25 PARKING COMPLAINT,20053 01007,address_and_coordinate
 42613,24076079749,03/16/2024,8501 WHITE BLUFF RD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 42614,24076079753,03/16/2024,7407 ABERCORN ST,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 42615,24076079756,03/16/2024,910 W 35th Ln,45 Property DAMAGE,,no_unique_address
@@ -43412,7 +43412,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 43412,24077081423,03/17/2024,102-112 SANCTUARY CROSS,70 CHECK BUILDING,,no_unique_address
 43413,24077081427,03/17/2024,3000 Tremont Rd,VEHICLE FIRE,,no_unique_address
 43414,24077081431,03/17/2024,7110 Skidaway Rd,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
-43415,24077081434,03/17/2024,12 Old West Lathrop Ave,24-4 TRESPASSING,,outside_fixed_residential_cohort
+43415,24077081434,03/17/2024,12 Old West Lathrop Ave,24-4 TRESPASSING,,no_unique_address
 43416,24077081432,03/17/2024,MARTIN LUTHER KING JR BLVD / ORANGE ST,TRAFFIC STOP,,no_unique_address
 43417,24077081433,03/17/2024,DRAYTON ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 43418,24077081437,03/17/2024,E CONGRESS LN / DRAYTON ST,5 MVC,,no_unique_address
@@ -43700,7 +43700,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 43700,24077082000,03/17/2024,2114-2126 E 39TH ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 43701,24077082007,03/17/2024,901 W 40th St,47 THREATENING SUICIDE,,outside_fixed_residential_cohort
 43702,24077082002,03/17/2024,E HULL ST,90 CRIME HOT SPOT PATROL,,no_unique_address
-43703,24077082005,03/17/2024,1940 MILLS B LANE BLVD,TRAFFIC STOP,,outside_fixed_residential_cohort
+43703,24077082005,03/17/2024,1940 MILLS B LANE BLVD,TRAFFIC STOP,,no_unique_address
 43704,24077082006,03/17/2024,1401 Walter Simmons Ct,29 OTHER NOISE COMPLAINT,,no_unique_address
 43705,24077082008,03/17/2024,117 Brittany St,27 VERBAL DISTURB.,,outside_fixed_residential_cohort
 43706,24077082010,03/17/2024,125 Fahm St,24-4 UNWANTED person,,outside_fixed_residential_cohort
@@ -44433,7 +44433,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 44433,24079083357,03/19/2024,501-589 SESSILE OAK DR,70 CHECK BUILDING,,no_unique_address
 44434,24079083359,03/19/2024,2105 GERMAIN DR,90 CRIME HOT SPOT PATROL,,no_unique_address
 44435,24079083361,03/19/2024,341-313 W CHARLTON ST,4 SUPPLEMENTAL Additional Info,,no_unique_address
-44436,24079083366,03/19/2024,1940 MILLS B LANE BLVD,68-4 DRUG SALE,,outside_fixed_residential_cohort
+44436,24079083366,03/19/2024,1940 MILLS B LANE BLVD,68-4 DRUG SALE,,no_unique_address
 44437,24079083367,03/19/2024,2 N FAHM ST,PUBLIC SERVICE,,no_unique_address
 44438,24079083372,03/19/2024,314 E Waldburg St,GAS LEAK,,no_unique_address
 44439,24079083376,03/19/2024,1917 Champion St,4 SUPPLEMENTAL Additional Info,,outside_fixed_residential_cohort
@@ -45111,7 +45111,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 45111,24080084666,03/20/2024,ROGE/WIND,TRAFFIC STOP,,no_unique_address
 45112,24080084668,03/20/2024,ROGE/WIND,TRAFFIC STOP,,no_unique_address
 45113,24080084670,03/20/2024,1815 E Victory Dr,5 MVC,,outside_fixed_residential_cohort
-45114,24080084672,03/20/2024,12 Old West Lathrop Ave,57 MISSING (AT RISK) AUTISM,,outside_fixed_residential_cohort
+45114,24080084672,03/20/2024,12 Old West Lathrop Ave,57 MISSING (AT RISK) AUTISM,,no_unique_address
 45115,24080084675,03/20/2024,3713 MONTGOMERY ST,FOLLOW-UP REPORT,,no_unique_address
 45116,24080084676,03/20/2024,5-31 NEWELL ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 45117,24080084677,03/20/2024,2100-2180 BENTON BLVD,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -45199,7 +45199,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 45199,24080084831,03/20/2024,4905 Paulsen St,5 MVC,,outside_fixed_residential_cohort
 45200,24080084830,03/20/2024,78 ROSS RD,68 DRUG CALL,,no_unique_address
 45201,24080084836,03/20/2024,Abercorn St / Apache Ave,5 MVC,,no_unique_address
-45202,24080084838,03/20/2024,12 Old West Lathrop Ave,57 MISSING (AT RISK) AUTISM,,outside_fixed_residential_cohort
+45202,24080084838,03/20/2024,12 Old West Lathrop Ave,57 MISSING (AT RISK) AUTISM,,no_unique_address
 45203,24080084839,03/20/2024,13 Belvedere Dr,22 FOUND PROPERTY,,outside_fixed_residential_cohort
 45204,24080084841,03/20/2024,1035 W 36th St,15B RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
 45205,24080084843,03/20/2024,714 W 57TH ST,SHOTSPOTTER CALL,,outside_fixed_residential_cohort
@@ -47091,7 +47091,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 47091,24083088302,03/23/2024,11111 ABERCORN ST,61 PARK/WALK/TALK,,outside_fixed_residential_cohort
 47092,24083088308,03/23/2024,WATERS AVE / BEAUREGARD ST,TRAFFIC STOP,,no_unique_address
 47093,24083088310,03/23/2024,300 W Broughton St,27 VERBAL DISTURB.,,outside_fixed_residential_cohort
-47094,24083088309,03/23/2024,907 E US HIGHWAY 80,TRAFFIC STOP,,outside_fixed_residential_cohort
+47094,24083088309,03/23/2024,907 E US HIGHWAY 80,TRAFFIC STOP,,no_unique_address
 47095,24083088312,03/23/2024,W ANDERSON ST / OGEECHEE RD,TRAFFIC STOP,,no_unique_address
 47096,24083088313,03/23/2024,WHITE BLUFF RD / E JACKSON BLVD,TRAFFIC STOP,,no_unique_address
 47097,24083088314,03/23/2024,399 COLLINGWOOD DR,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -51710,7 +51710,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 51710,24092096792,04/01/2024,120 W Broughton St,71 NUISANCE,,outside_fixed_residential_cohort
 51711,24092096790,04/01/2024,12468 NORTHWOOD RD,FOLLOW-UP REPORT,,outside_fixed_residential_cohort
 51712,24092096793,04/01/2024,4402 Ogeechee Rd,8 PAST RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
-51713,24092096796,04/01/2024,1930 Mills B Lane Blvd,REPOSESSION,,outside_fixed_residential_cohort
+51713,24092096796,04/01/2024,1930 Mills B Lane Blvd,REPOSESSION,,no_unique_address
 51714,24092096800,04/01/2024,W Oglethorpe Ave / Bull St,25 PARKING COMPLAINT,,no_unique_address
 51715,24092096802,04/01/2024,1848-1872 NORTHGATE DR,90 CRIME HOT SPOT PATROL,,no_unique_address
 51716,24092096804,04/01/2024,501-539 E ANDERSON ST,TRAFFIC STOP,,no_unique_address
@@ -52646,7 +52646,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 52646,24094098508,04/03/2024,228 MARTIN LUTHER KING JR BLVD,15B COMMERCIAL BURGLARY,,no_unique_address
 52647,24094098510,04/03/2024,320 TELFAIR RD,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 52648,24094098511,04/03/2024,11101 ABERCORN ST,15B COMMERCIAL BURGLARY,,no_unique_address
-52649,24094098514,04/03/2024,1930 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+52649,24094098514,04/03/2024,1930 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,no_unique_address
 52650,24094098513,04/03/2024,7009-7203 ABERCORN ST,70 CHECK BUILDING,,no_unique_address
 52651,24094098516,04/03/2024,8484 Abercorn St,24-4 UNWANTED person,,outside_fixed_residential_cohort
 52652,24094098515,04/03/2024,FAHM ST / W BAY ST,TRAFFIC STOP,,no_unique_address
@@ -53383,7 +53383,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 53383,24095099827,04/04/2024,415 Park,15H PERSONAL PANIC ALARM,,no_unique_address
 53384,24095099826,04/04/2024,WATERS AVE / BACON PARK DR,TRAFFIC STOP,,no_unique_address
 53385,24095099832,04/04/2024,Skidaway Rd / Ranchland Dr,5-30 MVC,,no_unique_address
-53386,24095099833,04/04/2024,1940 Mills B Lane Blvd,5 MVC,,outside_fixed_residential_cohort
+53386,24095099833,04/04/2024,1940 Mills B Lane Blvd,5 MVC,,no_unique_address
 53387,24095099830,04/04/2024,31 W 39TH ST,70 CHECK BUILDING,,no_unique_address
 53388,24095099831,04/04/2024,ABERCORN ST / DEERFIELD RD,61 PARK/WALK/TALK,,no_unique_address
 53389,24095099834,04/04/2024,1141 W GWINNETT ST,TRAFFIC ASSIGN,,no_unique_address
@@ -55700,7 +55700,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 55700,24099104259,04/08/2024,1223 E 35th St,22 OTHER,,outside_fixed_residential_cohort
 55701,24099104263,04/08/2024,1107 Fulton Rd,24-4 TRESPASSING,,outside_fixed_residential_cohort
 55702,24099104266,04/08/2024,10300 Abercorn St,911 Hang Up,,outside_fixed_residential_cohort
-55703,24099104268,04/08/2024,12 Old West Lathrop Ave,24-4 TRESPASSING,,outside_fixed_residential_cohort
+55703,24099104268,04/08/2024,12 Old West Lathrop Ave,24-4 TRESPASSING,,no_unique_address
 55704,24099104269,04/08/2024,1355 Bradley Blvd,28-4 DOMESTIC DISTURB.,,outside_fixed_residential_cohort
 55705,24099104271,04/08/2024,0 Eb I 16 E - Chatham Pkwy Ramp,26 HAZARDOUS ROAD CONDITIONS,,no_unique_address
 55706,24099104270,04/08/2024,E ANDERSON ST / E BROAD ST,22 OTHER OR  C,,no_unique_address
@@ -59317,7 +59317,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 59317,24106111069,04/15/2024,E US HIGHWAY 80 / DEAN FOREST RD,TRAFFIC STOP,,no_unique_address
 59318,24106111073,04/15/2024,Abercorn St / Eisenhower Dr,5 MVC BLOCKAGE,,no_unique_address
 59319,24106111074,04/15/2024,815 E 63rd St,1 PAST ASSAULT,,outside_fixed_residential_cohort
-59320,24106111078,04/15/2024,1323 W Us Highway 80,5 MVC,,outside_fixed_residential_cohort
+59320,24106111078,04/15/2024,1323 W Us Highway 80,5 MVC,,no_unique_address
 59321,24106111076,04/15/2024,1204 Homer Ave,50 STRAY ANIMAL ONLINE,,outside_fixed_residential_cohort
 59322,24106111084,04/15/2024,70 Gwen Goodman Dr,71 SUSPICIOUS ACTIVITY WPN,,no_unique_address
 59323,24106111082,04/15/2024,4700 Waters Ave,68 FOUND DRUGS,,outside_fixed_residential_cohort
@@ -65005,7 +65005,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 65005,24116122263,04/25/2024,514 Pennsylvania Ave,00 UNKNOWN (3rd party),,no_unique_address
 65006,24116122265,04/25/2024,3908 Elmdale Ave,42 PAST THEFT,,outside_fixed_residential_cohort
 65007,24116122266,04/25/2024,4827 Waters Ave,15B COMMERCIAL BURGLARY,,no_unique_address
-65008,24116122267,04/25/2024,1940 Mills B Lane Blvd,71 NUISANCE,,outside_fixed_residential_cohort
+65008,24116122267,04/25/2024,1940 Mills B Lane Blvd,71 NUISANCE,,no_unique_address
 65009,24116122271,04/25/2024,Interchange Dr / W Gwinnett St,5 MVC,,no_unique_address
 65010,24116122274,04/25/2024,780-786 ROCKEFELLER ST,91 COMMUNITY ENGAGEMENT,,no_unique_address
 65011,24116122277,04/25/2024,DE SOTO AVE / W 38TH ST,25 PARKING COMPLAINT,,no_unique_address
@@ -65293,7 +65293,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 65293,24116122809,04/25/2024,100 Shellbark Way,31 CHECK-THE-WELFARE,,outside_fixed_residential_cohort
 65294,24116122814,04/25/2024,1900 E Victory Dr,1-4 PHYSICAL DISTURB. WPN,,no_unique_address
 65295,24116122815,04/25/2024,905 W 35th St,31 URGENT CHECK-THE-WELFARE,,no_unique_address
-65296,24116122816,04/25/2024,1940 Mills B Lane Blvd,1-J ASSAULT,,outside_fixed_residential_cohort
+65296,24116122816,04/25/2024,1940 Mills B Lane Blvd,1-J ASSAULT,,no_unique_address
 65297,24116122818,04/25/2024,2601 Atlantic Ave,14 HARASSMENT SUSP in area,,outside_fixed_residential_cohort
 65298,24116122817,04/25/2024,LINCOLN ST / E HENRY ST,TRAFFIC STOP,,no_unique_address
 65299,24116122823,04/25/2024,128 Linden Dr,71 PAST VANDALISM susp in area,,outside_fixed_residential_cohort
@@ -65492,7 +65492,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 65492,24117123192,04/26/2024,2411 Desoto Ave,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 65493,24117123194,04/26/2024,RANGER ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 65494,24117123195,04/26/2024,ABERCORN ST / STEPHENSON AVE,TRAFFIC STOP,,no_unique_address
-65495,24117123202,04/26/2024,1930 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+65495,24117123202,04/26/2024,1930 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,no_unique_address
 65496,24117123203,04/26/2024,PULASKI ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 65497,24117123204,04/26/2024,1798-1910 GEORGIA AVE,90 CRIME HOT SPOT PATROL,,no_unique_address
 65498,24117123207,04/26/2024,1003 E Victory Dr,26 ROAD RAGE,,outside_fixed_residential_cohort
@@ -75375,7 +75375,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 75375,24134142031,05/13/2024,125 Fahm St,27 VERBAL DISTURB.,,outside_fixed_residential_cohort
 75376,24134142032,05/13/2024,2175 BENTON BLVD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 75377,24134142039,05/13/2024,1900 Stiles  Ave,49 MENTAL PT-UNK VIOLENT EMS,,no_unique_address
-75378,24134142042,05/13/2024,1940 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+75378,24134142042,05/13/2024,1940 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,no_unique_address
 75379,24134142041,05/13/2024,2175 BENTON BLVD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 75380,24134142043,05/13/2024,7929 ABERCORN ST,TRAFFIC STOP,,outside_fixed_residential_cohort
 75381,24134142045,05/13/2024,W 39th St / Harden St,24 PAST TRESPASS OR,,no_unique_address
@@ -81988,7 +81988,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 81988,24146154862,05/25/2024,641 E Liberty St,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 81989,24146154864,05/25/2024,502 W Bay St,22 NON-URGENT request,,outside_fixed_residential_cohort
 81990,24146154866,05/25/2024,3515 Montgomery St,9 PAST HIT-AND-RUN,,outside_fixed_residential_cohort
-81991,24146154871,05/25/2024,1940 Mills B Lane Blvd,10-15 CIVIL ISSUE,,outside_fixed_residential_cohort
+81991,24146154871,05/25/2024,1940 Mills B Lane Blvd,10-15 CIVIL ISSUE,,no_unique_address
 81992,24146154872,05/25/2024,0 Sb I95 Exit 106,26 SERIOUS TRAFFIC CMPLNT,,no_unique_address
 81993,24146154867,05/25/2024,201 W BOUNDARY ST,68 DRUG CALL,,outside_fixed_residential_cohort
 81994,24146154869,05/25/2024,MIDDLEGROUND RD / TIBET AVE,TRAFFIC STOP,,no_unique_address
@@ -83351,7 +83351,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 83351,24149157487,05/28/2024,1348 Eisenhower Dr,1-J ASSAULT,,outside_fixed_residential_cohort
 83352,24149157491,05/28/2024,MONTGOMERY ST / W CONGRESS ST,71 SUSPICIOUS person,,no_unique_address
 83353,24149157492,05/28/2024,101-131 W 52ND ST,TRAFFIC STOP,,no_unique_address
-83354,24149157493,05/28/2024,1930 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+83354,24149157493,05/28/2024,1930 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,no_unique_address
 83355,24149157495,05/28/2024,4009 Montgomery St,5 MVC,,outside_fixed_residential_cohort
 83356,24149157497,05/28/2024,1526 Collins St,71 SUSPICIOUS ACTIVITY,,outside_fixed_residential_cohort
 83357,24149157499,05/28/2024,2100 BLOCK OF LOUISIANA AVE,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -87800,7 +87800,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 87800,24157166135,06/05/2024,STILES AVE / MCCARTHY AVE,TRAFFIC STOP,,no_unique_address
 87801,24157166137,06/05/2024,1800 e 38th,4 SUPPLEMENTAL Additional Info,,no_unique_address
 87802,24157166138,06/05/2024,BRADLEY BLVD,70 CHECK BUILDING,,no_unique_address
-87803,24157166139,06/05/2024,1940 MILLS B LANE BLVD,FOLLOW-UP REPORT,,outside_fixed_residential_cohort
+87803,24157166139,06/05/2024,1940 MILLS B LANE BLVD,FOLLOW-UP REPORT,,no_unique_address
 87804,24157166141,06/05/2024,E LATHROP AVE / NEWELL ST,TRAFFIC STOP,,no_unique_address
 87805,24157166144,06/05/2024,27 Brookview Dr,31 CHECK-THE-WELFARE,,outside_fixed_residential_cohort
 87806,24157166142,06/05/2024,NW pct,**ADMINISTRATIVE,,no_unique_address
@@ -94159,7 +94159,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 94159,24169179196,06/17/2024,2002 Bull St,24-4 UNWANTED person,,outside_fixed_residential_cohort
 94160,24169179195,06/17/2024,100 W Derenne Ave,5 MVC,,outside_fixed_residential_cohort
 94161,24169179198,06/17/2024,710 E 48th St,14-4 HARASSMENT WPN,,outside_fixed_residential_cohort
-94162,24169179200,06/17/2024,12 Old West Lathrop Ave,14-4 THREAT WPN,,outside_fixed_residential_cohort
+94162,24169179200,06/17/2024,12 Old West Lathrop Ave,14-4 THREAT WPN,,no_unique_address
 94163,24169179201,06/17/2024,102-112 SANCTUARY CROSS,70 CHECK BUILDING,,no_unique_address
 94164,24169179208,06/17/2024,3912 Ogeechee Rd,4 SUPPLEMENTAL Found evidence,,outside_fixed_residential_cohort
 94165,24169179206,06/17/2024,600-624 W GWINNETT ST,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -95880,7 +95880,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 95880,24172182536,06/20/2024,1017 Carroll St,44-R RUNAWAY,,outside_fixed_residential_cohort
 95881,24172182540,06/20/2024,4119 Montgomery St,45 PAST VANDALISM,,outside_fixed_residential_cohort
 95882,24172182541,06/20/2024,Abercorn St / Deerfield Rd,5-30 MVC,,no_unique_address
-95883,24172182537,06/20/2024,1940 MILLS B LANE BLVD,TRAFFIC STOP,,outside_fixed_residential_cohort
+95883,24172182537,06/20/2024,1940 MILLS B LANE BLVD,TRAFFIC STOP,,no_unique_address
 95884,24172182542,06/20/2024,1111 Montgomery St,24 UNWANTED SUSP in area,,outside_fixed_residential_cohort
 95885,24172182538,06/20/2024,SALLIE MOOD DR / EISENHOWER DR,10-46 MOTORIST ASSIST,,no_unique_address
 95886,24172182539,06/20/2024,W BOLTON ST / MONTGOMERY ST,TRAFFIC STOP,,no_unique_address
@@ -98521,7 +98521,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 98521,24177187790,06/25/2024,7011 ABERCORN ST,FOLLOW-UP REPORT,,outside_fixed_residential_cohort
 98522,24177187791,06/25/2024,White Bluff Rd / Janet Dr,5-30 MVC,,no_unique_address
 98523,24177187798,06/25/2024,1116 E BOLTON ST,24-4 TRESPASSING,,outside_fixed_residential_cohort
-98524,24177187796,06/25/2024,1940 Mills B Lane Blvd,71 SUSPICIOUS ACTIVITY,,outside_fixed_residential_cohort
+98524,24177187796,06/25/2024,1940 Mills B Lane Blvd,71 SUSPICIOUS ACTIVITY,,no_unique_address
 98525,24177187799,06/25/2024,1517 E Waldburg St,71 NUISANCE,,outside_fixed_residential_cohort
 98526,24177187805,06/25/2024,7-27 DUNNOMAN DR,70 CHECK BUILDING,,no_unique_address
 98527,24177187808,06/25/2024,50 Eisenhower Dr,41 PAST VEHICLE THEFT,,no_unique_address
@@ -99779,7 +99779,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 99779,24179190194,06/27/2024,311-301 W 37TH ST,TRAFFIC STOP,,no_unique_address
 99780,24179190195,06/27/2024,WHEATON ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 99781,24179190199,06/27/2024,I516,TRAFFIC STOP,,no_unique_address
-99782,24179190200,06/27/2024,22 ST AUGUSTINE WAY,4 SUPPLEMENTAL Additional Info,,outside_fixed_residential_cohort
+99782,24179190200,06/27/2024,22 ST AUGUSTINE WAY,4 SUPPLEMENTAL Additional Info,,no_unique_address
 99783,24179190203,06/27/2024,2103 Auburn St,71 SUSPICIOUS ACTIVITY,,outside_fixed_residential_cohort
 99784,24179190201,06/27/2024,ABERCORN ST / SCIENCE DR,TRAFFIC STOP,,no_unique_address
 99785,24179190204,06/27/2024,3009 SKIDAWAY RD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
@@ -104366,7 +104366,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 104366,24188199020,07/06/2024,Abercorn St / E Bryan St,31 URGENT CHECK-THE-WELFARE,,no_unique_address
 104367,24188199021,07/06/2024,3201 W Bay St,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 104368,24188199023,07/06/2024,111 W BAY ST,15B COMMERCIAL BURGLARY,,no_unique_address
-104369,24188199022,07/06/2024,1810 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+104369,24188199022,07/06/2024,1810 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,no_unique_address
 104370,24188199029,07/06/2024,111 W BAY ST,15B COMMERCIAL BURGLARY,,no_unique_address
 104371,24188199037,07/06/2024,40 Eagle St,10-15 CIVIL ISSUE,,no_unique_address
 104372,24188199031,07/06/2024,14000 ABERCORN ST,61 PARK/WALK/TALK,,outside_fixed_residential_cohort
@@ -104592,7 +104592,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 104592,24188199526,07/06/2024,1851 HOME DEPOT TARGET SHOPPING COMPLEX DR,90 CRIME HOT SPOT PATROL,,no_unique_address
 104593,24188199528,07/06/2024,540 Selma St,69 SUSPICIOUS vehicle,,outside_fixed_residential_cohort
 104594,24188199529,07/06/2024,300-398 PASSAGE WAY,90 CRIME HOT SPOT PATROL,,no_unique_address
-104595,24188199530,07/06/2024,1004 E US HIGHWAY 80,TRAFFIC STOP,,outside_fixed_residential_cohort
+104595,24188199530,07/06/2024,1004 E US HIGHWAY 80,TRAFFIC STOP,,no_unique_address
 104596,24188199533,07/06/2024,102 E Liberty St,31 URGENT CHECK-THE-WELFARE,,no_unique_address
 104597,24188199531,07/06/2024,4601 SKIDAWAY RD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 104598,24188199534,07/06/2024,1234 E 54th St,8 PAST RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
@@ -105100,7 +105100,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 105100,24189200464,07/07/2024,610 Martin Luther King Jr Blvd,27 VERBAL DISTURB.,,no_unique_address
 105101,24189200465,07/07/2024,1699 Chatham Pkwy,CARDIAC/RESP ARREST/DEATH,,outside_fixed_residential_cohort
 105102,24189200466,07/07/2024,W FACTORS WALK/RIVER,SUBJECT STOP,,no_unique_address
-105103,24189200475,07/07/2024,1940 Mills B Lane Blvd,10-15 CIVIL ISSUE,,outside_fixed_residential_cohort
+105103,24189200475,07/07/2024,1940 Mills B Lane Blvd,10-15 CIVIL ISSUE,,no_unique_address
 105104,24189200468,07/07/2024,119 Brittany St,5 MVC,,outside_fixed_residential_cohort
 105105,24189200469,07/07/2024,1602 W BAY ST,SUBJECT STOP,,outside_fixed_residential_cohort
 105106,24189200473,07/07/2024,610 MARTIN LUTHER KING JR BLVD,1-4 PHYSICAL DISTURB.,,no_unique_address
@@ -107248,7 +107248,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 107248,24193204626,07/11/2024,1355 Bradley Blvd,28-4 DOMESTIC DISTURB VERBAL,,outside_fixed_residential_cohort
 107249,24193204627,07/11/2024,13 Linden Dr,TRAUMATIC INJURIES,,outside_fixed_residential_cohort
 107250,24193204628,07/11/2024,425 S Baldwin Cir,8 PAST RESIDENTIAL BURGLARY,,no_unique_address
-107251,24193204629,07/11/2024,1910 Mills B Lane Blvd,27 VERBAL DISTURB.,,outside_fixed_residential_cohort
+107251,24193204629,07/11/2024,1910 Mills B Lane Blvd,27 VERBAL DISTURB.,,no_unique_address
 107252,24193204632,07/11/2024,1917 Champion St,911 Hang Up,,outside_fixed_residential_cohort
 107253,24193204636,07/11/2024,DERENNE DR / WATERS DR,70 CHECK BUILDING,,no_unique_address
 107254,24193204639,07/11/2024,Wb I 16 W - Chatham Pkwy Ramp / I16,26 HAZARDOUS ROAD CONDITIONS,,no_unique_address
@@ -107535,7 +107535,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 107535,24194205155,07/12/2024,540 SELMA ST,FOLLOW-UP REPORT,,outside_fixed_residential_cohort
 107536,24194205157,07/12/2024,1325 CHATHAM PKWY,PUBLIC SERVICE,,outside_fixed_residential_cohort
 107537,24194205165,07/12/2024,1901 E VICTORY DR,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
-107538,24194205161,07/12/2024,1940 Mills B Lane Blvd,27 VERBAL DISTURB.,,outside_fixed_residential_cohort
+107538,24194205161,07/12/2024,1940 Mills B Lane Blvd,27 VERBAL DISTURB.,,no_unique_address
 107539,24194205159,07/12/2024,1104 E 32nd St,CHEST PAIN-D,,outside_fixed_residential_cohort
 107540,24194205163,07/12/2024,522 E 33rd St,42 PAST THEFT,20053 35005,address_and_coordinate
 107541,24194205168,07/12/2024,Jefferson St / W 42nd St,50 STRAY ANIMAL ONLINE,,no_unique_address
@@ -108068,10 +108068,10 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 108068,24195206193,07/13/2024,68 ROSS RD,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 108069,24195206197,07/13/2024,12503 Sunnybrook Rd,28-4 DOMESTIC DISTURB VERBAL,,outside_fixed_residential_cohort
 108070,24195206199,07/13/2024,68 ROSS RD,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
-108071,24195206203,07/13/2024,1810 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+108071,24195206203,07/13/2024,1810 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,no_unique_address
 108072,24195206205,07/13/2024,20 E 61ST ST,15B RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
-108073,24195206206,07/13/2024,1810 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
-108074,24195206207,07/13/2024,1810 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+108073,24195206206,07/13/2024,1810 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,no_unique_address
+108074,24195206207,07/13/2024,1810 MILLS B LANE BLVD,15B COMMERCIAL BURGLARY,,no_unique_address
 108075,24195206213,07/13/2024,323 E BROUGHTON ST,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 108076,24195206212,07/13/2024,109 Bent Oaks Dr,41 PAST VEHICLE THEFT,,outside_fixed_residential_cohort
 108077,24195206217,07/13/2024,2219 Fernwood Ct,45 PAST VANDALISM,,outside_fixed_residential_cohort
@@ -108089,7 +108089,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 108089,24195206235,07/13/2024,117 W Jones St,31 URGENT CHECK-THE-WELFARE,20032 17003,address_and_coordinate
 108090,24195206236,07/13/2024,325 W Montgomery Cross Rd,15B COMMERCIAL BURGLARY,,no_unique_address
 108091,24195206237,07/13/2024,1100 Eisenhower Dr,24-4 UNWANTED person,,outside_fixed_residential_cohort
-108092,24195206239,07/13/2024,1810 Mills B Lane Blvd,50 STRAY ANIMAL REFERRAL,,outside_fixed_residential_cohort
+108092,24195206239,07/13/2024,1810 Mills B Lane Blvd,50 STRAY ANIMAL REFERRAL,,no_unique_address
 108093,24195206242,07/13/2024,610 W Oglethorpe Ave,CHEST PAIN-D,,outside_fixed_residential_cohort
 108094,24195206244,07/13/2024,1900 E VICTORY DR,91 COMMUNITY ENGAGEMENT,,no_unique_address
 108095,24195206245,07/13/2024,816 Bowden St,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
@@ -110913,7 +110913,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 110913,24200211797,07/18/2024,1526 E 31st St,50 DANGEROUS ANIMAL,,outside_fixed_residential_cohort
 110914,24200211799,07/18/2024,515 Pennsylvania Ave,24-4 TRESPASSING,,no_unique_address
 110915,24200211796,07/18/2024,216 SAN FERNANDO BLVD,FOLLOW-UP REPORT,,outside_fixed_residential_cohort
-110916,24200211801,07/18/2024,1940 Mills B Lane Blvd,24-4 UNWANTED person,,outside_fixed_residential_cohort
+110916,24200211801,07/18/2024,1940 Mills B Lane Blvd,24-4 UNWANTED person,,no_unique_address
 110917,24200211804,07/18/2024,24 Country Walk Dr,14 HARASSMENT SUSP in area,,no_unique_address
 110918,24200211806,07/18/2024,201 W Montgomery Cross Rd,REPOSESSION,,no_unique_address
 110919,24200211805,07/18/2024,White Bluff Rd / Wilshire Blvd,5 MVC AIRBAGS DEPLOY,,no_unique_address
@@ -112505,7 +112505,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 112505,24203214689,07/21/2024,2208 E DERENNE AVE,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 112506,24203214690,07/21/2024,W Montgomery Cross Rd / White Bluff Rd,31 CHECK-THE-WELFARE,,no_unique_address
 112507,24203214695,07/21/2024,14030 Abercorn St,10-46 MOTORIST ASSIST,,outside_fixed_residential_cohort
-112508,24203214693,07/21/2024,1810 MILLS B LANE BLVD,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
+112508,24203214693,07/21/2024,1810 MILLS B LANE BLVD,90 CRIME HOT SPOT PATROL,,no_unique_address
 112509,24203214700,07/21/2024,2 Birchwood Ct,22 NON-URGENT request,,outside_fixed_residential_cohort
 112510,24203214701,07/21/2024,448 Tattnall St,HAZMAT INCIDENT/SPILL/ODOR,20032 41016,address_and_coordinate
 112511,24203214703,07/21/2024,11910 White Bluff Rd,911 Hang Up,,outside_fixed_residential_cohort
@@ -114586,7 +114586,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 114586,24207218527,07/25/2024,I516 / Mildred St,5 MVC BLOCKAGE,,no_unique_address
 114587,24207218526,07/25/2024,349 W Bryan St,15H COMMERCIAL HOLDUP,,no_unique_address
 114588,24207218528,07/25/2024,2102 E VICTORY DR,90 CRIME HOT SPOT PATROL,,no_unique_address
-114589,24207218529,07/25/2024,1930 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+114589,24207218529,07/25/2024,1930 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,no_unique_address
 114590,24207218530,07/25/2024,27 MONTGOMERY ST,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 114591,24207218531,07/25/2024,382 SESSILE OAK DR,15B RESIDENTIAL BURGLARY,,outside_fixed_residential_cohort
 114592,24207218533,07/25/2024,E Victory Dr / Atlantic Ave,5 MVC,,no_unique_address
@@ -118891,7 +118891,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 118891,24214226462,08/01/2024,19 Mersey Way,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 118892,24214226463,08/01/2024,W 57th St / Bull St,71 SUSPICIOUS person,,no_unique_address
 118893,24214226461,08/01/2024,1219 E Henry St,***Generic Law Call,,outside_fixed_residential_cohort
-118894,24214226472,08/01/2024,1940 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
+118894,24214226472,08/01/2024,1940 Mills B Lane Blvd,15B COMMERCIAL BURGLARY,,no_unique_address
 118895,24214226470,08/01/2024,E MONTGOMERY CROSS RD / BRUCE ST,TRAFFIC STOP,,no_unique_address
 118896,24215226473,08/01/2024,14000 Abercorn St,00 UNKNOWN (3rd party) EMS,,outside_fixed_residential_cohort
 118897,24215226474,08/02/2024,2004 MILLS B LANE BLVD,70 CHECK BUILDING,,no_unique_address
@@ -120951,7 +120951,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 120951,24218230258,08/05/2024,2030 E Gwinnett St,8-J RESD BURGLARY,,no_unique_address
 120952,24218230256,08/05/2024,5501 ABERCORN ST,70 CHECK BUILDING,,outside_fixed_residential_cohort
 120953,24218230257,08/05/2024,123 MILLEN ST,PUBLIC SERVICE,,outside_fixed_residential_cohort
-120954,24218230259,08/05/2024,1940 MILLS B LANE BLVD,10-46 MOTORIST ASSIST,,outside_fixed_residential_cohort
+120954,24218230259,08/05/2024,1940 MILLS B LANE BLVD,10-46 MOTORIST ASSIST,,no_unique_address
 120955,24218230260,08/05/2024,Nb I 95 N - Jimmy Deloach Pkwy Ramp / Jimmy Deloach Pkwy,5-30 MVC,,no_unique_address
 120956,24218230261,08/05/2024,1515 Benton Blvd,5 MVC,,outside_fixed_residential_cohort
 120957,24218230262,08/05/2024,100-124 AMETHYST DR,90 CRIME HOT SPOT PATROL,,no_unique_address
@@ -122572,7 +122572,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 122572,24221232995,08/08/2024,317 W River St,15B COMMERCIAL BURGLARY,,no_unique_address
 122573,24221232996,08/08/2024,Waters Ave / Eisenhower Dr,26 HAZARDOUS ROAD CONDITIONS,,no_unique_address
 122574,24221233000,08/08/2024,317 W Broughton St,9 HIT-AND-RUN,,outside_fixed_residential_cohort
-122575,24221232999,08/08/2024,1940 Mills B Lane Blvd,31 URGENT CHECK-THE-WELFARE,,outside_fixed_residential_cohort
+122575,24221232999,08/08/2024,1940 Mills B Lane Blvd,31 URGENT CHECK-THE-WELFARE,,no_unique_address
 122576,24221233002,08/08/2024,639 W 35th St,25 PARKING COMPLAINT,,outside_fixed_residential_cohort
 122577,24221233001,08/08/2024,HOME DEPOT TARGET SHOPPING COMPLEX DR,91 COMMUNITY ENGAGEMENT,,no_unique_address
 122578,24221233006,08/08/2024,5801 Abercorn St,27 VERBAL DISTURB.,,outside_fixed_residential_cohort
@@ -122585,7 +122585,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 122585,24221233027,08/08/2024,1 W River St,47 THREATENING SUICIDE,,no_unique_address
 122586,24221233032,08/08/2024,E 69th St / Paulsen St,9 HIT-AND-RUN,,no_unique_address
 122587,24221233031,08/08/2024,7804 Abercorn St,1-J ASSAULT,,no_unique_address
-122588,24221233037,08/08/2024,1940 Mills B Lane Blvd,9 HIT-AND-RUN,,outside_fixed_residential_cohort
+122588,24221233037,08/08/2024,1940 Mills B Lane Blvd,9 HIT-AND-RUN,,no_unique_address
 122589,24221233044,08/08/2024,7921 Abercorn St,5 MVC,,no_unique_address
 122590,24221233042,08/08/2024,1416 E 41st St,49 MENTAL PT-VIOLENT,,outside_fixed_residential_cohort
 122591,24221233040,08/08/2024,295 Police Memorial Dr,67 WARRANT SERVICE,,no_unique_address
@@ -124175,7 +124175,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 124175,24224236042,08/11/2024,78 ROSS RD,FOLLOW-UP REPORT,,no_unique_address
 124176,24224236044,08/11/2024,3100 Montgomery St,14-4 THREAT,,outside_fixed_residential_cohort
 124177,24224236045,08/11/2024,Cynthia St / Cloverdale Dr,5 MVC,,no_unique_address
-124178,24224236046,08/11/2024,1940 Mills B Lane Blvd,5 MVC,,outside_fixed_residential_cohort
+124178,24224236046,08/11/2024,1940 Mills B Lane Blvd,5 MVC,,no_unique_address
 124179,24224236047,08/11/2024,RIVER ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 124180,24224236048,08/11/2024,201 W RIVER ST,71 NUISANCE,,no_unique_address
 124181,24224236049,08/11/2024,8422 WATERS AVE,64-4 NEGLECT,,no_unique_address
@@ -126934,7 +126934,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 126934,24229241177,08/16/2024,WHITE BLUFF RD / WILLOW RD,TRAFFIC STOP,,no_unique_address
 126935,24229241181,08/16/2024,117 Chatham St,1-4 PHYSICAL DISTURB.,,outside_fixed_residential_cohort
 126936,24229241180,08/16/2024,8108 ABERCORN ST,15B COMMERCIAL BURGLARY,,address_coordinate_conflict
-126937,24229241184,08/16/2024,1940 Mills B Lane Blvd,42 PAST THEFT,,outside_fixed_residential_cohort
+126937,24229241184,08/16/2024,1940 Mills B Lane Blvd,42 PAST THEFT,,no_unique_address
 126938,24229241182,08/16/2024,VETERANS PKWY / LANDMARK BLVD W,TRAFFIC STOP,,no_unique_address
 126939,24229241186,08/16/2024,Wheaton St / Randolph St,71 NUISANCE,,no_unique_address
 126940,24229241187,08/16/2024,606 E 46th St,41 PAST VEHICLE THEFT,,outside_fixed_residential_cohort
@@ -127236,7 +127236,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 127236,24230241697,08/17/2024,1906-2024 E 62ND ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 127237,24230241699,08/17/2024,500 PENNSYLVANIA AVE,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 127238,24230241701,08/17/2024,2206-2264 DAFFIN DR,90 CRIME HOT SPOT PATROL,,no_unique_address
-127239,24230241706,08/17/2024,1810 MILLS B LANE BLVD,TRAFFIC STOP,,outside_fixed_residential_cohort
+127239,24230241706,08/17/2024,1810 MILLS B LANE BLVD,TRAFFIC STOP,,no_unique_address
 127240,24230241707,08/17/2024,3024 E VICTORY DR,TRAFFIC STOP,,no_unique_address
 127241,24230241708,08/17/2024,WATERS AVE / E 44TH ST,SUBJECT STOP,,no_unique_address
 127242,24230241712,08/17/2024,405 Martin Luther King Jr Blvd,28-4 DOMESTIC DISTURB. WPN,,no_unique_address
@@ -129411,7 +129411,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 129411,24234245749,08/21/2024,I 16 E - Ogeechee Rd / Ogeechee Rd,71 SUSPICIOUS person,,no_unique_address
 129412,24234245753,08/21/2024,12 W LIBERTY ST,15B COMMERCIAL BURGLARY,,outside_fixed_residential_cohort
 129413,24234245755,08/21/2024,4700 WATERS AVE,59 PAST SEXUAL ASSAULT,,outside_fixed_residential_cohort
-129414,24234245757,08/21/2024,1940 Mills B Lane Blvd,9 HIT-AND-RUN,,outside_fixed_residential_cohort
+129414,24234245757,08/21/2024,1940 Mills B Lane Blvd,9 HIT-AND-RUN,,no_unique_address
 129415,24234245758,08/21/2024,2109 E VICTORY DR,90 CRIME HOT SPOT PATROL,,outside_fixed_residential_cohort
 129416,24234245759,08/21/2024,4241 STATE HIGHWAY 21,TRAFFIC STOP,,no_unique_address
 129417,24234245760,08/21/2024,1105 E 40th St,STRUCTURE FIRE,,outside_fixed_residential_cohort
@@ -131932,7 +131932,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 131932,24238250482,08/25/2024,Whitaker St / W Anderson St,5 MVC BLOCKAGE,,no_unique_address
 131933,24238250483,08/25/2024,1223 E Bolton St,27 VERBAL DISTURB.,,outside_fixed_residential_cohort
 131934,24238250484,08/25/2024,Cloverdale Dr / Eleanor St,50 INJURED ANIMAL,,no_unique_address
-131935,24238250486,08/25/2024,1940 Mills B Lane Blvd,42 PAST THEFT SUSP 1060,,outside_fixed_residential_cohort
+131935,24238250486,08/25/2024,1940 Mills B Lane Blvd,42 PAST THEFT SUSP 1060,,no_unique_address
 131936,24238250491,08/25/2024,4201 Campbell St,31 CHECK-THE-WELFARE,,outside_fixed_residential_cohort
 131937,24238250489,08/25/2024,99 W Gateway Blvd,28-4 DOMESTIC DISTURB VERBAL,,no_unique_address
 131938,24238250492,08/25/2024,Skidaway Rd / Laroche Ave,5 MVC,,no_unique_address
@@ -133022,7 +133022,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 133022,24240252466,08/27/2024,ABERCORN ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 133023,24240252468,08/27/2024,4306 Summerside Ave,27 VERBAL DISTURB.,,outside_fixed_residential_cohort
 133024,24240252471,08/27/2024,209 Stephenson Ave,24-4 TRESPASSING,,outside_fixed_residential_cohort
-133025,24240252472,08/27/2024,712 Tuten Ave,31 URGENT CHECK-THE-WELFARE,,outside_fixed_residential_cohort
+133025,24240252472,08/27/2024,712 Tuten Ave,31 URGENT CHECK-THE-WELFARE,,no_unique_address
 133026,24240252476,08/27/2024,815 E 68th St,69 ABANDONED VEHICLE,,outside_fixed_residential_cohort
 133027,24240252470,08/27/2024,E STATE ST,90 CRIME HOT SPOT PATROL,,no_unique_address
 133028,24240252477,08/27/2024,Laroche Ave / Skidaway Rd,5 MVC,,no_unique_address
@@ -139402,7 +139402,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 139402,24252264313,09/08/2024,1112 W 49TH ST,4 SUPPLEMENTAL General Info,,outside_fixed_residential_cohort
 139403,24252264316,09/08/2024,767 E Bolton St,***Generic Law Call,,address_coordinate_conflict
 139404,24252264320,09/08/2024,SAVANNAH XING,90 CRIME HOT SPOT PATROL,,no_unique_address
-139405,24252264323,09/08/2024,1705 CHATHAM PKWY,4 SUPPLEMENTAL TELEPHONE,,no_unique_address
+139405,24252264323,09/08/2024,1705 CHATHAM PKWY,4 SUPPLEMENTAL TELEPHONE,,outside_fixed_residential_cohort
 139406,24252264326,09/08/2024,201 Stephenson Ave,10-15 CIVIL ISSUE,,outside_fixed_residential_cohort
 139407,24252264327,09/08/2024,417 E 44th St,69 ABANDONED VEHICLE,,outside_fixed_residential_cohort
 139408,24252264329,09/08/2024,350 BULL ST,14-J THREAT,,no_unique_address
@@ -142191,7 +142191,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 142191,24257269549,09/13/2024,Florance St / W 34th St,22 FOUND PROPERTY,,no_unique_address
 142192,24257269554,09/13/2024,Abercorn St / E Park Ave,5-30 MVC,,no_unique_address
 142193,24257269557,09/13/2024,4260 OGEECHEE RD,TRAFFIC STOP,,outside_fixed_residential_cohort
-142194,24257269564,09/13/2024,1940 Mills B Lane Blvd,1-4 ASSAULT WPN,,outside_fixed_residential_cohort
+142194,24257269564,09/13/2024,1940 Mills B Lane Blvd,1-4 ASSAULT WPN,,no_unique_address
 142195,24257269563,09/13/2024,Barnard St / W Congress St,24-4 UNWANTED person,,no_unique_address
 142196,24257269565,09/13/2024,501 Eisenhower Dr,9 HIT-AND-RUN,,outside_fixed_residential_cohort
 142197,24257269569,09/13/2024,4005 Ogeechee Rd,42 PAST THEFT,,outside_fixed_residential_cohort
@@ -143722,7 +143722,7 @@ source_excel_row,Call Number,Date,Address,Call Type,assigned_study_pin,full_peri
 143722,24260272474,09/16/2024,mills b ln blvd/edwin st,4 SUPPLEMENTAL TELEPHONE,,no_unique_address
 143723,24260272478,09/16/2024,15104 Reflection Way,50 ANIMAL ATTACK,,no_unique_address
 143724,24260272481,09/16/2024,11 E Derenne Ave,24-4 UNWANTED person,,outside_fixed_residential_cohort
-143725,24260272482,09/16/2024,1940 Mills B Lane Blvd,52 PAST FRAUD/FORGERY,,outside_fixed_residential_cohort
+143725,24260272482,09/16/2024,1940 Mills B Lane Blvd,52 PAST FRAUD/FORGERY,,no_unique_address
 143726,24260272484,09/16/2024,660 E Broughton St,42 PAST THEFT,,outside_fixed_residential_cohort
 143727,24260272486,09/16/2024,4504 Ogeechee Rd,42 PAST THEFT,,outside_fixed_residential_cohort
 143728,24260272487,09/16/2024,3300 Perth St,71 SUSPICIOUS person,,outside_fixed_residential_cohort

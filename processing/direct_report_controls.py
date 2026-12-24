@@ -59,7 +59,7 @@ def build(root,out,parcels,calls,active,categories,years,parking_years):
             subset=citizen_only(subset)
             record['rates'][measure]={};record['counts'][measure]={}
             for cat in categories:
-                n=len(subset if cat=='All calls' else subset[subset.analysis_category.eq(cat)])
+                n=len(subset[subset.analysis_category.ne('Parking complaints')] if cat=='All calls' else subset[subset.analysis_category.eq(cat)])
                 record['counts'][measure][cat]=n
                 record['rates'][measure][cat]=n/(parking_years if cat=='Parking complaints' else years)
         properties.append(record)

@@ -78,7 +78,7 @@ def current_reports(root):
                     name=f'current_direct__{cohort}__{size}__{grouping}__{slug(category)}'
                     if size=='approved_guests' and grouping=='minimum':
                         name=f'current_direct__{cohort}__minimum_approved_guests__{slug(category)}'
-                    title=('All citizen-initiated calls' if category=='All calls' else category)
+                    title=('All nuisance and crime calls' if category=='All calls' else category)
                     curve(root,name,title+('*' if parking else '')+' | '+cohort.replace('_',' '),('Minimum ' if grouping=='minimum' else '')+label,lines,note,summary['measures']['citizen']['baselines'][category])
 
 def historical_size(root):
@@ -128,7 +128,7 @@ def historical_direct(root):
             col=category+'_adjusted_rate' if category+'_adjusted_rate' in frame else category
             if col not in frame:continue
             points=[(row[xcolumn],row[col],int(row.parcels)) for _,row in frame.iterrows() if pd.notna(row[col])]
-            curve(root,'saved_direct__'+source.stem.removesuffix('_means')+'__'+slug(category),('All citizen-initiated calls' if category=='All calls' else category)+' | saved listing cohort',('Minimum ' if 'minimum' in source.name else '')+('Advertised guest capacity' if 'guests' in source.name else 'Advertised bedrooms'),[('Citizen-initiated calls',points,'#2563eb')],'2024-01-01 to 2026-10-16. 59% booking-occupancy scenario. Original saved listing coverage. '+('* Parking period 2024-01-01 to 2024-09-20; later parking unavailable.' if category=='Parking complaints' else ''))
+            curve(root,'saved_direct__'+source.stem.removesuffix('_means')+'__'+slug(category),('All nuisance and crime calls' if category=='All calls' else category)+' | saved listing cohort',('Minimum ' if 'minimum' in source.name else '')+('Advertised guest capacity' if 'guests' in source.name else 'Advertised bedrooms'),[('Citizen-initiated calls',points,'#2563eb')],'2016-09-27 to 2026-10-16. 59% booking-occupancy scenario. Original saved listing coverage. '+('* Parking period 2024-01-01 to 2024-09-20; later parking unavailable.' if category=='Parking complaints' else ''))
 
 def update_pages(root):
     for page in root.rglob('*.html'):

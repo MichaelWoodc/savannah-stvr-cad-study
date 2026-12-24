@@ -1,0 +1,11 @@
+cohort,capacity_control,scope,outcome,feature,label,family,properties,events,present_properties,absent_properties,present_calls,absent_calls,adjusted_rate_ratio,ci_low,ci_high,p_value,q_fdr
+owner,advertised_guests,direct,Disturbance / nuisance,mention_bar,Bar mention,amenities,83,38,22,61,4,34,0.30984767685616443,0.10531116774979452,0.9116372451709844,0.03333503838716097,0.1895287075401381
+owner,advertised_guests,direct,Disturbance / nuisance,mention_wine,Wine / wine accessories,amenities,83,38,61,22,30,8,1.396057994843249,0.5382325083346827,3.6210706242846316,0.49263332012002115,0.765885794125988
+owner,advertised_guests,direct,Disturbance / nuisance,mention_outdoor,Outdoor space,amenities,83,38,66,17,26,12,0.548149689325645,0.22522602089337018,1.334073570700133,0.1852262675218227,0.4534417695864006
+owner,advertised_guests,direct,Disturbance / nuisance,mention_yard,Yard / garden / courtyard,amenities,83,38,60,23,20,18,0.41733348399176884,0.16506340372504513,1.0551535526968023,0.06481143756610647,0.2615027423636627
+owner,advertised_guests,direct,Disturbance / nuisance,mention_pool,Swimming pool,amenities,83,38,11,72,3,35,0.5251851765181723,0.1304442736130315,2.1144620763702826,0.3647962510248881,0.638664059657816
+owner,advertised_guests,direct,Disturbance / nuisance,mention_events,Events / gatherings,amenities,83,38,17,66,5,33,0.5352997698049061,0.1889228196315301,1.5167349508760064,0.23956827861779495,0.5215693150719521
+owner,advertised_guests,direct,Disturbance / nuisance,mention_patio,Patio / deck / balcony / porch,amenities,83,38,57,26,17,21,0.361833539246908,0.15665329475737771,0.8357533132432104,0.017309044665833554,0.12927008041571894
+owner,advertised_guests,direct,Disturbance / nuisance,mention_grill,Grill / BBQ,amenities,83,38,23,60,4,34,0.2808685423792469,0.08253102981825547,0.9558482218380531,0.0421266541461112,0.21612805170613572
+owner,advertised_guests,direct,Disturbance / nuisance,mention_outdoor_dining,Outdoor dining,amenities,83,38,28,55,4,34,0.1540843845046472,0.04035717636161365,0.5882967959760071,0.006216351374647248,0.07121645264158984
+owner,advertised_guests,direct,Disturbance / nuisance,keyword_swimming_pool,Swimming Pool,keywords,83,38,11,72,3,35,0.5251851765181723,0.1304442736130315,2.1144620763702826,0.3647962510248881,0.638664059657816

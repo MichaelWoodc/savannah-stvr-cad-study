@@ -22,6 +22,7 @@ def run(root=ROOT):
     calls,coverage=load_calls(root,study,parcels)
     years=coverage['exposure_years']
     parking_years=coverage['parking_exposure_years']
+    parking_note=f"* Parking uses {coverage['parking_date_start']} to {coverage['parking_date_end']} ({parking_years:.3f} years); other years have no parking coverage."
     assert calls.number.is_unique
     listings=pd.read_csv(root/'listing_screen_all.csv',dtype=str).fillna('')
     inventory=pd.read_csv(root/'processed_data/listing_details/current_detail_inventory.csv',dtype=str).fillna('')
@@ -37,7 +38,7 @@ def run(root=ROOT):
     if audit_path.exists():
         verified=pd.read_csv(audit_path,dtype=str).fillna('')
         active=active[active.listing_id.isin(set(verified.listing_id))].copy()
-        assert active.permit_match_source.eq('source_text_validated').all(), 'Unvalidated historical folder match cannot enter active analysis'
+        assert active.permit_match_source.isin(['source_text_validated','december_text_license_validated','confirmed_photo_match']).all(), 'Unvalidated historical folder match cannot enter active analysis'
         verified=verified.set_index('listing_id')
         unchanged=active.details_sha256_current.eq(active.listing_id.map(verified.details_sha256))
         same_pin=active.parcel_PIN.str.replace(' ','').eq(active.listing_id.map(verified.matched_pin))
@@ -70,14 +71,14 @@ def run(root=ROOT):
         baselines={}
         current=data.copy()
         for cat in categories:
-            subset=selected if cat=='All calls' else selected[selected.analysis_category.eq(cat)]
+            subset=selected[selected.analysis_category.ne('Parking complaints')] if cat=='All calls' else selected[selected.analysis_category.eq(cat)]
             category_years=parking_years if cat=='Parking complaints' else years
             baselines[cat]=len(subset)/len(parcels)/category_years
             counts=subset.groupby('pin').size()
             current[cat+'_count']=current.pin.map(counts).fillna(0).astype(int)
             current[cat+'_calendar_rate']=current[cat+'_count']/category_years
             current[cat+'_adjusted_rate']=current[cat+'_calendar_rate']/occupancy
-        assert int(current['All calls_count'].sum())==int(selected.pin.isin(current.pin).sum())
+        assert int(current['All calls_count'].sum())==int((selected.pin.isin(current.pin)&selected.analysis_category.ne('Parking complaints')).sum())
         assert selected.analysis_category.eq('Parking complaints').any(), 'Parking coverage must be checked before graphing'
         current['above_average']=current['All calls_adjusted_rate']>baselines['All calls']
         current.to_csv(out/f'{measure}_parcel_direct_rates.csv',index=False)

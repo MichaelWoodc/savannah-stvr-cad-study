@@ -1,5 +1,5 @@
 cohort,capacity_control,scope,outcome,feature,label,family,properties,events,present_properties,absent_properties,present_calls,absent_calls,adjusted_rate_ratio,ci_low,ci_high,p_value,q_fdr
-non_owner,approved_guests,direct,Parking complaints,mention_wine,Wine / wine accessories,amenities,423,22,272,151,8,14,0.31502125662343416,0.03978432567497429,2.4944093041906683,0.2738793373119578,0.6026954739236947
-non_owner,approved_guests,direct,Parking complaints,mention_outdoor,Outdoor space,amenities,423,22,240,183,8,14,0.47515608839506235,0.09386691869181787,2.4052489576242615,0.36849098314582474,0.6771829909565814
-non_owner,approved_guests,direct,Parking complaints,mention_events,Events / gatherings,amenities,423,22,137,286,4,18,0.502321184317277,0.10740953633718438,2.349200832799408,0.38167141447220143,0.6893117356200535
-non_owner,approved_guests,direct,Parking complaints,mention_outdoor_dining,Outdoor dining,amenities,423,22,97,326,4,18,0.855599575987843,0.20745968306663587,3.528640474185255,0.829194310395833,0.9240223831272714
+non_owner,approved_guests,direct,Parking complaints,mention_wine,Wine / wine accessories,amenities,514,23,345,169,9,14,0.32468204995348837,0.04491936664349853,2.3468370424420795,0.26498549361301427,0.5438392345543973
+non_owner,approved_guests,direct,Parking complaints,mention_outdoor,Outdoor space,amenities,514,23,326,188,9,14,0.41062733955116765,0.08335623848053912,2.0228217474836723,0.27393184852347785,0.5544418203391147
+non_owner,approved_guests,direct,Parking complaints,mention_events,Events / gatherings,amenities,514,23,161,353,4,19,0.508507748895123,0.11916117206122019,2.170003250333401,0.36097710896306645,0.6357507292185349
+non_owner,approved_guests,direct,Parking complaints,mention_outdoor_dining,Outdoor dining,amenities,514,23,133,381,4,19,0.7128952640113628,0.20098409509600393,2.5286560969268224,0.6003534075480327,0.8243001954888908

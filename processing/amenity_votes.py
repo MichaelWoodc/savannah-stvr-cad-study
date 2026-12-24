@@ -30,7 +30,7 @@ def run(root=ROOT):
     calls['outcome']=[classify(r) for r in calls.itertuples()]
     outcomes=['All calls','Noise-party-disturbance','Parking complaints','Noise complaints','Loud party','Disturbance / nuisance']
     years={k:coverage['parking_exposure_years'] if k=='Parking complaints' else coverage['exposure_years'] for k in outcomes}
-    relevant=lambda data,k: data if k=='All calls' else data[data.outcome.isin(['Noise complaints','Loud party','Disturbance / nuisance'])] if k=='Noise-party-disturbance' else data[data.outcome.eq(k)]
+    relevant=lambda data,k: data[data.outcome.ne('Parking complaints')] if k=='All calls' else data[data.outcome.isin(['Noise complaints','Loud party','Disturbance / nuisance'])] if k=='Noise-party-disturbance' else data[data.outcome.eq(k)]
     eligible=set(pd.read_csv(root/'parcel_rates.csv',dtype=str).pin)
     canonical={p.replace(' ',''):p for p in eligible}
     assert set(calls.pin)<=eligible

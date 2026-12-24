@@ -50,7 +50,7 @@ def generate():
             remainder=path.stem[len(f'current_direct_{cohort_key}_'):]
             size='approved_guests' if remainder.startswith('minimum_approved_guests_') else next(value for value in sorted(['approved_guests','licensed_bedrooms','capacity_difference','bedrooms','guests'],key=len,reverse=True) if remainder.startswith(value+'_'))
             cohort=cohort_key.replace('_',' ');measure={'approved_guests':'approved guests (parcel total)','licensed_bedrooms':'licensed bedrooms (parcel total)','capacity_difference':'advertised minus approved guests','bedrooms':'advertised bedrooms','guests':'advertised guests'}.get(size,size)
-        note='Period 2024-01-01–2026-10-16; parking ends 2024-09-20. STVR rates divided by 0.59; residential reference per calendar year. Threshold groups overlap. Zero-call parcels included. Line connects observed means. No causal attribution.'
+        note='Period 2016-09-27–2026-10-16; parking 2024-01-01–2024-09-20. STVR rates divided by 0.59; residential reference per calendar year. Threshold groups overlap. Zero-call parcels included. Line connects observed means. No causal attribution.'
         for variant in ['same_category','all_calls_context']:
             fig,ax=plt.subplots(figsize=(11,7))
             for name,g in frame.groupby('series',sort=False):

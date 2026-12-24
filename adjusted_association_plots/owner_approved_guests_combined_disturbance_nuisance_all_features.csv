@@ -1,0 +1,12 @@
+cohort,capacity_control,scope,outcome,feature,label,family,properties,events,present_properties,absent_properties,present_calls,absent_calls,adjusted_rate_ratio,ci_low,ci_high,p_value,q_fdr
+owner,approved_guests,combined,Disturbance / nuisance,mention_bar,Bar mention,amenities,83,86,22,61,13,73,0.5489375336791021,0.25732382751266614,1.1710241480333297,0.12076373888324547,0.36167820274677576
+owner,approved_guests,combined,Disturbance / nuisance,mention_wine,Wine / wine accessories,amenities,83,86,61,22,62,24,1.075797164127013,0.601039413181659,1.925563470483969,0.8056944080928005,0.9270393631393951
+owner,approved_guests,combined,Disturbance / nuisance,mention_outdoor,Outdoor space,amenities,83,86,66,17,66,20,0.8624241017701623,0.4912903298135377,1.5139221885282388,0.6061813738911004,0.8269295042676282
+owner,approved_guests,combined,Disturbance / nuisance,mention_yard,Yard / garden / courtyard,amenities,83,86,60,23,53,33,0.642919754902246,0.3504339193212936,1.179525692159354,0.15366087167785603,0.40909629363295846
+owner,approved_guests,combined,Disturbance / nuisance,mention_pool,Swimming pool,amenities,83,86,11,72,9,77,0.7571604202368656,0.32813511049136174,1.7471214863743119,0.5143522176201745,0.7727066138463488
+owner,approved_guests,combined,Disturbance / nuisance,mention_events,Events / gatherings,amenities,83,86,17,66,11,75,0.5473995020647875,0.23713055398633728,1.2636339342337217,0.15801485286379524,0.4130553197917994
+owner,approved_guests,combined,Disturbance / nuisance,mention_patio,Patio / deck / balcony / porch,amenities,83,86,57,26,53,33,0.6845780718417337,0.4042331451107175,1.1593486138257805,0.15857123717430943,0.4130553197917994
+owner,approved_guests,combined,Disturbance / nuisance,mention_grill,Grill / BBQ,amenities,83,86,23,60,17,69,0.6725984994065429,0.35407071390513695,1.2776790726756857,0.22571108511775217,0.5102160438431869
+owner,approved_guests,combined,Disturbance / nuisance,mention_cocktails,Cocktails / spirits,amenities,83,86,12,71,6,80,0.4421476827972222,0.17756137088575266,1.1009972069248048,0.07955162818732285,0.29334662894075303
+owner,approved_guests,combined,Disturbance / nuisance,mention_outdoor_dining,Outdoor dining,amenities,83,86,28,55,23,63,0.8096691572457617,0.4371226510046569,1.4997258611246802,0.5020122435709515,0.7663862548549865
+owner,approved_guests,combined,Disturbance / nuisance,keyword_swimming_pool,Swimming Pool,keywords,83,86,11,72,9,77,0.7571604202368656,0.32813511049136174,1.7471214863743119,0.5143522176201745,0.7727066138463488

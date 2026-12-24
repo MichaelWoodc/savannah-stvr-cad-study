@@ -10,7 +10,8 @@ def load_calls(root, study, parcels):
     root=Path(root);out=root/'processed_data/full_period_calls';out.mkdir(parents=True,exist_ok=True)
     sources=['data.js','parcel_rates.csv','occupancy_plots/cad_rental_match_audit.csv',
              'neighborhood_occupancy_plots/digest_parcel_addresses.csv',
-             'processed_data/licenses/licenses_normalized.csv','processing/entire_call_period.py']
+             'processed_data/licenses/licenses_normalized.csv','processing/entire_call_period.py',
+             'processed_data/historical_calls/matched_calls.csv','processed_data/historical_calls/type_categories.json']
     hashes={p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in sources}
     meta=out/'coverage.json'
     if meta.exists():
@@ -52,20 +53,28 @@ def load_calls(root, study, parcels):
     # Preserve original category taxonomy wherever the same dispatch label is available.
     type_category={str(t).upper():c for t,c in zip(later.type,later.category)}
     early['category']=early.type.str.upper().map(type_category).fillna('Other / unclear')
-    merged=pd.concat([early,later[['number','pin','date','type','initiation','address','source','category']]],ignore_index=True)
+    # 2016-2023 calls, matched by processing.historical_calls. Those files hold only nuisance and crime
+    # categories, so the same categories are applied to every later year to keep rates comparable.
+    historical=pd.read_csv(root/sources[6],dtype=str).fillna('')
+    kept_types=json.loads((root/sources[7]).read_text(encoding='utf-8'));kept=set(kept_types.values())
+    merged=pd.concat([historical,early,later[['number','pin','date','type','initiation','address','source','category']]],ignore_index=True)
+    merged['category']=[kept_types.get(t,c) for t,c in zip(merged.type,merged.category)]
+    parking=merged.type.str.contains('PARKING COMPLAINT',case=False)&merged.source.eq('raw_CAD')
+    merged=merged[merged.category.isin(kept)|parking].copy()
     conflicts=merged.groupby('number')[['pin','date','type','initiation']].nunique().gt(1).any(axis=1)
     bad=set(conflicts.index[conflicts])
     merged[merged.number.isin(bad)].to_csv(out/'conflicting_call_numbers.csv',index=False)
     combined=merged[~merged.number.isin(bad)].drop_duplicates('number').copy()
     assert combined.number.is_unique and combined.pin.isin(parcels.pin).all()
-    start=raw.parsed_date.min().normalize();end=pd.Timestamp(study['summary']['date_end'])
+    parking_start=raw.parsed_date.min().normalize();start=pd.Timestamp(historical.date.min());end=pd.Timestamp(study['summary']['date_end'])
     early_end=raw.parsed_date.max().normalize();later_start=pd.Timestamp(study['summary']['date_start'])
     assert early_end+pd.Timedelta(days=1)==later_start,'Coverage gap requires review'
+    assert pd.Timestamp(historical.date.max())+pd.Timedelta(days=1)==parking_start,'Coverage gap requires review'
     coverage=dict(date_start=str(start.date()),date_end=str(end.date()),exposure_days=(end-start).days+1,
         exposure_years=((end-start).days+1)/365.25,
-        parking_date_start=str(start.date()),parking_date_end=str(early_end.date()),
-        parking_exposure_years=((early_end-start).days+1)/365.25,
-        raw_rows=len(raw),early_matched_calls=int(combined.source.eq('raw_CAD').sum()),
+        parking_date_start=str(parking_start.date()),parking_date_end=str(early_end.date()),
+        parking_exposure_years=((early_end-parking_start).days+1)/365.25,
+        raw_rows=len(raw),historical_matched_calls=int(combined.source.eq('cleaned_cfs').sum()),call_scope='15 nuisance and crime categories in every year; "All calls" means all of these and excludes parking',early_matched_calls=int(combined.source.eq('raw_CAD').sum()),
         published_matched_calls=int(combined.source.eq('published_extract').sum()),
         combined_calls=len(combined),conflicting_call_numbers=len(bad),source_sha256=hashes,
         source_coverage_note='Uses every available date. Later publication is a retained/filtered extract, not the full source CAD. Parking coverage exists only in the early raw CAD window. Complete category coverage over the entire span is not established.')

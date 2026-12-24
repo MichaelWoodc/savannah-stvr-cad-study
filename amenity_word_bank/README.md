@@ -1,4 +1,11 @@
 # Matched listing word bank
 
-1. Rebuild: `python -m processing.amenity_word_bank`.
-2. Open `index.html`.
+Rebuild: `python -m processing.amenity_word_bank`. Open index.html for live ranking and property/call inspection.
+
+Every audited matched listing is included, including zero-call properties. Sources are hash-checked against the match audit and cached locally. Only FULL DESCRIPTION and AMENITIES sections are read; duplicated page text, reviews, host metadata and coordinates are excluded. All alphabetic content words and adjacent two/three-word phrases are counted after a fixed grammatical stopword filter. Every retained term is exported, with exact source lines and SHA256. Counts are descriptive word occurrences, not verified amenity counts.
+
+Restriction/unavailable and nearby-attraction lines are separate heuristic contexts. Negation detection is conservative and sentence/line based, not a semantic guarantee. Review evidence before treating a phrase as on-site. A parcel contributes once per term regardless of repeated words or multiple listings. Multiple terms can receive the same call. Shared neighbors create overlapping memberships. Rankings are exploratory, unadjusted associations, not evidence that a word or amenity causes calls. Capacity, location and other confounding remain. Searching thousands of words creates chance extremes; minimum support does not establish significance.
+
+The live page defaults to an explicit party/social/leisure relevance vocabulary independent of call counts; disable the relevance checkbox to inspect every raw term. Optional signed votes give each above-reference advertiser +1 and each below-reference advertiser -1, including zero-call properties. Optional with/without contrast requires minimum support on both sides and overrides these scores. Raw CSV exports retain the full vocabulary. Contextual model analysis runs separately at ../party_sentiment/index.html.
+
+Residential references include all 4,806 eligible parcels, including zeros, in the fixed study footprint, not the whole city. Same-category reference is the comparable default; all-citizen reference is contextual when the selected outcome is narrower. The reference never changes with word filters. Calendar exposure uses observed coverage, not a full year for partial years. Parking has shorter coverage. Booking adjustment affects rental exposure only, not neighbors. Counts include citizen-initiated calls with patrol/proactive exclusions only.

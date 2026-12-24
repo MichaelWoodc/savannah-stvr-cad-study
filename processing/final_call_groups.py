@@ -23,11 +23,11 @@ def run():
     violent_categories={'Assaults / stabbings','Fights / physical disturbances','Robbery / holdup / abduction','Sexual offenses'}
     calls['nuisance']=calls.type.str.contains(r'NOISE|LOUD PARTY',case=False,regex=True)|calls.category.eq('Disturbance / nuisance')
     calls['violence_sex']=calls.category.isin(violent_categories)|calls.type.str.contains(r'\bSHOOTING\b|\bHOMICIDE\b|\bMURDER\b',case=False,regex=True)|(calls.category.eq('Domestic disturbances')&calls.type.str.contains(r'CHOKED|INJURY',case=False,regex=True))
-    calls['all_calls']=True
+    calls['all_calls']=~calls.type.str.contains('PARKING COMPLAINT',case=False)
     calls.groupby(['category','type','nuisance','violence_sex']).size().rename('calls').reset_index().to_csv(out/'call_type_definitions.csv',index=False)
     clusters=pd.read_csv(ROOT/'amenity_votes/validation_groups.csv',dtype={'pin':str}).set_index('pin').validation_group
     years=data['years']['All calls'];rows=[];records=[];ledger=[]
-    names={'all_calls':'All citizen calls','nuisance':'Noise, loud party and nuisance calls','violence_sex':'Violence / sexual-offense reports'}
+    names={'all_calls':'All nuisance and crime calls','nuisance':'Noise, loud party and nuisance calls','violence_sex':'Violence / sexual-offense reports'}
     for scope in ['direct','combined']:
       for group in names:
         counts={}
