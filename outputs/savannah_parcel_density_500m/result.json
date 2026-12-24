@@ -1,0 +1,15 @@
+{
+  "latitude": 32.073578521251925,
+  "longitude": -81.09116788697801,
+  "radius_m": 500.0,
+  "parcel_count": 1647,
+  "savannah_parcels_considered": 59122,
+  "distance_crs": "+proj=aeqd +lat_0=32.07356 +lon_0=-81.091128 +datum=WGS84 +units=m +no_defs",
+  "boundary": "sources\\layer_23.geojson",
+  "parcel_source": "1_parcels\\Parcel_Digest_2025.geojson",
+  "point_method": "point on surface of largest geometry per PIN",
+  "input_audit": {
+    "features": 125326,
+    "duplicate_pin_features": 21
+  }
+}

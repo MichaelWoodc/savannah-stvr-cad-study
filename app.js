@@ -20,7 +20,7 @@ const licensesByPin=new Map();
 for(const r of D.licenses){const k=r.parcel_pin.replace(/[^A-Z0-9]/gi,'');if(!features.has(k))continue;if(!licensesByPin.has(k))licensesByPin.set(k,[]);licensesByPin.get(k).push(r);}
 const callsByPin=new Map();for(const c of D.calls){if(!callsByPin.has(c.pin))callsByPin.set(c.pin,[]);callsByPin.get(c.pin).push(c);}
 const contextCallsByPin=new Map();for(const c of D.contextCalls){if(!contextCallsByPin.has(c.pin))contextCallsByPin.set(c.pin,[]);contextCallsByPin.get(c.pin).push(c);}
-const state={measure:'citizen_initiated',colorBy:'neighbors',licenses:true,excluded:false,points:false,controls:false};
+const state={measure:'citizen_initiated',colorBy:'neighbors',licenses:true,excluded:false,points:false};
 const color=value=>value===0?'#f1f1e9':value<1?'#e5e7ad':value<3?'#d9b96f':value<10?'#c97744':'#9e3d35';
 const citizen=()=>true;
 function value(p){p=window.ListingScreen?.propsFor(p.pin.replace(/[^A-Z0-9]/gi,''))||p;const prefix=citizen()?'citizen_':'';return p[prefix+(state.colorBy==='direct'?'direct_per_year':state.colorBy==='neighbors'?'neighbor_only_per_year':state.colorBy==='residential'?'residential_combined_per_year':'combined_per_year')];}
@@ -36,15 +36,18 @@ function neighborhoodCalls(f,residentialOnly,neighborsOnly=false){
 }
 function licenseRecordHTML(r,detected=false,related=false,label='Detected in this listing'){
   const capacity=r.approved_capacity_display;
-  return `<div class="license-record${detected?' detected-license':''}${related?' related-license':''}"><strong>${esc(r.permit_number)}</strong> | approved occupancy: <b>${capacity===null||capacity===undefined||capacity===''?'unknown':esc(capacity)}</b>${r.unit_number_display?` | unit ${esc(r.unit_number_display)}`:''}<br><small>Expires ${esc(r.expiration_date)}${r.expiration_before_analysis_date===true?' (past date in inventory)':''}${detected?' | '+esc(label):related?' | Same address; not detected in this listing':''}</small></div>`;
+  const type=(window.STVR_PERMIT_TYPES||{})[r.permit_number];const typeLabel=type==='owner'?'Owner occupied':type==='non_owner'?'Non-owner occupied':'Type not recorded';
+  return `<div class="license-record${detected?' detected-license':''}${related?' related-license':''}"><strong>${esc(r.permit_number)}</strong> | ${esc(typeLabel)} | approved occupancy: <b>${capacity===null||capacity===undefined||capacity===''?'unknown':esc(capacity)}</b>${r.unit_number_display?` | unit ${esc(r.unit_number_display)}`:''}<br><small>Expires ${esc(r.expiration_date)}${r.expiration_before_analysis_date===true?' (past date in inventory)':''}${detected?' | '+esc(label):related?' | Same address; not detected in this listing':''}</small></div>`;
 }
 function callDetails(calls,label,kind){return `<details class="popup-calls" data-call-scope="${kind}"><summary>${esc(label)}</summary><table><tbody>${calls.map(c=>`<tr data-call-number="${esc(c.number)}"><td>${esc(c.date)}<br>${esc(c.number)}</td><td><b>${window.ListingScreen?window.ListingScreen.categoryLabel(c.category):esc(c.category)}</b><br>${esc(c.type)}<br>${esc(c.address)}</td></tr>`).join('')}</tbody></table></details>`;}
 function popup(f,listingId){const p=window.ListingScreen?.propsFor(f.id)||f.properties,prefix=citizen()?'citizen_':'',residentialOnly=true,neighborsOnly=state.colorBy==='neighbors';
   const calls=neighborhoodCalls(f,residentialOnly,neighborsOnly);const licenses=licensesByPin.get(f.id)||[];
-  let html=`<div class="popup-title">${esc(p.address)}</div><div class="popup-muted">PIN ${esc(p.pin)} - ${esc(p.classification.replaceAll('_',' '))}</div>`;
+  const neighbors=window.ListingScreen?.neighborOf(f.id)||[];
+  let html=neighbors.length?`<div class="neighbor-of"><strong>Neighbor of STVR:</strong> ${neighbors.map(id=>esc(features.get(id)?.properties.address||id)).join('; ')}</div>`:'';
+  html+=`<div class="popup-title">${esc(p.address)}</div><div class="popup-muted">PIN ${esc(p.pin)} - ${esc(p.classification.replaceAll('_',' '))}</div>`;
+  if(licenses.length)html+=`<div class="popup-license-summary"><strong>STVR licenses:</strong> ${licenses.map(r=>{const type=(window.STVR_PERMIT_TYPES||{})[r.permit_number];return `${esc(r.permit_number)} (${type==='owner'?'Owner occupied':type==='non_owner'?'Non-owner occupied':'Type not recorded'})`;}).join('; ')}</div>`;
   if(window.ListingScreen)html+=window.ListingScreen.propertyLinksHTML(f.id);
   html+=`<p><span class="popup-count">${p[prefix+'direct_calls']}</span> calls on STVR parcel - ${fmt(p[prefix+'direct_per_year'])}/year<br><span class="popup-count">${calls.length}</span> calls ${neighborsOnly?'on residential neighbors only':'on stvr parcel + residential neighbors'} - ${fmt(calls.length/S.exposure_years)}/year</p>`;
-  if(p.random_control)html+='<p class="popup-muted">Selected random residential control parcel.</p>';
   html+=`<div>${p.residential_neighbor_count} residential / ${p.neighbor_count} total eligible border neighbors</div>`;
   if(licenses.length)html+=`<details class="property-licenses"><summary>${licenses.length} local license record${licenses.length===1?'':'s'}</summary>${licenses.map(r=>{const detected=window.ListingScreen?.detectedPermits(f.id,listingId).has(r.permit_number);return licenseRecordHTML(r,detected,Boolean(listingId&&!detected),listingId?'Detected in this listing':'Detected in local listings');}).join('')}</details>`;
   html+='<p class="popup-muted">Clicking highlights the immediate eligible border neighbors. A call association does not establish incident involvement.</p>';
@@ -67,7 +70,7 @@ hatchDefs.innerHTML='<pattern id="licensed-parcel-hatch" width="7" height="7" pa
 hatchDefs.innerHTML+='<pattern id="licensed-parcel-crosshatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 7L7 0M6 8L8 6" stroke="#163b65" stroke-width="1.3"/><path d="M-1 6L1 8M0 0L7 7M6 -1L8 1" stroke="#b51525" stroke-width="1.5"/></pattern>';
 licenseRenderer._container.prepend(hatchDefs);
 const licenseOutlines=L.geoJSON({type:'FeatureCollection',features:D.parcels.features.filter(f=>f.properties.licensed)},{pane:'licenses',renderer:licenseRenderer,interactive:false,style:{color:'#12365f',weight:4.5,fill:true,fillColor:'url(#licensed-parcel-hatch)',fillOpacity:.4}}).addTo(map);
-const controlOutlines=L.geoJSON({type:'FeatureCollection',features:D.parcels.features.filter(f=>f.properties.random_control)},{interactive:false,style:{color:'#148579',weight:2,dashArray:'4 2',fill:false}});
+const neighborConnections=L.layerGroup().addTo(map);
 function contextPopup(f){const p=f.properties,calls=(contextCallsByPin.get(f.id)||[]).filter(c=>!citizen()||c.initiation==='Cit Initiated');return `<div class="popup-title">${esc(p.address)}</div><p class="popup-warning">Exploration only. Excluded from both averages: ${esc(p.exclusion.replaceAll('_',' '))}</p><div>PIN ${esc(p.pin)}</div><p><span class="popup-count">${calls.length}</span> directly matched calls - ${fmt(calls.length/S.exposure_years)}/year</p><div>${p.permits.map(esc).join(', ')}</div><p class="popup-muted">STVR border neighbors: ${p.neighboring_STVR_PINs.map(esc).join(', ')||'none'}. Commercial ≥25 calls/year is flagged separately; all commercial calls are excluded regardless of volume.</p><details class="popup-calls"><summary>Explore ${calls.length} calls</summary><table><tbody>${calls.map(c=>`<tr data-call-number="${esc(c.number)}"><td>${esc(c.date)}<br>${esc(c.number)}</td><td>${esc(c.type)}<br>${esc(c.address)}</td></tr>`).join('')}</tbody></table></details>`;}
 function openContext(f,latlng,options={}){if(window.ListingScreen&&!window.ListingScreen.propertyVisible(f.id))return;const card=L.popup({maxWidth:350,...options}).setLatLng(latlng||L.geoJSON(f).getBounds().getCenter()).setContent(contextPopup(f));card.studyProperty={kind:'context',id:f.id};card.openOn(map);}
 const excludedLayer=L.geoJSON({type:'FeatureCollection',features:[...excludedFeatures.values()]},{style:{color:'#737574',weight:1.5,dashArray:'4 3',fillColor:'#a8a9a7',fillOpacity:.24},onEachFeature:(f,l)=>l.on('click',e=>openContext(f,e.latlng))}).addTo(map);
@@ -88,21 +91,20 @@ function update(){
   const savedUI=window.StudyUI?.getPreferences();
   parcelLayer.setStyle(parcelStyle);highlight.clearLayers();map.closePopup();selected=null;
   for(const layer of [licenseOutlines,dots]){state.licenses?layer.addTo(map):map.removeLayer(layer);}
-  state.controls?controlOutlines.addTo(map):map.removeLayer(controlOutlines);
   if(state.excluded)excludedLayer.addTo(map);else map.removeLayer(excludedLayer);
   // License markings on excluded shapes follow the license toggle without removing their exclusion shading.
   excludedLayer.setStyle(f=>({color:state.licenses&&f.properties.licensed?'#193b63':'#737574',weight:state.licenses&&f.properties.licensed?3:1.5}));
-  drawPoints();
   const active=D.calls.filter(c=>!citizen()||c.initiation==='Cit Initiated').length;
   $('map-status').textContent=`${fmt(active,0)} unique eligible calls - ${fmt(S.eligible_parcels,0)} eligible parcels - ${fmt(licensesByPin.size,0)} mapped licensed locations`;
   window.STVR_VIEW={state:{...state},activeCalls:active,licensedLocations:licensesByPin.size,eligibleParcels:S.eligible_parcels};
   if(window.ListingScreen)window.ListingScreen.render();
+  drawPoints();
   if(savedUI)window.StudyUI.applyPreferences(savedUI);
 }
 $('coverage').textContent=`${S.date_start} to ${S.date_end} - ${S.exposure_days} days - ~2 years`;
 $('legend').innerHTML=[[0,'0'],[.5,'<1'],[2,'1–<3'],[5,'3–<10'],[15,'10+']].map(([n,label])=>`<span><i class="swatch" style="background:${color(n)}"></i>${label}/year</span>`).join('');
 for(const [id,key] of [['color-by','colorBy']])$(id).addEventListener('change',e=>{state[key]=e.target.value;update();});
-for(const id of ['licenses','excluded','points','controls'])$(id).addEventListener('change',e=>{state[id]=e.target.checked;update();});
+for(const id of ['licenses','excluded','points'])$(id).addEventListener('change',e=>{state[id]=e.target.checked;update();});
 $('reset').onclick=()=>map.fitBounds(boundary.getBounds(),{padding:[25,25]});
 $('toggle').onclick=()=>{document.body.classList.toggle('panel-hidden');$('toggle').setAttribute('aria-expanded',String(!document.body.classList.contains('panel-hidden')));setTimeout(()=>map.invalidateSize(),50);};
 $('search-form').onsubmit=e=>{e.preventDefault();const term=$('search').value.trim().toUpperCase();if(!term){$('search-result').textContent='Enter an address, PIN, or permit.';return;}
